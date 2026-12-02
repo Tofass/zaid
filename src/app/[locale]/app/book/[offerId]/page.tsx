@@ -1,9 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { isLocale, tx } from "@/i18n/config";
+import { isLocale, locales, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
-import { findOffer, pointsLedger, pointsSummary } from "@/lib/mock/data";
+import { findOffer, pointsLedger, pointsSummary, tours } from "@/lib/mock/data";
 import BookingForm from "@/components/BookingForm";
+
+export function generateStaticParams() {
+  return locales.flatMap((locale) => tours.flatMap((t) => t.offers.map((o) => ({ locale, offerId: o.id }))));
+}
 
 export default async function Book({ params }: { params: Promise<{ locale: string; offerId: string }> }) {
   const { locale: raw, offerId } = await params;

@@ -9,7 +9,11 @@ npm install
 npm run dev
 ```
 
-Откройте http://localhost:3000. Адрес `/` перенаправит на `/ru`. Другие языки: `/tr`, `/en`.
+Откройте http://localhost:3000/ru. Другие языки: `/tr`, `/en`.
+
+## Публикация
+
+Сайт собирается как статический (`output: "export"`) и при каждом пуше в `main` публикуется на GitHub Pages: `.github/workflows/pages.yml`. В CI задаётся префикс `NEXT_PUBLIC_BASE_PATH=/zaid`. Корень сайта (`public/index.html`) перенаправляет на `/ru/`, или на `/tr/`, если у браузера турецкий язык.
 
 ## Экраны
 

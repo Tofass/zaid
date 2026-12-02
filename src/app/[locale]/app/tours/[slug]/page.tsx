@@ -1,8 +1,12 @@
 import { notFound } from "next/navigation";
-import { isLocale } from "@/i18n/config";
+import { isLocale, locales } from "@/i18n/config";
 import { getDict } from "@/i18n";
-import { getTour } from "@/lib/mock/data";
+import { getTour, tours } from "@/lib/mock/data";
 import TourDetail from "@/components/TourDetail";
+
+export function generateStaticParams() {
+  return locales.flatMap((locale) => tours.map((t) => ({ locale, slug: t.slug })));
+}
 
 export default async function AppTour({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale: raw, slug } = await params;

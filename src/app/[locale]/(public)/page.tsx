@@ -3,6 +3,7 @@ import QRCode from "qrcode";
 import { isLocale, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
 import { categories, departures, getTour, pointsLedger, resorts } from "@/lib/mock/data";
+import { BASE } from "@/lib/base";
 import s from "./landing.module.css";
 
 export default async function Landing({ params }: { params: Promise<{ locale: string }> }) {
@@ -22,7 +23,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
           <p className="lead">{d.hero.lede}</p>
         </div>
 
-        <form className={`container ${s.search}`} action={`${p}/tours`} method="get">
+        <form className={`container ${s.search}`} action={`${BASE}${p}/tours/`} method="get">
           <fieldset className={s.cats}>
             <legend className="visually-hidden">{d.hero.tabsLabel}</legend>
             <input type="radio" name="cat" id="cat-all" value="" defaultChecked />

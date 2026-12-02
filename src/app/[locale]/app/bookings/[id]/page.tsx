@@ -1,12 +1,16 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import QRCode from "qrcode";
-import { isLocale, tx } from "@/i18n/config";
+import { isLocale, locales, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
 import { brand } from "@/config/brand";
-import { findOffer, getBooking, getTour } from "@/lib/mock/data";
+import { bookings, findOffer, getBooking, getTour } from "@/lib/mock/data";
 import { fmtDate, guests, paymentTone, statusTone } from "@/lib/format";
 import VoucherActions from "@/components/VoucherActions";
+
+export function generateStaticParams() {
+  return locales.flatMap((locale) => bookings.map((b) => ({ locale, id: b.id })));
+}
 
 export default async function Voucher({ params }: { params: Promise<{ locale: string; id: string }> }) {
   const { locale: raw, id } = await params;

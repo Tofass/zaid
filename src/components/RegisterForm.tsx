@@ -1,13 +1,14 @@
 "use client";
 import { useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import type { Dict } from "@/i18n";
 import { locales, localeNames, type Locale } from "@/i18n/config";
 
 type Errors = Record<string, string>;
 
 /** Posts nowhere yet: validates, then leads to the "awaiting approval" screen in demo mode. */
-export default function RegisterForm({ d, locale, regions, refCode }: { d: Dict; locale: Locale; regions: { slug: string; name: string }[]; refCode: string }) {
+export default function RegisterForm({ d, locale, regions }: { d: Dict; locale: Locale; regions: { slug: string; name: string }[] }) {
+  const refCode = (useSearchParams().get("ref") ?? "").slice(0, 32);
   const a = d.auth;
   const router = useRouter();
   const formRef = useRef<HTMLFormElement>(null);
