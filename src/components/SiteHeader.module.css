@@ -1,0 +1,16 @@
+/* Hallmark · module of src/styles/site.css, which carries the stamp, the critique and the tokens */
+.bar { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: color-mix(in oklab, var(--color-paper) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--color-rule); }
+.inner { display: flex; align-items: center; gap: var(--space-xl); min-height: var(--nav-h); }
+.wordmark { font: 700 var(--text-xl)/1 var(--font-display); letter-spacing: -0.03em; color: var(--color-ink); text-decoration: none; }
+.wordmark:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
+.links { display: flex; gap: var(--space-lg); }
+.links a, .login { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-ink-2); font-size: var(--text-md); text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
+.links a:hover, .login:hover { color: var(--color-ink); }
+.links a:focus-visible, .login:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.end { display: flex; align-items: center; gap: var(--space-lg); margin-left: auto; }
+@media (max-width: 60rem) {
+  .links { display: none; }
+  .inner { gap: var(--space-md); }
+  .end { gap: var(--space-sm); }
+}
+@media (max-width: 30rem) { .login { display: none; } }

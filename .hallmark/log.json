@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "counter over a departures board",
+  "theme": "custom",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Counter",
+  "nav": "edge-aligned wordmark, three links, language, two actions",
+  "footer": "ledger of links over the demo notice",
+  "imagery": "product built",
+  "photos": [],
+  "entry": "search bar",
+  "fingerprint": "onest-navy-amber-board",
+  "sections": [
+   "hero+board",
+   "resorts index",
+   "booking steps + voucher",
+   "points ledger band",
+   "apply"
+  ],
+  "signature": "navy departures board with amber pickup times",
+  "waived": [
+   "49b"
+  ],
+  "prompt": "Antalya tour-guide partner platform: landing + partner account",
+  "scope": "page+app",
+  "date": "2026-12-02",
+  "mode": "build"
+ }
+]
