@@ -124,6 +124,9 @@ flowchart LR
 
 **География и каталог**
 - `countries`, `regions` (Анталья), `resorts` (Белек, Сиде, Аланья, Кемер), `hotels` (resort_id, name, pickup_zone)
+- `districts` (районы сбора внутри курорта): resort_id, name (JSONB i18n), lat, lon, osm_ref; `hotels.district_id`. Отель привязывается к району **по координатам**, а не по названию. Первый курорт с данными — Алания (15 районов, 401 отель).
+- **Источник отелей:** OpenStreetMap (`tourism=hotel|apartment` внутри ilçe Alanya), выгрузка через Overpass API, скрипты в `scripts/osm/`. Названия отелей хранятся как в источнике, без перевода. **Данные об отелях © участники OpenStreetMap, ODbL.** Атрибуция обязательна везде, где показываются отели: футер сайта и форма брони. Лицензия share-alike: если базу отелей дополнять своими данными и распространять, производную базу придётся публиковать на ODbL. Свои поля (зоны сбора, время) держите в отдельной таблице.
+- `hotels.pickup_zone` пока пусто у всех: зоны и время сбора даёт организатор.
 - `categories` (дерево, parent_id)
 - `organizers`: trade_name, legal_name, contact_person, phone, whatsapp, email, bank_info (**зашифровано**), notes_internal, status. **API партнёра не отдаёт эти поля вообще** (отдельный serializer).
 - `organizer_documents`, `organizer_regions`

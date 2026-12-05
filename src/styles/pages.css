@@ -210,5 +210,6 @@
 .district-table .zero { color: var(--color-muted); font-weight: 400; }
 .resort-source { max-width: 60ch; margin-top: var(--space-lg); }
 .resort-tours { margin-top: var(--space-3xl); }
+.resort-tours h2 { margin-bottom: var(--space-xl); }
 .resort-tours .btn { margin-top: var(--space-lg); }
 .osm-credit { margin: 0 0 var(--space-md); }

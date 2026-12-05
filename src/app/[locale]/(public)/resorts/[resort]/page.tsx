@@ -56,7 +56,7 @@ export default async function ResortPage({ params }: { params: Promise<{ locale:
       </p>
 
       <section className="resort-tours" aria-labelledby="resort-tours">
-        <h2 id="resort-tours" className="h-sub">{t.tours}</h2>
+        <h2 id="resort-tours">{t.tours}</h2>
         <TourTable tours={list} locale={locale} d={d} base={p} showPrices={false} />
         <Link className="btn btn--quiet" href={`${p}/tours?resort=${r.slug}`}>{t.allTours}</Link>
       </section>
