@@ -1,0 +1,7584 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T11:38:24Z",
+    "timestamp_areas_base": "2026-12-05T09:52:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 418782596,
+  "lat": 36.6346939,
+  "lon": 31.7521990,
+  "tags": {
+    "name": "Pegasos Resort",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 448481648,
+  "lat": 36.5764789,
+  "lon": 31.8897494,
+  "tags": {
+    "name": "Hotel Aria",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 461972831,
+  "lat": 36.5862291,
+  "lon": 31.8703520,
+  "tags": {
+    "name": "Royal Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 482907010,
+  "lat": 36.6601166,
+  "lon": 31.6570920,
+  "tags": {
+    "comment": "estimated by catalog description",
+    "name": "Gypsophila",
+    "tourism": "hotel",
+    "url": "http://www.gypsophila.net"
+  }
+},
+{
+  "type": "node",
+  "id": 663238702,
+  "lat": 36.5541268,
+  "lon": 31.9745947,
+  "tags": {
+    "name": "Royal Palm",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 663239208,
+  "lat": 36.5481462,
+  "lon": 31.9809462,
+  "tags": {
+    "name": "Sunpark Ocean",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 663239210,
+  "lat": 36.5480342,
+  "lon": 31.9824107,
+  "tags": {
+    "name": "Elysse",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 663239212,
+  "lat": 36.5477372,
+  "lon": 31.9848046,
+  "tags": {
+    "check_date": "2024-12-18",
+    "name": "Grand Zaman Garden",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 663239214,
+  "lat": 36.5490857,
+  "lon": 31.9805063,
+  "tags": {
+    "name": "Alladin Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 715249846,
+  "lat": 36.5234337,
+  "lon": 32.0647954,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Club Paradiso Hotel",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 715249847,
+  "lat": 36.5244338,
+  "lon": 32.0635938,
+  "tags": {
+    "name": "Orient Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 858442832,
+  "lat": 36.5476095,
+  "lon": 31.9834148,
+  "tags": {
+    "name": "Hotel Grand Okan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 896274501,
+  "lat": 36.5693467,
+  "lon": 31.9093253,
+  "tags": {
+    "name": "Pascha Bay",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1187547025,
+  "lat": 36.4717455,
+  "lon": 32.1130638,
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "no:187",
+    "addr:neighbourhood": "Mahmutlar Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "Antalya-Mersin Yolu",
+    "brand": "Galaxy Beach Hotel",
+    "email": "info@galaxybeachhotel.com",
+    "name": "Galaxy Beach Hotel",
+    "phone": "+902425283838",
+    "tourism": "hotel",
+    "website": "https://www.galaxybeachhotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 1188835197,
+  "lat": 36.4528590,
+  "lon": 32.1239886,
+  "tags": {
+    "check_date": "2024-05-17",
+    "name": "Atlanta Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1191508544,
+  "lat": 36.4803052,
+  "lon": 32.1038526,
+  "tags": {
+    "name": "Bohemia",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1191510536,
+  "lat": 36.5173255,
+  "lon": 32.0606107,
+  "tags": {
+    "name": "Sunset Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1191510807,
+  "lat": 36.5082260,
+  "lon": 32.0747137,
+  "tags": {
+    "name": "Sunshine",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1371785172,
+  "lat": 36.5428290,
+  "lon": 32.0187092,
+  "tags": {
+    "check_date": "2025-08-13",
+    "name": "Elysee Hotel 4*",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1391148654,
+  "lat": 36.5912934,
+  "lon": 31.8531725,
+  "tags": {
+    "email": "yetkin@yetkinhotels.de",
+    "fax": "+90 242 565 27 29",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Yetkin",
+    "phone": "+90 242 565 27 27",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://en.yetkinhotels.com"
+  }
+},
+{
+  "type": "node",
+  "id": 1490440594,
+  "lat": 36.6085648,
+  "lon": 31.7776712,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Lonicera World",
+    "stars": "4",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1493225217,
+  "lat": 36.6059902,
+  "lon": 31.7753144,
+  "tags": {
+    "check_date": "2026-10-01",
+    "name": "Lonicera West Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1493225224,
+  "lat": 36.6062190,
+  "lon": 31.7734701,
+  "tags": {
+    "name": "Sentido Gold Island",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1493225228,
+  "lat": 36.6058603,
+  "lon": 31.7779073,
+  "tags": {
+    "name": "Kösdere Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1495453134,
+  "lat": 36.6098847,
+  "lon": 31.7774819,
+  "tags": {
+    "name": "MySea Hotels Incekum",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1497315075,
+  "lat": 36.6111588,
+  "lon": 31.7766077,
+  "tags": {
+    "name": "Venessa Beach Hotel",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1497319613,
+  "lat": 36.6090276,
+  "lon": 31.7796264,
+  "tags": {
+    "name": "Hotel Magnolia",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1497319615,
+  "lat": 36.6133221,
+  "lon": 31.7757563,
+  "tags": {
+    "check_date": "2025-08-10",
+    "name": "Just in Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1682978684,
+  "lat": 36.5550416,
+  "lon": 31.9870271,
+  "tags": {
+    "name": "Vega Green",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1738433768,
+  "lat": 36.5332282,
+  "lon": 32.0409571,
+  "tags": {
+    "addr:city": "yes",
+    "addr:housenumber": "yes",
+    "name": "артемис",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1893820055,
+  "lat": 36.5657371,
+  "lon": 32.2036510,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2016356273,
+  "lat": 36.6023769,
+  "lon": 31.8121887,
+  "tags": {
+    "name": "Mermaid Club",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2016360218,
+  "lat": 36.5943511,
+  "lon": 31.8376377,
+  "tags": {
+    "check_date": "2025-08-11",
+    "name": "Club Sea Time",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2268149606,
+  "lat": 36.5290295,
+  "lon": 32.0447112,
+  "tags": {
+    "name": "Europa Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2271335127,
+  "lat": 36.5292931,
+  "lon": 32.0446038,
+  "tags": {
+    "name": "Luna Playa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2406388127,
+  "lat": 36.5386275,
+  "lon": 32.0297086,
+  "tags": {
+    "name": "Blue Sky Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2427693528,
+  "lat": 36.5389070,
+  "lon": 32.0286548,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2427693529,
+  "lat": 36.5388207,
+  "lon": 32.0269140,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2473745429,
+  "lat": 36.6517922,
+  "lon": 31.6701194,
+  "tags": {
+    "name": "Lycus Beach Hotel 5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2582435379,
+  "lat": 36.6320979,
+  "lon": 31.7545622,
+  "tags": {
+    "name": "Annabella Diamond Hotel & Spa",
+    "operator": "Annabella Hotels",
+    "tourism": "hotel",
+    "website": "https://www.annabellahotels.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2880461853,
+  "lat": 36.6333210,
+  "lon": 31.7534221,
+  "tags": {
+    "name": "Pegasos Club",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2946217047,
+  "lat": 36.6108523,
+  "lon": 31.7774783,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Green Fugla Beach Hotel",
+    "stars": "4",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2960898631,
+  "lat": 36.6097813,
+  "lon": 31.7790181,
+  "tags": {
+    "check_date": "2025-08-20",
+    "name": "Alaiye Resort & SPA Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2962759473,
+  "lat": 36.5731670,
+  "lon": 31.9008813,
+  "tags": {
+    "name": "Kemal Bay Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3017277872,
+  "lat": 36.5981508,
+  "lon": 31.8299418,
+  "tags": {
+    "name": "Hotel Kahya Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3170127483,
+  "lat": 36.5323457,
+  "lon": 32.0400341,
+  "tags": {
+    "name": "White Gold Hotel & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3280339461,
+  "lat": 36.6498081,
+  "lon": 31.6736388,
+  "tags": {
+    "name": "Sealife Buket Beach Hotel",
+    "note": "ex Aska Buket Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3413350786,
+  "lat": 36.5345051,
+  "lon": 32.0406992,
+  "tags": {
+    "name": "oba times",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3559187033,
+  "lat": 36.6519248,
+  "lon": 31.6682635,
+  "tags": {
+    "addr:street": "MM29+97 Окурджалар, Okurcalar Mahallesi, Аланья/Анталия, Турция",
+    "email": "info@meridiabeach.com.tr",
+    "internet_access": "wlan",
+    "name": "Meridia Beach Hotel",
+    "name:en": "Meridia Beach Hotel",
+    "name:ru": "Меридиа бич",
+    "name:tr": "Meridia Beach Hotel",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.meridiabeach.com.tr/"
+  }
+},
+{
+  "type": "node",
+  "id": 3752643879,
+  "lat": 36.5734993,
+  "lon": 31.8995696,
+  "tags": {
+    "name": "Senza Garden Holiday Club",
+    "tourism": "hotel",
+    "website": "https://theinn.senzahotels.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3874712554,
+  "lat": 36.5662967,
+  "lon": 31.9166676,
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:neighbourhood": "Konaklı Mh. Gelpelit Mevki Arıkan Sk",
+    "addr:postcode": "07400",
+    "addr:street": "Antalya Mersin yolu",
+    "brand": "Club Hotel Anjeliq",
+    "email": "info@clubhotelanjeliq.com",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "Club Hotel Anjeliq",
+    "operator": "Club Hotel Anjeliq",
+    "phone": "+902425651700",
+    "rooms": "500",
+    "smoking": "isolated",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://clubhotelanjeliq.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3874712555,
+  "lat": 36.5677173,
+  "lon": 31.9170286,
+  "tags": {
+    "name": "Club Hotel Mirabelle",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3874712556,
+  "lat": 36.5671840,
+  "lon": 31.9169187,
+  "tags": {
+    "name": "White City Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3889640034,
+  "lat": 36.5445202,
+  "lon": 32.0112706,
+  "tags": {
+    "name": "Demir Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4011250147,
+  "lat": 36.5502198,
+  "lon": 31.9795292,
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "check_date": "2023-02-02",
+    "name": "Kleopatra Beach Yıldız Otel",
+    "name:tr": "Kleopatra Beach Yıldız Otel",
+    "stars": "2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4126890404,
+  "lat": 36.5504871,
+  "lon": 31.9836769,
+  "tags": {
+    "name": "palmiye park",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4155006895,
+  "lat": 36.5505057,
+  "lon": 31.9836456,
+  "tags": {
+    "addr:housenumber": "23A",
+    "addr:postcode": "07400",
+    "addr:street": "Mehmet Akif Ersoy Caddesi",
+    "email": "info@royalisacityaparthotel.com",
+    "internet_access": "wlan",
+    "name": "Palmiye Park",
+    "name:en": "Royalisa city apart",
+    "name:tr": "Royalisa city apart",
+    "opening_hours": "24/7",
+    "phone": "+90 242 512 58 90",
+    "tourism": "hotel",
+    "website": "https://royalisacityaparthotel.com/",
+    "wikidata": "Q111998072"
+  }
+},
+{
+  "type": "node",
+  "id": 4200377996,
+  "lat": 36.5450417,
+  "lon": 31.9941461,
+  "tags": {
+    "check_date": "2024-12-20",
+    "name": "Ramira city",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4200377998,
+  "lat": 36.5555388,
+  "lon": 31.9873797,
+  "tags": {
+    "name": "Kleopatra Ramira",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4208832090,
+  "lat": 36.5523867,
+  "lon": 31.9865259,
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:neighbourhood": "Saray",
+    "addr:postcode": "07400",
+    "addr:street": "Duranlar Sokak",
+    "name": "Fougere Apart Hotel",
+    "tourism": "hotel",
+    "website": "https://www.fougerehotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4210908421,
+  "lat": 36.5553282,
+  "lon": 31.9871865,
+  "tags": {
+    "name": "Kleopatra Ramira",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4226866591,
+  "lat": 36.6395350,
+  "lon": 31.7407728,
+  "tags": {
+    "name": "Utopia Beach Club",
+    "tourism": "hotel",
+    "website": "https://www.utopiahotels.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4231369700,
+  "lat": 36.6023462,
+  "lon": 31.8031760,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4239973591,
+  "lat": 36.5542153,
+  "lon": 31.9736378,
+  "tags": {
+    "check_date": "2023-02-15",
+    "name": "Akman beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4269448296,
+  "lat": 36.5345683,
+  "lon": 32.0361267,
+  "tags": {
+    "name": "Mesut",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4279519791,
+  "lat": 36.5316986,
+  "lon": 32.0404296,
+  "tags": {
+    "addr:housenumber": "31",
+    "addr:postcode": "07460",
+    "addr:street": "Atatürk cd",
+    "email": "info@antiqueromanpalace.com",
+    "internet_access": "wlan",
+    "name": "Emir Fosse Beach Hotel",
+    "phone": "0902425140506",
+    "tourism": "hotel",
+    "website": "https://www.antiqueromanpalace.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4281792506,
+  "lat": 36.5449275,
+  "lon": 31.9944075,
+  "tags": {
+    "name": "Hotel Diamore",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4315224092,
+  "lat": 36.6391220,
+  "lon": 31.7400151,
+  "tags": {
+    "name": "ALARA STAR",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4350640303,
+  "lat": 36.5490856,
+  "lon": 31.9905906,
+  "tags": {
+    "addr:street": "Yunus Emre Caddesi",
+    "building:levels": "9",
+    "check_date": "2025-01-04",
+    "name": "Ramira Joy Hotel",
+    "tourism": "hotel",
+    "wheelchair": "yes",
+    "wikidata": "Q111998069"
+  }
+},
+{
+  "type": "node",
+  "id": 4350697489,
+  "lat": 36.5488630,
+  "lon": 31.9900659,
+  "tags": {
+    "name": "Happy App.Homes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4359036691,
+  "lat": 36.6071370,
+  "lon": 31.7778729,
+  "tags": {
+    "name": "Lonicera Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4401143093,
+  "lat": 36.5358537,
+  "lon": 32.0359201,
+  "tags": {
+    "addr:street": "11 Sokak",
+    "internet_access": "wlan",
+    "name": "Sefabey Hotel 3*",
+    "name:ru": "Sefabey Hotel 3*",
+    "name:tr": "Sefabey Hotel 3*",
+    "tourism": "hotel",
+    "website": "https://tophotels.ru/main/hotel/al6047"
+  }
+},
+{
+  "type": "node",
+  "id": 4403955862,
+  "lat": 36.6506296,
+  "lon": 31.6759358,
+  "tags": {
+    "name": "Justiniano Theodora Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4403955893,
+  "lat": 36.6494820,
+  "lon": 31.6762603,
+  "tags": {
+    "name": "Laguna Beach Alya Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4404013367,
+  "lat": 36.6479191,
+  "lon": 31.6902461,
+  "tags": {
+    "name": "Karaca Pension",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4404013406,
+  "lat": 36.6476656,
+  "lon": 31.6922892,
+  "tags": {
+    "name": "Yalı Öğrenci Yurdu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4404013422,
+  "lat": 36.6486012,
+  "lon": 31.6935234,
+  "tags": {
+    "name": "Emir Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4432254060,
+  "lat": 36.6525776,
+  "lon": 31.6692972,
+  "tags": {
+    "name": "Gardenia Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4440378790,
+  "lat": 36.6362233,
+  "lon": 31.7758649,
+  "tags": {
+    "addr:housenumber": "13",
+    "addr:postcode": "07400",
+    "addr:street": "Katrancı Cd",
+    "internet_access": "wlan",
+    "name": "Modern Saraylar Hotel Halal All Inclusive",
+    "name:en": "Modern Saraylar Hotel Halal All Inclusive",
+    "name:tr": "Modern Saraylar Hotel Halal All Inclusive",
+    "phone": "+90 242 970 0323",
+    "tourism": "hotel",
+    "website": "https://www.modernsaraylar.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4488245863,
+  "lat": 36.3796611,
+  "lon": 32.1945631,
+  "tags": {
+    "name": "Hare Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4672072416,
+  "lat": 36.5878173,
+  "lon": 31.8618181,
+  "tags": {
+    "name": "Konak Tatil Sitesi",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4795048521,
+  "lat": 36.5483279,
+  "lon": 31.9862866,
+  "tags": {
+    "email": "info@glarosotel.net",
+    "internet_access": "wlan",
+    "name": "Glaros Hotel",
+    "name:en": "Glaros Hotel",
+    "name:ru": "Гларос отель",
+    "name:tr": "Glaros Hotel",
+    "opening_hours": "24/7",
+    "phone": "+90 242 513 47 37",
+    "tourism": "hotel",
+    "website": "http://glarosotel.org"
+  }
+},
+{
+  "type": "node",
+  "id": 4805757884,
+  "lat": 36.5518262,
+  "lon": 31.9824586,
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "5",
+    "addr:neighbourhood": "kızlar pınarı mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "950. Sokak",
+    "check_date": "2026-10-13",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Cleopatra king Apart hotel",
+    "rooms": "1+1 daire suit 1+0 studio ve standart oda",
+    "smoking": "outside",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4838861322,
+  "lat": 36.5454452,
+  "lon": 31.9905374,
+  "tags": {
+    "name:en": "Kleopatra Aytur Suit Hotel",
+    "name:ru": "Клеопатра Аутюр Отель",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4838875626,
+  "lat": 36.5875268,
+  "lon": 31.8650157,
+  "tags": {
+    "name": "Club Tess Hotel",
+    "name:en": "Club Tess Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4842274247,
+  "lat": 36.5895857,
+  "lon": 31.8596258,
+  "tags": {
+    "name:en": "Club Insula Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4842274522,
+  "lat": 36.6246247,
+  "lon": 31.7633214,
+  "tags": {
+    "name": "Özkaymak Select Resort Hotel",
+    "name:en": "Ozkaymak Select Resort Hotel",
+    "name:tr": "Özkaymak Incekum Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4843343224,
+  "lat": 36.5894890,
+  "lon": 31.8597070,
+  "tags": {
+    "internet_access": "wlan",
+    "opening_hours": "24/7",
+    "tourism": "hotel",
+    "website": "https://www.insularesort.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4849044921,
+  "lat": 36.6198872,
+  "lon": 31.7687625,
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name:en": "Azura Deluxe Resort & Spa Hotel 5*",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4856178421,
+  "lat": 36.5367576,
+  "lon": 32.0363108,
+  "tags": {
+    "name": "Avena Hotel & Spa",
+    "name:en": "Avena Hotel & Spa",
+    "name:pl": "Avena Hotel & Spa",
+    "name:tr": "Avena Hotel & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4864760122,
+  "lat": 36.6144086,
+  "lon": 31.7757114,
+  "tags": {
+    "name:en": "Antik Hotel & Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4868425421,
+  "lat": 36.6312502,
+  "lon": 31.7557532,
+  "tags": {
+    "name:en": "Wome Deluxe",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4868425521,
+  "lat": 36.6323024,
+  "lon": 31.7564575,
+  "tags": {
+    "name:en": "Annabella Annex",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4871924122,
+  "lat": 36.6381820,
+  "lon": 31.7400300,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Incekum West Hotel",
+    "name:ru": "Миароса Инсекум Вест Отель",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4876543224,
+  "lat": 36.6009498,
+  "lon": 31.8115949,
+  "tags": {
+    "name:en": "Senza Hotels The Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4876562221,
+  "lat": 36.6033381,
+  "lon": 31.8120740,
+  "tags": {
+    "name:en": "Alan Xafira Deluxe",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4884526921,
+  "lat": 36.6204864,
+  "lon": 31.7681218,
+  "tags": {
+    "name:de": "Hotel Arsasi # im Bau 2018",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4915469821,
+  "lat": 36.5923800,
+  "lon": 31.8448056,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Club Sun Heaven",
+    "opening_hours": "24/7",
+    "tourism": "hotel",
+    "website": "http://Clubsunheaven.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4951833322,
+  "lat": 36.5898857,
+  "lon": 31.8609675,
+  "tags": {
+    "name:en": "Drop Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4952624321,
+  "lat": 36.5920812,
+  "lon": 31.8454909,
+  "tags": {
+    "check_date": "2025-08-11",
+    "name": "Sea Bird right place",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4958333924,
+  "lat": 36.6253666,
+  "lon": 31.7625034,
+  "tags": {
+    "name": "Özkaymak Incekum Hotel",
+    "name:en": "Ozkaymak Incekum Hotel",
+    "name:tr": "Özkaymak Incekum Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4959865723,
+  "lat": 36.5298058,
+  "lon": 32.0441101,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "Tosmur Mah. Ataturk Cad",
+    "internet_access": "wlan",
+    "name:en": "Club Bayar Beach Hotel",
+    "opening_hours": "24/7",
+    "phone": "+902425144250",
+    "tourism": "hotel",
+    "website": "https://www.bayarhotels.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4963084422,
+  "lat": 36.6008726,
+  "lon": 31.8123405,
+  "tags": {
+    "name:en": "ZEN The Inn Alanya resort&spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4966289421,
+  "lat": 36.5830036,
+  "lon": 31.8775301,
+  "tags": {
+    "name:en": "Larissa Holiday Beach Club 4*",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4991094722,
+  "lat": 36.5371425,
+  "lon": 32.0439775,
+  "tags": {
+    "name:en": "Josef Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4991094723,
+  "lat": 36.4732090,
+  "lon": 32.1113099,
+  "tags": {
+    "name:en": "Astor Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4991094821,
+  "lat": 36.6388590,
+  "lon": 31.7482558,
+  "tags": {
+    "name:en": "Alara Kum",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5021516622,
+  "lat": 36.5834606,
+  "lon": 31.8860863,
+  "tags": {
+    "name:nl": "Club Konak 1 32 villa's",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5024056325,
+  "lat": 36.5831682,
+  "lon": 31.8865363,
+  "tags": {
+    "name:nl": "Villa Possenhof",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5153063722,
+  "lat": 36.5926564,
+  "lon": 31.8457757,
+  "tags": {
+    "check_date": "2025-07-21",
+    "email": "sunsidebeach@hotmail.com",
+    "name": "Sunside Beach Hotel",
+    "opening_hours": "24/7",
+    "operator": "Hasan bey",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5541881011,
+  "lat": 36.5350731,
+  "lon": 32.0348539,
+  "tags": {
+    "name": "Monte Carlo Hotel Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5589717522,
+  "lat": 36.6432864,
+  "lon": 31.7303665,
+  "tags": {
+    "name": "Incekum lojman",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 5605177122,
+  "lat": 36.4845911,
+  "lon": 32.0979078,
+  "tags": {
+    "check_date": "2023-11-01",
+    "name": "Klas more beach hotel",
+    "name:en": "klas more beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5605186328,
+  "lat": 36.5867454,
+  "lon": 31.8667473,
+  "tags": {
+    "name:en": "Saphir hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5607049922,
+  "lat": 36.6389867,
+  "lon": 31.7426323,
+  "tags": {
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 5614882121,
+  "lat": 36.5483885,
+  "lon": 31.9827778,
+  "tags": {
+    "name:en": "KLEOPATRA BLUE HAWAI HOTEL",
+    "toilets:wheelchair": "yes",
+    "tourism": "hotel",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5624434322,
+  "lat": 36.5235791,
+  "lon": 32.0566956,
+  "tags": {
+    "name": "Dim Villalari",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 5635720425,
+  "lat": 36.5257769,
+  "lon": 32.0509197,
+  "tags": {
+    "name:en": "Kemalhan hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5635720427,
+  "lat": 36.5842071,
+  "lon": 31.8748477,
+  "tags": {
+    "internet_access": "yes",
+    "name": "Xeno Eftalia resort",
+    "name:en": "Xeno Eftalia resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5635720428,
+  "lat": 36.5252532,
+  "lon": 32.0519173,
+  "tags": {
+    "name:en": "Best Alanya hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5635720523,
+  "lat": 36.5491613,
+  "lon": 31.9853631,
+  "tags": {
+    "name:en": "Kleopatra Moon",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5657583221,
+  "lat": 36.5891485,
+  "lon": 31.8605809,
+  "tags": {
+    "name:en": "The Garden Beach Hotel 5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5676226435,
+  "lat": 36.5517946,
+  "lon": 31.9866942,
+  "tags": {
+    "check_date": "2023-02-19",
+    "name": "Margarita",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5676697121,
+  "lat": 36.5417904,
+  "lon": 31.9914051,
+  "tags": {
+    "name:en": "Sunny hill alya hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5692530521,
+  "lat": 36.5268247,
+  "lon": 32.0480994,
+  "tags": {
+    "check_date": "2025-08-12",
+    "name": "Angel Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5692544821,
+  "lat": 36.5496212,
+  "lon": 31.9805447,
+  "tags": {
+    "name": "Anjeliq Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5704461222,
+  "lat": 36.5816822,
+  "lon": 31.8854805,
+  "tags": {
+    "name:en": "Bayar garden beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5730474724,
+  "lat": 36.5239829,
+  "lon": 32.0575774,
+  "tags": {
+    "name": "Green Life Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5732716721,
+  "lat": 36.6063957,
+  "lon": 31.7783118,
+  "tags": {
+    "name:en": "Alonya beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5736931834,
+  "lat": 36.6064391,
+  "lon": 31.7781674,
+  "tags": {
+    "name:en": "Alonya beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5767448954,
+  "lat": 36.4806468,
+  "lon": 32.1070832,
+  "tags": {
+    "name:en": "klas dom annex suite",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5770925253,
+  "lat": 36.5318241,
+  "lon": 32.0402618,
+  "tags": {
+    "name:en": "Emir Fosse Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5791967753,
+  "lat": 36.5547695,
+  "lon": 31.9718720,
+  "tags": {
+    "check_date": "2023-02-17",
+    "name:en": "kleopatra life hotel",
+    "stars": "4",
+    "tourism": "hotel",
+    "wheelchair": "yes",
+    "wikidata": "Q111856516"
+  }
+},
+{
+  "type": "node",
+  "id": 5813055634,
+  "lat": 36.5920795,
+  "lon": 31.8469362,
+  "tags": {
+    "check_date": "2025-08-11",
+    "name": "Albahir Deluxe Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5813271703,
+  "lat": 36.6226154,
+  "lon": 31.7655475,
+  "tags": {
+    "name": "Kolibri Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5864545485,
+  "lat": 36.6217850,
+  "lon": 31.7750455,
+  "tags": {
+    "name": "Orion city",
+    "name:ru": "Орион сити",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 5897037785,
+  "lat": 36.5389900,
+  "lon": 32.0369225,
+  "tags": {
+    "name:en": "Mitos Hotel Apartments",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5915847885,
+  "lat": 36.4843734,
+  "lon": 32.1087620,
+  "tags": {
+    "addr:street": "212 Nolu Sok.",
+    "email": "mymarine@umitli.com.tr",
+    "internet_access": "wlan",
+    "name": "My Marine Residence",
+    "name:ru": "Май Марин Резиденс",
+    "phone": "+902425283742",
+    "tourism": "apartment",
+    "website": "http://www.mymarineresidence.com.tr"
+  }
+},
+{
+  "type": "node",
+  "id": 5957369586,
+  "lat": 36.6102137,
+  "lon": 31.8515941,
+  "tags": {
+    "name": "taurus Sea View Resort",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 5957384385,
+  "lat": 36.6088921,
+  "lon": 31.8531526,
+  "tags": {
+    "name": "Dream Homes 2",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6030193485,
+  "lat": 36.5341632,
+  "lon": 32.0397447,
+  "tags": {
+    "addr:street": "Atilla Caddesi",
+    "internet_access": "wlan",
+    "name:en": "Mitos apart & hotel",
+    "opening_hours": "24/7",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6038647785,
+  "lat": 36.5442363,
+  "lon": 32.0112773,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:postcode": "07400",
+    "addr:street": "Yenilmez Caddesi",
+    "contact:phone": "+90 242 512 30 36",
+    "internet_access": "wlan",
+    "name": "Deniz Apart Otel",
+    "name:en": "Deniz Apartments",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6087765656,
+  "lat": 36.3903692,
+  "lon": 32.1849933,
+  "tags": {
+    "name": "Serdir",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6237525490,
+  "lat": 36.5456841,
+  "lon": 31.9899861,
+  "tags": {
+    "check_date": "2025-04-26",
+    "name": "Aslan Corner Hotels",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6274599387,
+  "lat": 36.5360931,
+  "lon": 32.0363302,
+  "tags": {
+    "name": "AKAR HOTEL",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6372748986,
+  "lat": 36.5495194,
+  "lon": 31.9812752,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Alaaddin Sokak",
+    "name:en": "Bilkay hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6421672785,
+  "lat": 36.5870109,
+  "lon": 31.8647689,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Palmeras Beach Hotel&Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6477396485,
+  "lat": 36.5476891,
+  "lon": 31.9821376,
+  "tags": {
+    "check_date": "2025-08-14",
+    "internet_access": "wlan",
+    "name": "Azak BEACH HOTEL & SPA",
+    "opening_hours": "24/7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6503035085,
+  "lat": 36.5491867,
+  "lon": 31.9857790,
+  "tags": {
+    "addr:street": "Sevindik Sokak",
+    "internet_access": "wlan",
+    "name": "Otel Azelia",
+    "name:en": "Kleopatra Togan Suit Hotel",
+    "name:tr": "Otel Azelia (Kleopatra Togan Suit)",
+    "opening_hours": "24/7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6503502585,
+  "lat": 36.5491851,
+  "lon": 31.9852252,
+  "tags": {
+    "addr:street": "Sevindik Sokak",
+    "internet_access": "wlan",
+    "name": "Cleopatra Togan Suit",
+    "name:en": "Kleopatra Togan Suit Hotel (Azelia)",
+    "name:tr": "Cleopatra Togan Suit (Azelia)",
+    "opening_hours": "24/7",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6509056785,
+  "lat": 36.5451602,
+  "lon": 31.9876186,
+  "tags": {
+    "name": "Saray otel",
+    "name:en": "Saray hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6514748686,
+  "lat": 36.5289142,
+  "lon": 32.0447975,
+  "tags": {
+    "name:en": "San Francisco Beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6514752585,
+  "lat": 36.5872867,
+  "lon": 31.8644424,
+  "tags": {
+    "name:en": "Palmeras beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6515482985,
+  "lat": 36.5258705,
+  "lon": 32.0514477,
+  "tags": {
+    "name:en": "Bora Bora Butik Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6515483387,
+  "lat": 36.5497864,
+  "lon": 32.0077273,
+  "tags": {
+    "name:en": "Kardelen Apart Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6516771885,
+  "lat": 36.5899614,
+  "lon": 31.8611177,
+  "tags": {
+    "name:en": "Solis Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6517957486,
+  "lat": 36.5397320,
+  "lon": 32.0280766,
+  "tags": {
+    "name:en": "Asem Beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6532857286,
+  "lat": 36.5821420,
+  "lon": 31.8853182,
+  "tags": {
+    "name:en": "Ganita Holiday Village",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6532857385,
+  "lat": 36.5234398,
+  "lon": 32.0628096,
+  "tags": {
+    "name:en": "Club Sunny World",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6535962885,
+  "lat": 36.5259580,
+  "lon": 32.0801700,
+  "tags": {
+    "name": "Campus Hill hotel",
+    "name:en": "Campus Hill hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6547667985,
+  "lat": 36.5771921,
+  "lon": 31.8902568,
+  "tags": {
+    "name:en": "Limonchello",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6551271486,
+  "lat": 36.5402461,
+  "lon": 32.0344905,
+  "tags": {
+    "name": "Riverside Apartments",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6552344286,
+  "lat": 36.4992064,
+  "lon": 32.0836922,
+  "tags": {
+    "addr:postcode": "07400",
+    "addr:street": "Antalya-Mersin Yolu",
+    "name": "Sunstar Resort",
+    "name:en": "Sunstar Resort Hotel",
+    "opening_hours": "24/7",
+    "phone": "090 2425287390",
+    "tourism": "hotel",
+    "website": "https://sunstarresort.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6556493985,
+  "lat": 36.4802843,
+  "lon": 32.1034559,
+  "tags": {
+    "name": "VIVA BEACH",
+    "name:en": "High Garden Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6567342085,
+  "lat": 36.6518913,
+  "lon": 31.6684127,
+  "tags": {
+    "internet_access": "wlan",
+    "name:ru": "Меридиа бич",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6584588586,
+  "lat": 36.4830245,
+  "lon": 32.1088368,
+  "tags": {
+    "name:en": "Apollo residents",
+    "name:ru": "Аполло Резидентс",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6591222904,
+  "lat": 36.5546708,
+  "lon": 31.9721012,
+  "tags": {
+    "building:levels": "6",
+    "check_date": "2023-02-06",
+    "name:en": "Kleopatra Ada Beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6594152185,
+  "lat": 36.5347034,
+  "lon": 32.0369696,
+  "tags": {
+    "name:en": "Grand Atilla hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6594874085,
+  "lat": 36.5432482,
+  "lon": 32.0181172,
+  "tags": {
+    "name:en": "Rosella Apart & Hotel",
+    "phone": "+90 242 512 23 99",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6597481986,
+  "lat": 36.5449556,
+  "lon": 32.0175774,
+  "tags": {
+    "name:en": "Arsi Sweet Suite hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6612717585,
+  "lat": 36.6235160,
+  "lon": 31.7731646,
+  "tags": {
+    "addr:street": "Gozde",
+    "name": "Hilltop 1",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6654766863,
+  "lat": 36.5545144,
+  "lon": 31.9723213,
+  "tags": {
+    "name": "Kleopatra Balık Hotel ***",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6681908687,
+  "lat": 36.5473588,
+  "lon": 31.9842079,
+  "tags": {
+    "building:levels": "6",
+    "check_date": "2025-01-02",
+    "name:en": "Grand Zaman Beach hotel",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6681970986,
+  "lat": 36.5468418,
+  "lon": 31.9842426,
+  "tags": {
+    "name:en": "Hatipoglu Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6697361385,
+  "lat": 36.5431866,
+  "lon": 32.0180984,
+  "tags": {
+    "name:en": "Rosella Suite Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6699818892,
+  "lat": 36.5035590,
+  "lon": 32.0795582,
+  "tags": {
+    "email": "mikado.alanya@gmail.com",
+    "internet_access": "wlan",
+    "name:en": "Mikado beach hotel",
+    "phone": "+902425181929",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6710251698,
+  "lat": 36.5494474,
+  "lon": 32.0146054,
+  "tags": {
+    "addr:postcode": "07400",
+    "internet_access": "wlan",
+    "name": "Isabella Apart Otel",
+    "name:en": "Isabella suit hotel",
+    "opening_hours": "24/7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6732741686,
+  "lat": 36.5877751,
+  "lon": 31.8650588,
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "Infinity Beach Hotel 4****",
+    "name:en": "Infinity Beach Hotel 4****",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6732742286,
+  "lat": 36.6650253,
+  "lon": 31.6514950,
+  "tags": {
+    "name:en": "Perre Delta Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6745676824,
+  "lat": 36.5849952,
+  "lon": 31.8762103,
+  "tags": {
+    "addr:housenumber": "корпус А",
+    "description": "корпус А: заселение, ресторан, бар, бассейн.",
+    "name": "Nergis Butik Hotel A",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6745679167,
+  "lat": 36.5841241,
+  "lon": 31.8758658,
+  "tags": {
+    "description": "Nergis butik hotel, корпус B, бассейн, бар.",
+    "name": "Nergis Butik Hotel B",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6750546686,
+  "lat": 36.5947425,
+  "lon": 31.8362838,
+  "tags": {
+    "name:en": "Xoria Deluxe Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6775944285,
+  "lat": 36.6430536,
+  "lon": 31.7060628,
+  "tags": {
+    "name:en": "Perre Delta Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6801674585,
+  "lat": 36.5487623,
+  "lon": 32.0142868,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Orient Suite",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6867905785,
+  "lat": 36.5303210,
+  "lon": 32.0429661,
+  "tags": {
+    "name": "Grand Bayar Hotel",
+    "name:en": "Grand Bayar Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6883325485,
+  "lat": 36.5320491,
+  "lon": 32.0402687,
+  "tags": {
+    "name:ru": "Античный римский дворец",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6898169187,
+  "lat": 36.5476832,
+  "lon": 31.9872558,
+  "tags": {
+    "check_date": "2025-01-03",
+    "name": "Alanya Damlataş apart hotel",
+    "name:en": "Alanya Damlataş apart hotel",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 6906166695,
+  "lat": 36.5460274,
+  "lon": 32.0085292,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Bonapart Sealine Hotel",
+    "opening_hours": "24/7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 7043155042,
+  "lat": 36.5349124,
+  "lon": 32.0371251,
+  "tags": {
+    "name": "Özgür Bey Spa Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 7083997786,
+  "lat": 36.6184088,
+  "lon": 31.7798117,
+  "tags": {
+    "addr:postcode": "07000",
+    "addr:street": "Mehmet Akif Caddesi",
+    "internet_access": "wlan",
+    "name": "Emerald Dreams",
+    "name:en": "Emerald Dreams Apartment",
+    "name:tr": "Emerald Dreams Apartment",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 7816755085,
+  "lat": 36.5422086,
+  "lon": 32.0309836,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:postcode": "07425",
+    "addr:street": "Çiğdem Sk.",
+    "internet_access": "wlan",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 7817101585,
+  "lat": 36.5260247,
+  "lon": 32.0525221,
+  "tags": {
+    "name:ar": "منزلي",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 7854510885,
+  "lat": 36.5862170,
+  "lon": 31.8719707,
+  "tags": {
+    "name:en": "Hedef resort and spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 7903579885,
+  "lat": 36.5502087,
+  "lon": 31.9793345,
+  "tags": {
+    "check_date": "2023-02-02",
+    "name": "Cleopatra golden beach",
+    "name:ru": "аланья Клеопатра Голден бич",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8002116285,
+  "lat": 36.5445805,
+  "lon": 31.9880330,
+  "tags": {
+    "name:en": "Kleopatra bebek hotel",
+    "tourism": "hotel",
+    "wikidata": "Q111856506"
+  }
+},
+{
+  "type": "node",
+  "id": 8012704485,
+  "lat": 36.4778613,
+  "lon": 32.1129735,
+  "tags": {
+    "name": "happy family",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 8260301637,
+  "lat": 36.5532628,
+  "lon": 31.9753317,
+  "tags": {
+    "name:en": "Kleopatra Safir",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 8482217817,
+  "lat": 36.5811705,
+  "lon": 31.8897406,
+  "tags": {
+    "name:en": "Elite Luxure Suite & Spa hotel 5\"",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8519848917,
+  "lat": 36.6237189,
+  "lon": 31.7633980,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Incekum Su Hotel",
+    "phone": "+902422120389",
+    "tourism": "hotel",
+    "website": "http://incekumsuhotel.com"
+  }
+},
+{
+  "type": "node",
+  "id": 8932786117,
+  "lat": 36.5248948,
+  "lon": 32.0545092,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Bin Billa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8960913744,
+  "lat": 36.5439741,
+  "lon": 32.0157364,
+  "tags": {
+    "name": "Alanya Beach Hotel",
+    "phone": "+90 242 513 76 01",
+    "tourism": "hotel",
+    "website": "https://alanyabeachotel.com/",
+    "wikidata": "Q111998051"
+  }
+},
+{
+  "type": "node",
+  "id": 8960913745,
+  "lat": 36.5436362,
+  "lon": 32.0153158,
+  "tags": {
+    "beds": "526",
+    "brand": "Eftalia Hotels",
+    "name": "Eftalia Aytur",
+    "rooms": "222",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "https://eftaliahotels.com/en/hotels/eftalia-downtown-hotel/",
+    "wikidata": "Q111400055"
+  }
+},
+{
+  "type": "node",
+  "id": 8960913746,
+  "lat": 36.5440677,
+  "lon": 32.0154575,
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "3",
+    "addr:street": "Saraçoğlu Caddesi",
+    "name": "Doris Aytur City",
+    "phone": "+90 242 5193971",
+    "rooms": "154",
+    "tourism": "hotel",
+    "website": "https://www.dorisayturcity.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8960913749,
+  "lat": 36.5443861,
+  "lon": 32.0152590,
+  "tags": {
+    "contact:instagram": "https://www.instagram.com/nassuite/",
+    "name": "NAS Suite",
+    "phone": "+90 543 511 21 41",
+    "tourism": "hotel",
+    "website": "https://www.nassuite.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8960913757,
+  "lat": 36.5439019,
+  "lon": 32.0133600,
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "101",
+    "addr:street": "Ahmet Tokuş Bulvarı",
+    "name": "Barhan Hotel",
+    "rooms": "53",
+    "tourism": "hotel",
+    "website:booking": "https://www.booking.com/hotel/tr/barhan-alanya.html"
+  }
+},
+{
+  "type": "node",
+  "id": 9158241217,
+  "lat": 36.5468946,
+  "lon": 32.0077698,
+  "tags": {
+    "name": "Hisar Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9326615692,
+  "lat": 36.6066174,
+  "lon": 31.7787675,
+  "tags": {
+    "addr:neighbourhood": "Türkler Mh. Gölcük Cd. No:11",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Selene Beach & Spa Hotel",
+    "rooms": "230",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9398084517,
+  "lat": 36.5310277,
+  "lon": 32.0435537,
+  "tags": {
+    "addr:housenumber": "64/1",
+    "addr:postcode": "07400",
+    "addr:street": "Fatih Cd.",
+    "internet_access": "wlan",
+    "name:en": "Granada Boutique Residence",
+    "name:ru": "Гранада Бутик Резиденсе",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9439866117,
+  "lat": 36.5308521,
+  "lon": 32.0436715,
+  "tags": {
+    "addr:housenumber": "64/1",
+    "addr:postcode": "07400",
+    "addr:street": "Fatih Cd.",
+    "internet_access": "wlan",
+    "name:en": "Granada Boutique Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9519056317,
+  "lat": 36.5309232,
+  "lon": 32.0435979,
+  "tags": {
+    "addr:housenumber": "64/1",
+    "addr:postcode": "07469",
+    "addr:street": "Fatih Cd.",
+    "internet_access": "wlan",
+    "name:en": "GRANADA BOUTIQUE RESIDENCE",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9685864917,
+  "lat": 36.5455729,
+  "lon": 31.9873135,
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:postcode": "07400",
+    "addr:street": "912. Sokak",
+    "name": "Saray Apart Otel",
+    "tourism": "hotel",
+    "wikidata": "Q111856504"
+  }
+},
+{
+  "type": "node",
+  "id": 9768777117,
+  "lat": 36.4813481,
+  "lon": 32.1120507,
+  "tags": {
+    "addr:street": "Sarihasanli Cd.",
+    "name": "BEYKONAK EVLERİ SİTESİ",
+    "name:en": "BEYKONAK",
+    "name:ru": "Бейконак",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9811464817,
+  "lat": 36.6208517,
+  "lon": 31.7662161,
+  "tags": {
+    "addr:housenumber": "07410",
+    "addr:street": "Avsallar",
+    "internet_access": "wlan",
+    "name:en": "Sun Maritim Hotel",
+    "tourism": "hotel",
+    "website": "http://www.sunmaritim.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9910434117,
+  "lat": 36.5090330,
+  "lon": 32.0728892,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9925393918,
+  "lat": 36.5475808,
+  "lon": 32.0058126,
+  "tags": {
+    "address": "Şekerhane, Hacet Cd. No:69, 07425 Alanya/Antalya, Tyrkiet",
+    "name": "Iris Apart Hotel",
+    "phone": "+902425133906",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9926916619,
+  "lat": 36.5310595,
+  "lon": 32.0435590,
+  "tags": {
+    "addr:housenumber": "64/1",
+    "addr:postcode": "07400",
+    "addr:street": "Fatih Cd.",
+    "internet_access": "wlan",
+    "name:en": "Granada Boutique Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9981155424,
+  "lat": 36.5482422,
+  "lon": 31.9817682,
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 9997552623,
+  "lat": 36.5311351,
+  "lon": 32.0461302,
+  "tags": {
+    "name:en": "Sea Star Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9997954823,
+  "lat": 36.5393125,
+  "lon": 31.9974348,
+  "tags": {
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 9998031117,
+  "lat": 36.5419510,
+  "lon": 32.0288965,
+  "tags": {
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10012341617,
+  "lat": 36.4999075,
+  "lon": 32.0887271,
+  "tags": {
+    "addr:street": "Atatürk Cd.",
+    "name:ar": "شقة تركيًا",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10043007417,
+  "lat": 36.6610416,
+  "lon": 31.6551641,
+  "tags": {
+    "name": "Galeri",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10106596318,
+  "lat": 36.6502827,
+  "lon": 31.6736542,
+  "tags": {
+    "name": "sea life buket",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10142552617,
+  "lat": 36.4776758,
+  "lon": 32.1119697,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:street": "222 Nolu Sokak",
+    "name:en": "Jasmine city life",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10235538310,
+  "lat": 36.4907977,
+  "lon": 32.1166748,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:postcode": "07460",
+    "addr:street": "233 Sokak",
+    "name:en": "Exodus Residence Apartments",
+    "name:ru": "Exodus Residence Апартаменты",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10272016209,
+  "lat": 36.5384355,
+  "lon": 32.0391279,
+  "tags": {
+    "name:en": "Bella Rose Apart Hotel",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10281999809,
+  "lat": 36.5483586,
+  "lon": 31.9831069,
+  "tags": {
+    "name": "Miray hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10282005209,
+  "lat": 36.5484805,
+  "lon": 31.9815439,
+  "tags": {
+    "check_date": "2024-12-19",
+    "name": "Xperia Saray beach hotel",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10565873577,
+  "lat": 36.5425144,
+  "lon": 31.9896243,
+  "tags": {
+    "building:levels": "6",
+    "check_date": "2023-01-29",
+    "name": "Kleopatra Atlas hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10586987505,
+  "lat": 36.5445520,
+  "lon": 32.0035720,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "Açikalin Sokak",
+    "internet_access": "wlan",
+    "name": "Gurses Life Otel",
+    "name:en": "Gürses Life Hotel",
+    "name:ru": "Gürses Life Hotel",
+    "name:tr": "Gürses Life Hotel",
+    "opening_hours": "24/7",
+    "tourism": "hotel",
+    "website": "https://gurseslifehotel.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10589583305,
+  "lat": 36.5485980,
+  "lon": 31.9865228,
+  "tags": {
+    "addr:street": "Oral Sokak",
+    "internet_access": "wlan",
+    "name": "Safran Apart hotel",
+    "name:en": "Safran Apart hotel",
+    "name:ru": "Сафран Апарт отель",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10603686517,
+  "lat": 36.5513246,
+  "lon": 31.9792121,
+  "tags": {
+    "check_date": "2023-02-03",
+    "name": "Özcan",
+    "name:tr": "Özcan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10604343032,
+  "lat": 36.5520477,
+  "lon": 31.9780196,
+  "tags": {
+    "check_date": "2023-02-03",
+    "name": "Yıldız Safir Ap",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10610672307,
+  "lat": 36.5586736,
+  "lon": 31.9635597,
+  "tags": {
+    "check_date": "2023-02-06",
+    "name": "Kleopatra Palmera beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10610672310,
+  "lat": 36.5567177,
+  "lon": 31.9673539,
+  "tags": {
+    "building:levels": "3",
+    "check_date": "2023-02-06",
+    "contact:email": "info@muzhotel.com",
+    "contact:phone": "+90 242 606 14 03",
+    "fixme": "House number 5, yellow walls",
+    "name": "Hotel Muz",
+    "tourism": "hotel",
+    "website": "https://www.muzhotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10610672311,
+  "lat": 36.5550001,
+  "lon": 31.9715103,
+  "tags": {
+    "building:levels": "6",
+    "check_date": "2023-02-17",
+    "name": "Melissa",
+    "name:tr": "Melissa",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10610672312,
+  "lat": 36.5548878,
+  "lon": 31.9717445,
+  "tags": {
+    "addr:housenumber": "226",
+    "addr:street": "Atatürk Bulvarı",
+    "check_date": "2023-02-17",
+    "name": "Celine",
+    "name:tr": "Celine",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10632869569,
+  "lat": 36.5528935,
+  "lon": 31.9755040,
+  "tags": {
+    "check_date": "2023-02-09",
+    "name": "Belle ocean apart hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10636196584,
+  "lat": 36.5541130,
+  "lon": 31.9793474,
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "1509. Sokak",
+    "check_date": "2023-02-10",
+    "name": "Anemon Residence",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10649078394,
+  "lat": 36.5532938,
+  "lon": 31.9762677,
+  "tags": {
+    "check_date": "2023-02-10",
+    "name": "Hakan pansiyon",
+    "name:tr": "Hakan pansiyon",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10649078398,
+  "lat": 36.5426838,
+  "lon": 31.9958270,
+  "tags": {
+    "check_date": "2025-04-24",
+    "name": "Günaydın",
+    "phone": "+90 242 513 00 08",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10651180320,
+  "lat": 36.5555449,
+  "lon": 31.9781563,
+  "tags": {
+    "check_date": "2026-01-08",
+    "name": "Best life apart otel",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10651999252,
+  "lat": 36.5501399,
+  "lon": 31.9809357,
+  "tags": {
+    "check_date": "2023-02-12",
+    "name": "Aria Riva",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10655635483,
+  "lat": 36.5501687,
+  "lon": 31.9805413,
+  "tags": {
+    "check_date": "2023-02-13",
+    "name": "Üstün otel",
+    "name:tr": "Üstün otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10671214860,
+  "lat": 36.5484889,
+  "lon": 31.9826207,
+  "tags": {
+    "check_date": "2023-02-16",
+    "name": "Alaiye Kleopatra",
+    "stars": "3",
+    "tourism": "hotel",
+    "wikidata": "Q111400067"
+  }
+},
+{
+  "type": "node",
+  "id": 10671214870,
+  "lat": 36.5465467,
+  "lon": 31.9846525,
+  "tags": {
+    "check_date": "2023-02-16",
+    "name": "Riviera Zen",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10673866465,
+  "lat": 36.5533174,
+  "lon": 31.9757194,
+  "tags": {
+    "check_date": "2023-02-17",
+    "name": "Jasmine Kleopatra apt.",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10673866466,
+  "lat": 36.5535925,
+  "lon": 31.9740988,
+  "tags": {
+    "check_date": "2024-12-24",
+    "name": "Kleopatra Royal Palm",
+    "stars": "4",
+    "tourism": "hotel",
+    "wikidata": "Q111400069"
+  }
+},
+{
+  "type": "node",
+  "id": 10683130304,
+  "lat": 36.5521126,
+  "lon": 31.9869793,
+  "tags": {
+    "check_date": "2023-02-19",
+    "name": "Cleopatra aqua",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10686165155,
+  "lat": 36.5589939,
+  "lon": 31.9639043,
+  "tags": {
+    "check_date": "2023-02-22",
+    "name": "Royal hotel",
+    "phone": "+90 536 289 56 04",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10691141275,
+  "lat": 36.5505607,
+  "lon": 31.9796157,
+  "tags": {
+    "check_date": "2023-02-24",
+    "name": "Cleopatra golden beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10691141280,
+  "lat": 36.5493349,
+  "lon": 31.9811348,
+  "tags": {
+    "check_date": "2026-05-16",
+    "name": "Delfino boutique apart otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10701796283,
+  "lat": 36.5521810,
+  "lon": 31.9800513,
+  "tags": {
+    "check_date": "2023-03-01",
+    "name": "Zafer apart otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10701796284,
+  "lat": 36.5528022,
+  "lon": 31.9797180,
+  "tags": {
+    "check_date": "2023-03-01",
+    "name": "Ahi apart otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10702207950,
+  "lat": 36.5510964,
+  "lon": 31.9790922,
+  "tags": {
+    "check_date": "2023-03-01",
+    "name": "Cleopatra Ada apart hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10719326861,
+  "lat": 36.5564685,
+  "lon": 31.9849571,
+  "tags": {
+    "check_date": "2025-08-10",
+    "name": "Best house apart otel 2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10723899672,
+  "lat": 36.5478802,
+  "lon": 31.9864528,
+  "tags": {
+    "check_date": "2023-03-09",
+    "name": "Le Moral apart otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10809398073,
+  "lat": 36.5911102,
+  "lon": 31.8547374,
+  "tags": {
+    "addr:city": "ANTALYA",
+    "addr:district": "ALANYA",
+    "addr:housenumber": "33",
+    "addr:neighbourhood": "Konaklı Mahallesi No:",
+    "addr:postcode": "07475",
+    "addr:street": "Mustafa Kemal Bulvarı",
+    "brand": "3* LI OTEL",
+    "email": "info@demarehotel.com.tr",
+    "name": "De Mare Family Hotel",
+    "tourism": "hotel",
+    "website": "http://www.demarehotel.com.tr"
+  }
+},
+{
+  "type": "node",
+  "id": 10827173405,
+  "lat": 36.5485182,
+  "lon": 31.9857068,
+  "tags": {
+    "addr:housenumber": "11",
+    "addr:street": "Fatma Sadullahoğlu Sokak",
+    "check_date": "2025-01-03",
+    "internet_access": "wlan",
+    "name:en": "Kandelor Hotel",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10857634605,
+  "lat": 36.6401809,
+  "lon": 31.7395401,
+  "tags": {
+    "internet_access": "wlan",
+    "name:en": "Aska Bayview Resort",
+    "name:ru": "Aska Bayview Resort",
+    "tourism": "hotel",
+    "website": "https://askahotels.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10879416605,
+  "lat": 36.4633690,
+  "lon": 32.1225665,
+  "tags": {
+    "addr:street": "Kanuni Cd., 25",
+    "name:en": "Yenisey Yaparli Family",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 10914906005,
+  "lat": 36.5301693,
+  "lon": 32.0467083,
+  "tags": {
+    "addr:street": "Antalya, Alanya, Tosmur Mah., 6 Sok., 5",
+    "name:en": "Simply Fine Hotel",
+    "phone": "+90 242 606 17 10",
+    "tourism": "hotel",
+    "website": "https://www.simplyfinehotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10970899605,
+  "lat": 36.5312235,
+  "lon": 32.0421594,
+  "tags": {
+    "addr:housenumber": "4",
+    "addr:postcode": "07400",
+    "addr:street": "Oerl Erkenschwick Cd.",
+    "internet_access": "wlan",
+    "name": "Kaila Beach Hotel",
+    "opening_hours": "24/7",
+    "phone": "+90 242 514 30 90",
+    "tourism": "hotel",
+    "website": "https://www.kailabeachhotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11003175907,
+  "lat": 36.5477575,
+  "lon": 31.9867112,
+  "tags": {
+    "check_date": "2025-01-03",
+    "name": "My Home Apart Hotel",
+    "name:en": "My Home Apart Hotel",
+    "name:ru": "My Home Apart Hotel",
+    "tourism": "apartment",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11028583105,
+  "lat": 36.5307711,
+  "lon": 32.0494084,
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:postcode": "07450",
+    "addr:street": "Sekmen Sk.",
+    "internet_access": "wlan",
+    "name": "Умут апартаменты",
+    "name:en": "Umut apartmani",
+    "name:ru": "Умут апартаменты",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "node",
+  "id": 11253627537,
+  "lat": 36.6061621,
+  "lon": 31.7781414,
+  "tags": {
+    "addr:postcode": "07400",
+    "internet_access": "wlan",
+    "name:en": "Crystal Land of Paradise",
+    "opening_hours": "24/7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11253630937,
+  "lat": 36.6077623,
+  "lon": 31.7849354,
+  "tags": {
+    "addr:postcode": "07407",
+    "contact:instagram": "adinhotel",
+    "internet_access": "wlan",
+    "name:en": "Adin Beach Hotel",
+    "opening_hours": "24/7",
+    "phone": "4447107",
+    "tourism": "hotel",
+    "website": "https://adinhotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11308130495,
+  "lat": 36.4838331,
+  "lon": 32.1027579,
+  "tags": {
+    "check_date": "2023-11-02",
+    "name": "Green house city hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11364020928,
+  "lat": 36.6686078,
+  "lon": 32.1634889,
+  "tags": {
+    "name": "The Mountain House Alanya",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11508187989,
+  "lat": 36.5894679,
+  "lon": 31.8568976,
+  "tags": {
+    "contact:email": "reservation@clubturtas.com",
+    "contact:phone": "+90 242 225 00 24",
+    "name": "Club Turtaş Beach Hotel",
+    "tourism": "hotel",
+    "website": "https://clubturtas.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11750949104,
+  "lat": 36.5831734,
+  "lon": 31.8762552,
+  "tags": {
+    "name": "Serenity Queen Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11881829569,
+  "lat": 36.5867002,
+  "lon": 31.8780294,
+  "tags": {
+    "name": "Numa Konaktepe",
+    "tourism": "hotel",
+    "website": "http://www.numakonaktepe.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12208952101,
+  "lat": 36.6477854,
+  "lon": 31.6795091,
+  "tags": {
+    "name": "A Good Life Utopia Family",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12434260691,
+  "lat": 36.5481620,
+  "lon": 31.9819094,
+  "tags": {
+    "check_date": "2024-12-19",
+    "name": "Şavk",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12437158732,
+  "lat": 36.5347064,
+  "lon": 31.9973443,
+  "tags": {
+    "check_date": "2024-12-20",
+    "name": "Villa Turka",
+    "tourism": "hotel",
+    "wheelchair": "no",
+    "wikidata": "Q111856520"
+  }
+},
+{
+  "type": "node",
+  "id": 12471327352,
+  "lat": 36.5515729,
+  "lon": 31.9810586,
+  "tags": {
+    "check_date": "2025-01-03",
+    "name": "Elite luxury suites",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12471327360,
+  "lat": 36.5482970,
+  "lon": 31.9854661,
+  "tags": {
+    "check_date": "2025-01-03",
+    "name": "Grand zaman annex",
+    "tourism": "hotel",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 12471695527,
+  "lat": 36.5500194,
+  "lon": 31.9829872,
+  "tags": {
+    "check_date": "2025-01-03",
+    "name": "Hildegard hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12471695530,
+  "lat": 36.5513863,
+  "lon": 31.9812356,
+  "tags": {
+    "check_date": "2025-01-03",
+    "name": "Privé Cleopatra",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12784065192,
+  "lat": 36.5430279,
+  "lon": 31.9948977,
+  "tags": {
+    "check_date": "2025-04-29",
+    "name": "Alanya Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12784065196,
+  "lat": 36.5434589,
+  "lon": 31.9923962,
+  "tags": {
+    "check_date": "2025-04-24",
+    "name": "Avlion",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12881602448,
+  "lat": 36.5430808,
+  "lon": 31.9887972,
+  "tags": {
+    "name": "La Gaia Boutique__Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13061418702,
+  "lat": 36.5489920,
+  "lon": 31.9969740,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:postcode": "07400",
+    "addr:street": "Şehit Ahmed Gündoğmuş Sokak",
+    "internet_access": "wlan",
+    "name": "Alanya Sunset Apart-Hotels",
+    "phone": "+90 546 830 12 77",
+    "tourism": "hotel",
+    "website": "https://alanyasunset.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13076026201,
+  "lat": 36.5357410,
+  "lon": 32.0364984,
+  "tags": {
+    "addr:street": "Mesut Caddesi",
+    "name": "Oba Star Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13094069246,
+  "lat": 36.6037290,
+  "lon": 31.8084565,
+  "tags": {
+    "addr:neighbourhood": "Türkle Mah. Kargı Çayı Cad. No:10",
+    "contact:facebook": "https://www.facebook.com/azuraworldhotel/",
+    "email": "info@azuraworldhotel.com",
+    "name": "AZURA WORLD HOTEL",
+    "phone": "+90 242 528 88 88",
+    "tourism": "hotel",
+    "website": "https://azuraworldhotel.com/en"
+  }
+},
+{
+  "type": "node",
+  "id": 13161990424,
+  "lat": 36.5986878,
+  "lon": 31.8245662,
+  "tags": {
+    "addr:city": "antalya",
+    "addr:district": "alanya",
+    "addr:neighbourhood": "Türkler",
+    "addr:street": "Atatürk caddesi",
+    "brand": "Eftalia Hotels",
+    "email": "contact@eftaliahotels.com",
+    "internet_access": "wlan",
+    "name": "Eftalia Sol Hotel",
+    "phone": "+90 242 444 66 07",
+    "rooms": "450",
+    "tourism": "hotel",
+    "website": "https://www.eftaliahotels.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13257411415,
+  "lat": 36.6516230,
+  "lon": 31.6673494,
+  "tags": {
+    "addr:street": "Okurcalar Mah, Karaburun Mevkii, 1023 Sok No:17, 07410 Alanya/Antalya, Турция",
+    "name": "Seaphoria Beach Resort",
+    "phone": "+90 242 587 11 12",
+    "tourism": "hotel",
+    "website": "https://seaphoriabeach.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13430148301,
+  "lat": 36.5514435,
+  "lon": 31.9846854,
+  "tags": {
+    "name": "Club Sidar",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13800409201,
+  "lat": 36.5351383,
+  "lon": 32.0410756,
+  "tags": {
+    "addr:housenumber": "24",
+    "addr:postcode": "07400",
+    "addr:street": "Hacıkadiroğlu Caddesi",
+    "internet_access": "wlan",
+    "name": "Oba Time Hotel",
+    "phone": "+902422252530",
+    "tourism": "hotel",
+    "website": "https://www.obatimehotel.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13986643685,
+  "lat": 36.5080253,
+  "lon": 32.0735821,
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "129",
+    "addr:neighbourhood": "Kestel",
+    "addr:postcode": "07400",
+    "addr:street": "Sahil Caddesi",
+    "air_conditioning": "yes",
+    "bar": "yes",
+    "brand": "Arsi Hotels",
+    "email": "worldhotel07@gmail.com",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "World Star Beach Resort & Spa",
+    "opening_hours": "24/7",
+    "phone": "+902425245934",
+    "rooms": "500",
+    "tourism": "hotel",
+    "website": "https://arsihotels.com/otellerimiz/world-star-beach-resort-spa"
+  }
+},
+{
+  "type": "node",
+  "id": 13995909397,
+  "lat": 36.5445720,
+  "lon": 32.0110700,
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "7",
+    "addr:postcode": "07400",
+    "addr:street": "Yenilmez Caddesi",
+    "brand": "Dublin Hotel Alanya",
+    "email": "dublinhotelalanya@gmail.com",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Dublin Hotel Alanya",
+    "opening_hours": "24/7",
+    "tourism": "hotel",
+    "website": "https://dublinhotelalanya.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13998459068,
+  "lat": 36.6527469,
+  "lon": 31.6824270,
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "4",
+    "addr:neighbourhood": "Okurcalar",
+    "addr:postcode": "07415",
+    "addr:street": "527. Sokak",
+    "email": "info@columbaanatolia.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Columba Anatolia Luxury Suites",
+    "phone": "+90 544 697 97 87",
+    "tourism": "hotel",
+    "website": "https://www.columbaanatolia.com"
+  }
+},
+{
+  "type": "node",
+  "id": 14079132801,
+  "lat": 36.5366156,
+  "lon": 32.0318315,
+  "tags": {
+    "name": "Blue wave suite hotel Turcja",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 14178375348,
+  "lat": 36.4261398,
+  "lon": 32.1567537,
+  "tags": {
+    "name": "Turtle Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 72075851,
+  "center": {
+    "lat": 36.5463432,
+    "lon": 31.9949430
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "17",
+    "addr:street": "Kültür Caddesi",
+    "building": "yes",
+    "name": "Kings Suit Apart",
+    "rooms": "30",
+    "stars": "2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 72210282,
+  "center": {
+    "lat": 36.5476192,
+    "lon": 31.9951049
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "check_date": "2025-01-04",
+    "name": "May Flower Hotel",
+    "phone": "+90 242 512 50 35",
+    "tourism": "hotel",
+    "website": "www.hotelmayflower.com"
+  }
+},
+{
+  "type": "way",
+  "id": 72230880,
+  "center": {
+    "lat": 36.5439955,
+    "lon": 31.9903696
+  },
+  "tags": {
+    "addr:housenumber": "66",
+    "building": "hotel",
+    "building:levels": "6",
+    "check_date": "2025-04-24",
+    "name": "Xperia Grand Bali Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 72231041,
+  "center": {
+    "lat": 36.5430200,
+    "lon": 31.9888417
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Caligo Aparments",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 72231178,
+  "center": {
+    "lat": 36.5449143,
+    "lon": 31.9902036
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "11",
+    "addr:neighbourhood": "Saray Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "Alaatinoğlu Sokak",
+    "building": "yes",
+    "building:levels": "7",
+    "check_date": "2025-04-26",
+    "name": "Wasa Hotel",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 72231548,
+  "center": {
+    "lat": 36.5454953,
+    "lon": 31.9877865
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "building": "yes",
+    "check_date": "2026-05-18",
+    "email": "city@aslanhotel.com",
+    "name": "Aslan City Hotel",
+    "phone": "+90 242 642 04 48",
+    "tourism": "hotel",
+    "website": "https://city.aslanhotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 73070921,
+  "center": {
+    "lat": 36.5554559,
+    "lon": 31.9720388
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "7",
+    "name": "Anahtar Apart Hotel",
+    "rooms": "37",
+    "stars": "2",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73168301,
+  "center": {
+    "lat": 36.5554292,
+    "lon": 31.9731229
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kleopatra Ada",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73172644,
+  "center": {
+    "lat": 36.5534234,
+    "lon": 31.9746775
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "building:material": "plaster",
+    "check_date": "2024-12-24",
+    "name": "Kleopatra Dreams Beach",
+    "name:en": "Kleopatra Dreams Beach",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.dreamshotel.com/",
+    "wheelchair": "limited",
+    "wikidata": "Q111415882"
+  }
+},
+{
+  "type": "way",
+  "id": 73173593,
+  "center": {
+    "lat": 36.5522696,
+    "lon": 31.9762178
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "check_date": "2023-02-10",
+    "name": "Alanya Öğretmenevi",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 73175758,
+  "center": {
+    "lat": 36.5524781,
+    "lon": 31.9777359
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "check_date": "2023-02-03",
+    "internet_access:fee": "customers",
+    "name": "Hedef Kleopatra Goldensun",
+    "phone": "+90 242 511 28 77",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 73175764,
+  "center": {
+    "lat": 36.5518081,
+    "lon": 31.9773369
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "check_date": "2023-01-18",
+    "name": "Kleopatra Beach Hotel",
+    "phone": "+90 242 512 80 91",
+    "smoking": "no",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73175958,
+  "center": {
+    "lat": 36.5520939,
+    "lon": 31.9786698
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kleopatra Arsi Hotel",
+    "tourism": "hotel",
+    "wikidata": "Q111856503"
+  }
+},
+{
+  "type": "way",
+  "id": 73176076,
+  "center": {
+    "lat": 36.5511485,
+    "lon": 31.9786540
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Ikiz Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73182560,
+  "center": {
+    "lat": 36.5513644,
+    "lon": 31.9800908
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Coral Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73208731,
+  "center": {
+    "lat": 36.5493783,
+    "lon": 31.9815454
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "155",
+    "addr:neighbourhood": "Saray Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "Ataturk Bulvari",
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2024-12-19",
+    "name": "Cook's Club Alanya Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73211181,
+  "center": {
+    "lat": 36.5494844,
+    "lon": 31.9851833
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "name": "Sailor Apart Otel",
+    "phone": "+90 242 511 72 57",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73211216,
+  "center": {
+    "lat": 36.5504465,
+    "lon": 31.9820819
+  },
+  "tags": {
+    "building": "yes",
+    "designation": "Bayram Demirel Apartotel",
+    "name": "Bayram Apartotel",
+    "source": "known identity",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73211225,
+  "center": {
+    "lat": 36.5500762,
+    "lon": 31.9814588
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "name": "Angora Apart Hotel",
+    "tourism": "hotel",
+    "wikidata": "Q111998075"
+  }
+},
+{
+  "type": "way",
+  "id": 73211258,
+  "center": {
+    "lat": 36.5508140,
+    "lon": 31.9824259
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "3",
+    "addr:street": "Mehmet Akif Ersoy Caddesi",
+    "building": "yes",
+    "name": "Lonicera city",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73211260,
+  "center": {
+    "lat": 36.5508529,
+    "lon": 31.9827484
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "29",
+    "addr:street": "Mehmet Akif Ersoy Caddesi",
+    "building": "yes",
+    "check_date": "2026-05-16",
+    "name": "Lonicera City Otel",
+    "phone": "+90 242 513 70 10",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73230249,
+  "center": {
+    "lat": 36.5524984,
+    "lon": 31.9790924
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2023-03-01",
+    "name": "Nehir Apart Otel",
+    "phone": "+90 242 511 70 60",
+    "tourism": "hotel",
+    "website": "https://nehirapart.com"
+  }
+},
+{
+  "type": "way",
+  "id": 73232504,
+  "center": {
+    "lat": 36.5512511,
+    "lon": 31.9830524
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "3",
+    "addr:street": "Mehmet Akif Ersoy Caddesi",
+    "building": "yes",
+    "check_date": "2025-01-09",
+    "name": "Micador Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73333651,
+  "center": {
+    "lat": 36.5551938,
+    "lon": 31.9788968
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "62",
+    "addr:street": "Kızlarpınarı Caddesi",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2023-01-18",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Atak Otel",
+    "smoking": "no",
+    "tourism": "hotel",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 73333722,
+  "center": {
+    "lat": 36.5542964,
+    "lon": 31.9805012
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "48",
+    "addr:neighbourhood": "Kızlarpınarı",
+    "addr:postcode": "07460",
+    "addr:street": "Kızlarpınarı Cd.",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2023-02-10",
+    "description": "Cleopatra City Hotel",
+    "email": "info@cleopatracityhotel.com",
+    "height": "39",
+    "image": "https://cleopatracityhotel.com/galeri.php",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Cleopatra City Hotel",
+    "name": "Cleopatra City Hotel",
+    "name:de": "Cleopatra City Hotel",
+    "name:en": "Cleopatra City Hotel",
+    "name:tr": "Cleopatra City Hotel",
+    "phone": "+902425117064",
+    "reservation": "yes",
+    "rooms": "36",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://cleopatracityhotel.com/",
+    "wikidata": "Q111118434"
+  }
+},
+{
+  "type": "way",
+  "id": 73354916,
+  "center": {
+    "lat": 36.5516861,
+    "lon": 31.9873199
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:postcode": "07400",
+    "addr:street": "Güzeloğlu Sokak",
+    "building": "house",
+    "building:colour": "grey",
+    "building:use": "hotel",
+    "check_date": "2024-12-17",
+    "email": "info@carmensuite.com",
+    "name": "Carmen Suite Otel",
+    "phone": "+90 541 846 44 28; +90 242 511 73 73",
+    "tourism": "hotel",
+    "website": "https://www.carmenotel.com/tr",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 73360957,
+  "center": {
+    "lat": 36.5563160,
+    "lon": 31.9879063
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "37",
+    "addr:street": "Stad Caddesi",
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Green Park Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73365991,
+  "center": {
+    "lat": 36.5567195,
+    "lon": 31.9909697
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "10",
+    "addr:street": "Keykubat Blv.",
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73366014,
+  "center": {
+    "lat": 36.5561101,
+    "lon": 31.9914073
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "7",
+    "addr:neighbourhood": "Kadıpaşa Mh.",
+    "addr:postcode": "07400",
+    "addr:street": "Sipahiler Sokak",
+    "building": "yes",
+    "name": "Select Suit & Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73366029,
+  "center": {
+    "lat": 36.5560196,
+    "lon": 31.9919591
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "10",
+    "addr:street": "Sipahiler Sokak",
+    "building": "yes",
+    "name": "Rose Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73366035,
+  "center": {
+    "lat": 36.5567188,
+    "lon": 31.9905702
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "8",
+    "addr:street": "Keykubat Blv.",
+    "building": "yes",
+    "check_date": "2025-08-11",
+    "name": "Ark Apart Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73370940,
+  "center": {
+    "lat": 36.5524015,
+    "lon": 31.9899957
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "16-18",
+    "addr:neighbourhood": "Saray Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "Pelitlik Caddesi",
+    "building": "yes",
+    "name": "Elysée Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73554913,
+  "center": {
+    "lat": 36.5482840,
+    "lon": 31.9807083
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "6",
+    "addr:neighbourhood": "Saray Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "900.sokak",
+    "building": "yes",
+    "building:levels": "4",
+    "height": "12",
+    "name": "palmiye beach hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73554915,
+  "center": {
+    "lat": 36.5482757,
+    "lon": 31.9817059
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:country": "TR",
+    "addr:housenumber": "149",
+    "addr:province": "Antalya",
+    "addr:street": "Atatürk Bulvarı",
+    "building": "yes",
+    "name": "Azak Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685635,
+  "center": {
+    "lat": 36.5461191,
+    "lon": 31.9853150
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Riviera",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685641,
+  "center": {
+    "lat": 36.5464051,
+    "lon": 31.9855364
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2025-01-03",
+    "name": "Riviera Hotel",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685693,
+  "center": {
+    "lat": 36.5459956,
+    "lon": 31.9859549
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "name": "Sultan Sipahi Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685700,
+  "center": {
+    "lat": 36.5450510,
+    "lon": 31.9874225
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:street": "Hacihamdioğlu Caddesi",
+    "building": "yes",
+    "name": "Alin Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685716,
+  "center": {
+    "lat": 36.5463876,
+    "lon": 31.9848988
+  },
+  "tags": {
+    "addr:housenumber": "34",
+    "addr:street": "Güzelyalı Caddesi",
+    "building": "yes",
+    "check_date": "2026-05-26",
+    "name": "Gardenia",
+    "stars": "4",
+    "tourism": "hotel",
+    "wikidata": "Q111856513"
+  }
+},
+{
+  "type": "way",
+  "id": 73685732,
+  "center": {
+    "lat": 36.5463187,
+    "lon": 31.9876610
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "109",
+    "addr:street": "Ataturk Bulvari",
+    "building": "yes",
+    "check_date": "2025-04-26",
+    "name": "Gallion Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685744,
+  "center": {
+    "lat": 36.5466769,
+    "lon": 31.9850872
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Gardenia Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 73685748,
+  "center": {
+    "lat": 36.5456863,
+    "lon": 31.9858082
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74008409,
+  "center": {
+    "lat": 36.5412819,
+    "lon": 31.9957468
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "no: 22/A",
+    "addr:neighbourhood": "Çarşı mah.",
+    "addr:postcode": "07400",
+    "addr:street": "Kale Yolu Caddesi",
+    "bar": "yes",
+    "building": "hotel",
+    "email": "info@casavagabundo.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Casa Vagabundo",
+    "phone": "+905400067007",
+    "rooms": "6",
+    "tourism": "hotel",
+    "website": "www.casavagabundo.com"
+  }
+},
+{
+  "type": "way",
+  "id": 74016697,
+  "center": {
+    "lat": 36.5386877,
+    "lon": 31.9979725
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "70",
+    "addr:postcode": "07400",
+    "addr:street": "Iskele Caddesi",
+    "building": "yes",
+    "name": "Kaptan Hotel",
+    "tourism": "hotel",
+    "wikidata": "Q111856499"
+  }
+},
+{
+  "type": "way",
+  "id": 74016732,
+  "center": {
+    "lat": 36.5409326,
+    "lon": 31.9979018
+  },
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Iskele Caddesi",
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2026-05-26",
+    "email": "info@temizotel.com.tr",
+    "fax": "+902425191560",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Temizotel",
+    "phone": "+902425131016",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "https://temizotel.com.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 74031880,
+  "center": {
+    "lat": 36.5376785,
+    "lon": 31.9978769
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:housenumber": "80",
+    "addr:postcode": "07400",
+    "addr:street": "Iskele Caddesi",
+    "building": "yes",
+    "name": "Seaport Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74722220,
+  "center": {
+    "lat": 36.5489472,
+    "lon": 31.9956088
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:street": "804. Sokak",
+    "building": "yes",
+    "check_date": "2025-08-10",
+    "name": "Villa Sun Flover",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74725579,
+  "center": {
+    "lat": 36.5506995,
+    "lon": 31.9961623
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "addr:street": "Odabaşi Sokak",
+    "building": "yes",
+    "check_date": "2026-05-17",
+    "name": "Sunpark Garden Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74818643,
+  "center": {
+    "lat": 36.5467980,
+    "lon": 32.0017185
+  },
+  "tags": {
+    "name": "HMA Hotel and Suites",
+    "tourism": "hotel",
+    "wikidata": "Q111856497"
+  }
+},
+{
+  "type": "way",
+  "id": 74839106,
+  "center": {
+    "lat": 36.5473949,
+    "lon": 32.0034093
+  },
+  "tags": {
+    "addr:city": "Alanya/Antalya",
+    "building": "yes",
+    "building:levels": "6",
+    "check_date": "2025-09-08",
+    "name": "Otel Yıldırımoğlu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74873874,
+  "center": {
+    "lat": 36.5494167,
+    "lon": 32.0102365
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Erkaptan Apart Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74874566,
+  "center": {
+    "lat": 36.5489188,
+    "lon": 32.0122230
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "3",
+    "addr:postcode": "07400",
+    "addr:street": "Molla Osman Caddesi",
+    "building": "yes",
+    "name": "Pera Inn",
+    "rooms": "60",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74875716,
+  "center": {
+    "lat": 36.5494921,
+    "lon": 32.0146266
+  },
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:postcode": "07400",
+    "addr:street": "Mülazimlar Sokak",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Isabella Apart Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74948692,
+  "center": {
+    "lat": 36.5447230,
+    "lon": 32.0052086
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Guler",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74949187,
+  "center": {
+    "lat": 36.5454259,
+    "lon": 32.0065231
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "18",
+    "addr:neighbourhood": "Güllerpınarı Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "Navanioğlu Sokak",
+    "building": "hotel",
+    "building:levels": "5",
+    "check_date": "2026-05-15",
+    "internet_access": "wlan",
+    "name": "Midi Suites",
+    "rooms": "30",
+    "tourism": "hotel",
+    "website": "http://www.midisuites.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 74963908,
+  "center": {
+    "lat": 36.5446000,
+    "lon": 32.0092327
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74963959,
+  "center": {
+    "lat": 36.5442172,
+    "lon": 32.0082748
+  },
+  "tags": {
+    "addr:housenumber": "46",
+    "addr:street": "Ahmet Tokuş Bulvarı",
+    "air_conditioning": "yes",
+    "building": "hotel",
+    "building:levels": "5",
+    "email": "info@boulevard-hotel.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Otel Boulevard",
+    "name:cs": "Hotel Boulevard",
+    "name:en": "Hotel Boulevard",
+    "rooms": "116",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://www.boulevard-hotel.com/tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 74963965,
+  "center": {
+    "lat": 36.5441618,
+    "lon": 32.0079894
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Büyük Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74980459,
+  "center": {
+    "lat": 36.5434651,
+    "lon": 32.0076898
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Sun Hotel by En Vie Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74980480,
+  "center": {
+    "lat": 36.5434080,
+    "lon": 32.0083193
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Panorama Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74980485,
+  "center": {
+    "lat": 36.5450321,
+    "lon": 32.0100959
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Bayar Suntime Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74980488,
+  "center": {
+    "lat": 36.5434435,
+    "lon": 32.0080376
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Sun Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74981300,
+  "center": {
+    "lat": 36.5444348,
+    "lon": 32.0109844
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74981671,
+  "center": {
+    "lat": 36.5459227,
+    "lon": 32.0104158
+  },
+  "tags": {
+    "building": "yes",
+    "name": "QUEEN APART OTEL ALANYA",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74981851,
+  "center": {
+    "lat": 36.5442747,
+    "lon": 32.0113530
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Deniz Apart Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74981853,
+  "center": {
+    "lat": 36.5441201,
+    "lon": 32.0113726
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:district": "Güller Pınarı",
+    "addr:housenumber": "2",
+    "addr:postcode": "07400",
+    "addr:street": "Keykubat",
+    "alt_name": "Cimen",
+    "building": "hotel",
+    "name": "Çimen",
+    "stars": "3",
+    "tourism": "hotel",
+    "wikidata": "Q112027072"
+  }
+},
+{
+  "type": "way",
+  "id": 74983566,
+  "center": {
+    "lat": 36.5434398,
+    "lon": 32.0159895
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "125",
+    "addr:postcode": "07400",
+    "addr:street": "Guller Pinari Mh. Ahmet Asim Tokus Bulvari",
+    "building": "yes",
+    "name": "Hotel Wien",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74983601,
+  "center": {
+    "lat": 36.5432385,
+    "lon": 32.0181303
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Rosella Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 74984632,
+  "center": {
+    "lat": 36.5435532,
+    "lon": 32.0180097
+  },
+  "tags": {
+    "building": "yes",
+    "name": "North Point Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 75002916,
+  "center": {
+    "lat": 36.5427948,
+    "lon": 32.0186043
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Elysee Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 75004345,
+  "center": {
+    "lat": 36.5418970,
+    "lon": 32.0210941
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-08-13",
+    "name": "Parador",
+    "phone": "+90 242 511 15 11",
+    "tourism": "hotel",
+    "website": "https://www.paradorhotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 75004360,
+  "center": {
+    "lat": 36.5417558,
+    "lon": 32.0213823
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-08-13",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Monart City",
+    "phone": "+90 242 513 36 39",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.monart.com.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 102847674,
+  "center": {
+    "lat": 36.4802883,
+    "lon": 32.1362905
+  },
+  "tags": {
+    "building": "yes",
+    "email": "property@goldcity.com.tr",
+    "fax": "+90 242 5262211",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Goldcity",
+    "phone": "+90 242 5100200",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.goldcity.com.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 102946252,
+  "center": {
+    "lat": 36.4498920,
+    "lon": 32.1285876
+  },
+  "tags": {
+    "contact:email": "hotel@utopiaworld.com.tr",
+    "contact:phone": "+902425262222",
+    "name": "Utopia World Hotel",
+    "tourism": "hotel",
+    "website": "https://www.utopiaworld.com.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 123570535,
+  "center": {
+    "lat": 36.6497859,
+    "lon": 31.6866287
+  },
+  "tags": {
+    "check_date": "2025-08-10",
+    "name": "Vikingen",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 123570536,
+  "center": {
+    "lat": 36.6470207,
+    "lon": 31.6791122
+  },
+  "tags": {
+    "name": "Water Planet Hotel & Aquapark",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 123570538,
+  "center": {
+    "lat": 36.6497628,
+    "lon": 31.6836195
+  },
+  "tags": {
+    "name": "Aventura Park",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 135415146,
+  "center": {
+    "lat": 36.6586694,
+    "lon": 31.6584525
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Delphin Deluxe Resort",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 135994258,
+  "center": {
+    "lat": 36.6074897,
+    "lon": 31.7772857
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Club Lonicera World",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 155018981,
+  "center": {
+    "lat": 36.6169682,
+    "lon": 31.7718144
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 204353762,
+  "center": {
+    "lat": 36.5852750,
+    "lon": 31.8730156
+  },
+  "tags": {
+    "name": "Villa Sunflower Beach Hotel",
+    "old_name": "Royal Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 204353780,
+  "center": {
+    "lat": 36.5855976,
+    "lon": 31.8737471
+  },
+  "tags": {
+    "name": "Titan Select",
+    "tourism": "hotel",
+    "wikidata": "Q111415940"
+  }
+},
+{
+  "type": "way",
+  "id": 204356124,
+  "center": {
+    "lat": 36.5871050,
+    "lon": 31.8671585
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "Saphir Hotel",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://www.hotelsaphir.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 209252975,
+  "center": {
+    "lat": 36.5214490,
+    "lon": 32.0556435
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "building": "yes",
+    "name": "Labranda Alantur",
+    "tourism": "hotel",
+    "wheelchair": "yes",
+    "wikidata": "Q111415897"
+  }
+},
+{
+  "type": "way",
+  "id": 221939121,
+  "center": {
+    "lat": 36.6513275,
+    "lon": 31.6656001
+  },
+  "tags": {
+    "email": "info@justinianohotels.com",
+    "fax": "+90 242 527 45 36",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Justiniano Club Park Conti",
+    "operator": "Justiniano Hotels",
+    "phone": "+90 242 527 45 32",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.justinianohotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 234385954,
+  "center": {
+    "lat": 36.6513688,
+    "lon": 31.6723202
+  },
+  "tags": {
+    "addr:district": "Okurcalar Antalya Turkey",
+    "addr:housenumber": "30",
+    "addr:postcode": "07600",
+    "addr:street": "İlisof Caddesi",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Kirman Arycanda de Luxe",
+    "operator": "Kirman Hotels",
+    "phone": "+90 242 527 50 52",
+    "smoking": "outside",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "kirmanhotels.com.tr",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 235193029,
+  "center": {
+    "lat": 36.6254193,
+    "lon": 31.7604566
+  },
+  "tags": {
+    "building": "hotel",
+    "check_date": "2025-05-19",
+    "email": "urr@utopiahotels.com",
+    "internet_access": "wlan",
+    "name": "Utopia Resort & Residence",
+    "phone": "+90 242 517 19 19",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.utopiahotels.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 246173382,
+  "center": {
+    "lat": 36.5996766,
+    "lon": 31.8051067
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "7",
+    "name": "Long Beach Resort Hotel",
+    "tourism": "hotel",
+    "website": "https://www.longbeach.com.tr/resort/index.asp"
+  }
+},
+{
+  "type": "way",
+  "id": 285014377,
+  "center": {
+    "lat": 36.6369309,
+    "lon": 31.7490171
+  },
+  "tags": {
+    "building": "hotel",
+    "contact:email": "reservation.pegasosroyal@tuihotels.com.tr",
+    "contact:facebook": "https://www.facebook.com/tthpegasosroyal/",
+    "contact:phone": "+90 850 281 0113",
+    "name": "Pegasos Royal",
+    "tourism": "hotel",
+    "url": "https://www.tthotels.com/hotel/pegasos-royal"
+  }
+},
+{
+  "type": "way",
+  "id": 289209556,
+  "center": {
+    "lat": 36.5835076,
+    "lon": 31.8781379
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hedef Beach Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 291205277,
+  "center": {
+    "lat": 36.6134322,
+    "lon": 31.7797132
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "6",
+    "name": "My Home Resort Hotel",
+    "operator": "My Home Hotels",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 293088116,
+  "center": {
+    "lat": 36.6076221,
+    "lon": 31.7847200
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "7",
+    "name": "Adin Resort Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 301573645,
+  "center": {
+    "lat": 36.5356612,
+    "lon": 32.0346559
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:postcode": "07460",
+    "building": "yes",
+    "fax": "+902425140698",
+    "name": "Blue Diamond Alya",
+    "operator": "Alya Hotels",
+    "phone": "+902425140695",
+    "smoking": "outside",
+    "tourism": "hotel",
+    "website": "https://www.alyahotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 302351575,
+  "center": {
+    "lat": 36.4612279,
+    "lon": 32.1260893
+  },
+  "tags": {
+    "addr:city": "Kargicak",
+    "building": "yes",
+    "name": "Senyuz Apart Hotel",
+    "phone": "+902425262682",
+    "tourism": "hotel",
+    "website": "http://www.senyuzapart.com"
+  }
+},
+{
+  "type": "way",
+  "id": 305888463,
+  "center": {
+    "lat": 36.6489762,
+    "lon": 31.6891570
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Granada Luxury Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 308719564,
+  "center": {
+    "lat": 36.5909660,
+    "lon": 31.8562128
+  },
+  "tags": {
+    "addr:housenumber": "41",
+    "addr:street": "Mustafa Kemal",
+    "contact:phone": "+90 242 565 42 65",
+    "contact:website": "http://www.hoteltimo.com/",
+    "name": "Timo resort hotel",
+    "name:ru": "Отель Тимо",
+    "old_name": "ottimo hotel",
+    "old_name:date": "2011",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 308736379,
+  "center": {
+    "lat": 36.5249348,
+    "lon": 32.0518890
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Dim Suit Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 308888077,
+  "center": {
+    "lat": 36.5269701,
+    "lon": 32.0510724
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Diamond Hill",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 309866033,
+  "center": {
+    "lat": 36.6516724,
+    "lon": 31.6711696
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Saphir Resort & Spa Hotel",
+    "name:en": "Saphir Resort & Spa Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 309866035,
+  "center": {
+    "lat": 36.6518011,
+    "lon": 31.6696083
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 312201103,
+  "center": {
+    "lat": 36.6507582,
+    "lon": 31.6721900
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "operator": "Kirman Hotels",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 312405106,
+  "center": {
+    "lat": 36.6503611,
+    "lon": 31.6837335
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 312405109,
+  "center": {
+    "lat": 36.6401293,
+    "lon": 31.7265688
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "name": "OZ Hotel Incekum",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 312405112,
+  "center": {
+    "lat": 36.6312065,
+    "lon": 31.7556807
+  },
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 312405113,
+  "center": {
+    "lat": 36.6310488,
+    "lon": 31.7553588
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 319229901,
+  "center": {
+    "lat": 36.4592342,
+    "lon": 32.1238506
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:country": "TR",
+    "building": "commercial",
+    "source": "bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 335451258,
+  "center": {
+    "lat": 36.5982070,
+    "lon": 31.8109678
+  },
+  "tags": {
+    "name": "Aydinbey Gold Dreams Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 336860726,
+  "center": {
+    "lat": 36.5840634,
+    "lon": 31.8762820
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "resort",
+    "name": "Caretta Relax Hotel (B)",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 336860727,
+  "center": {
+    "lat": 36.5849435,
+    "lon": 31.8767324
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "resort",
+    "name": "Caretta Relax Hotel (A)",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 336868685,
+  "center": {
+    "lat": 36.5833932,
+    "lon": 31.8743982
+  },
+  "tags": {
+    "building": "yes",
+    "name": "MC Arancia Resort Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 350169267,
+  "center": {
+    "lat": 36.6522463,
+    "lon": 31.6678026
+  },
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 367491583,
+  "center": {
+    "lat": 36.6076629,
+    "lon": 31.7825246
+  },
+  "tags": {
+    "building": "yes",
+    "name": "White City Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 376985364,
+  "center": {
+    "lat": 36.6038758,
+    "lon": 31.7971877
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Club Gunes Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 376985369,
+  "center": {
+    "lat": 36.5974077,
+    "lon": 31.8164059
+  },
+  "tags": {
+    "addr:neighbourhood": "Türkler",
+    "barrier": "fence",
+    "brand": "Eftalia Hotels",
+    "email": "contact@eftaliahotels.com",
+    "name": "Eftalia Village",
+    "phone": "+90 242 444 66 07",
+    "tourism": "hotel",
+    "website": "https://eftaliahotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 376985378,
+  "center": {
+    "lat": 36.5970047,
+    "lon": 31.8209437
+  },
+  "tags": {
+    "name": "Eftalia Aqua",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 379960252,
+  "center": {
+    "lat": 36.4641977,
+    "lon": 32.1202196
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "30",
+    "addr:postcode": "07435",
+    "addr:street": "Gazipaşa Cad., Kargıcak Mah.",
+    "building": "yes",
+    "building:levels": "6",
+    "ele": "2",
+    "layer": "1",
+    "name": "Drita Hotel Resort & Spa",
+    "phone": "+90 242 526 2544",
+    "smoking": "no",
+    "tourism": "hotel",
+    "website": "https://www.hoteldrita.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 398362802,
+  "center": {
+    "lat": 36.5568268,
+    "lon": 31.9698662
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Jasmin Pansiyon",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 403099048,
+  "center": {
+    "lat": 36.5457797,
+    "lon": 31.9864488
+  },
+  "tags": {
+    "contact:email": "kahya@kahya.com.tr",
+    "name": "Otel Kahya",
+    "source": "survey",
+    "tourism": "hotel",
+    "website": "http://kahyahotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 416540121,
+  "center": {
+    "lat": 36.6006012,
+    "lon": 31.8040228
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "5",
+    "name": "Long Beach Harmony Hotel & Spa",
+    "tourism": "hotel",
+    "website": "https://www.longbeach.com.tr/harmony/index.asp"
+  }
+},
+{
+  "type": "way",
+  "id": 436736746,
+  "center": {
+    "lat": 36.5281207,
+    "lon": 32.0475035
+  },
+  "tags": {
+    "addr:city": "Tosmur",
+    "addr:street": "Çevre Yolu Caddesi",
+    "name": "Grand Uysal",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 436736750,
+  "center": {
+    "lat": 36.5277796,
+    "lon": 32.0479850
+  },
+  "tags": {
+    "addr:city": "Tosmur",
+    "addr:street": "Çevre Yolu Caddesi",
+    "name": "Grand Kaptan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 439958492,
+  "center": {
+    "lat": 36.5830289,
+    "lon": 31.8757331
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "contact:email": "info@carettabeachhotel.com",
+    "contact:fax": "+90 242 565 12 35",
+    "contact:phone": "+90 242 565 16 60; +90 242 565 11 30; +90 242 565 10 52",
+    "contact:website": "http://www.carettabeachhotel.com/caretta-beach-hotel/anasayfa",
+    "leisure": "resort",
+    "name": "Caretta Beach Hotel",
+    "source": "Maxar Premium-Luftbilder (Beta)",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 439958524,
+  "center": {
+    "lat": 36.5839754,
+    "lon": 31.8754680
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Корпус Xeno Eftalia resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 442598793,
+  "center": {
+    "lat": 36.6530718,
+    "lon": 31.6696757
+  },
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 442598794,
+  "center": {
+    "lat": 36.6525812,
+    "lon": 31.6706917
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "5",
+    "addr:neighbourhood": "Türkler",
+    "addr:street": "Balıktay Sokak",
+    "name": "Mysea Hotel Alara",
+    "old_name": "Viva Ulaşlar Otel",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.myseahotels.com/alara/"
+  }
+},
+{
+  "type": "way",
+  "id": 442734458,
+  "center": {
+    "lat": 36.6501787,
+    "lon": 31.6740443
+  },
+  "tags": {
+    "name": "Sealife Buket Resort & Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 442734461,
+  "center": {
+    "lat": 36.6494437,
+    "lon": 31.6745312
+  },
+  "tags": {
+    "name": "Justiniano Club Alanya Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 442734462,
+  "center": {
+    "lat": 36.6485503,
+    "lon": 31.6748529
+  },
+  "tags": {
+    "name": "Justiniano Deluxe Resort",
+    "tourism": "hotel",
+    "wikidata": "Q111400081"
+  }
+},
+{
+  "type": "way",
+  "id": 442739442,
+  "center": {
+    "lat": 36.6499789,
+    "lon": 31.6861467
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 442739444,
+  "center": {
+    "lat": 36.6486855,
+    "lon": 31.6891601
+  },
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 442739470,
+  "center": {
+    "lat": 36.6432463,
+    "lon": 31.7090762
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 464884475,
+  "center": {
+    "lat": 36.5364123,
+    "lon": 32.0351675
+  },
+  "tags": {
+    "addr:city": "Alanya, Obagöl",
+    "addr:housenumber": "8",
+    "addr:street": "8 Sokak",
+    "building": "hotel",
+    "building:levels": "6",
+    "name": "Sette Serenity Hotel",
+    "rooms": "45",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 474149610,
+  "center": {
+    "lat": 36.6127129,
+    "lon": 31.7783742
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "contact:email": "info@myhomehotels.com",
+    "contact:phone": "+90 242 745 09 84",
+    "name": "My Home Sky",
+    "operator": "My Home Hotels",
+    "source": "bing",
+    "tourism": "hotel",
+    "website": "http://sky.myhomehotels.com/index.php?lng=1"
+  }
+},
+{
+  "type": "way",
+  "id": 486155169,
+  "center": {
+    "lat": 36.4660362,
+    "lon": 32.1215989
+  },
+  "tags": {
+    "building": "yes",
+    "name": "The Lumos Deluxe Resort Hotel & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 486155181,
+  "center": {
+    "lat": 36.4654477,
+    "lon": 32.1206442
+  },
+  "tags": {
+    "name": "The Lumos Deluxe Resort Hotel & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 486557528,
+  "center": {
+    "lat": 36.5176738,
+    "lon": 32.0626038
+  },
+  "tags": {
+    "building": "yes",
+    "internet_access": "wlan",
+    "leisure": "spa",
+    "name": "Michell",
+    "name:ru": "Мишель Отель & Спа",
+    "opening_hours": "24/7",
+    "rooms": "200",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 501720024,
+  "center": {
+    "lat": 36.5852356,
+    "lon": 31.8686916
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "6",
+    "name": "MC Park Resort Hotel &Spa 5*",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 523811372,
+  "center": {
+    "lat": 36.5243725,
+    "lon": 32.0534095
+  },
+  "tags": {
+    "addr:city": "Tosmur",
+    "name": "Şevki Bey",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 523868633,
+  "center": {
+    "lat": 36.5311700,
+    "lon": 32.0426246
+  },
+  "tags": {
+    "name": "Asia Beach Resort&SPA Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 532915446,
+  "center": {
+    "lat": 36.5678472,
+    "lon": 31.9156945
+  },
+  "tags": {
+    "addr:street": "Konakli Bedesi Gelbelit mevki",
+    "barrier": "wall",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Beach Club Doğanay",
+    "name:en": "Doganay",
+    "reservation": "yes",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.doganayotel.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 532915447,
+  "center": {
+    "lat": 36.5675798,
+    "lon": 31.9163230
+  },
+  "tags": {
+    "name": "Blue Fish",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 532915448,
+  "center": {
+    "lat": 36.5674195,
+    "lon": 31.9166594
+  },
+  "tags": {
+    "name": "Club Hotel Mirabelle",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 532915450,
+  "center": {
+    "lat": 36.5678654,
+    "lon": 31.9156244
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 532915452,
+  "center": {
+    "lat": 36.5675371,
+    "lon": 31.9157836
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 532915459,
+  "center": {
+    "lat": 36.5845498,
+    "lon": 31.8732824
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Telatiye Resort Hotel",
+    "operator": "PrimaSol",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 537715429,
+  "center": {
+    "lat": 36.5413924,
+    "lon": 32.0311400
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Enki Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 537719186,
+  "center": {
+    "lat": 36.5554976,
+    "lon": 31.9726757
+  },
+  "tags": {
+    "check_date": "2025-02-18",
+    "name": "Kleopatra Fatih",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 539455735,
+  "center": {
+    "lat": 36.5572314,
+    "lon": 31.9656966
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Floria Beach Hotel 4*",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 539455756,
+  "center": {
+    "lat": 36.5573240,
+    "lon": 31.9654392
+  },
+  "tags": {
+    "building": "hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 544576938,
+  "center": {
+    "lat": 36.4574655,
+    "lon": 32.1254927
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:neighbourhood": "Kargıcak",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Titan Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 565530567,
+  "center": {
+    "lat": 36.5812744,
+    "lon": 31.8822941
+  },
+  "tags": {
+    "brand": "Bayar Hotels",
+    "building": "yes",
+    "name": "Bayar Resort Hotel & Spa",
+    "source": "Maxar Premium-Luftbilder (Beta)",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 566757397,
+  "center": {
+    "lat": 36.5832013,
+    "lon": 31.8857633
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hedef Roses Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 569521165,
+  "center": {
+    "lat": 36.5119914,
+    "lon": 32.0684415
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "5-A2",
+    "addr:neighbourhood": "Kestel Mah",
+    "addr:postcode": "07425",
+    "addr:street": "Şehit Murat Güney Caddesi",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Moda Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 569521166,
+  "center": {
+    "lat": 36.5117880,
+    "lon": 32.0682478
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "5",
+    "addr:neighbourhood": "Kestel Mah",
+    "addr:postcode": "07425",
+    "addr:street": "Şehit Murat Güney Caddesi",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Moda Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 569521167,
+  "center": {
+    "lat": 36.5117256,
+    "lon": 32.0678054
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "5-A2",
+    "addr:neighbourhood": "Kestel Mah",
+    "addr:postcode": "07425",
+    "addr:street": "Şehit Murat Güney Caddesi",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Moda Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 569580560,
+  "center": {
+    "lat": 36.5389772,
+    "lon": 32.0289384
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "building": "yes",
+    "name": "Ananas Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 587859687,
+  "center": {
+    "lat": 36.5670732,
+    "lon": 31.9173448
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "alanya",
+    "addr:housenumber": "3",
+    "addr:neighbourhood": "Konaklı Mh. Gelpelit Mevki Arıkan Sk",
+    "addr:postcode": "07400",
+    "addr:street": "Antalya Mersin yolu",
+    "brand": "Club Hotel Anjeliq",
+    "email": "reservation@clubhotelanjeliq.com",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "internet_access:ssid": "ANJELIQ_WIFI",
+    "name": "Club Hotel Anjeliq",
+    "operator": "Club Hotel Anjeliq",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+902425651700",
+    "rooms": "500",
+    "smoking": "outside",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "http://www.clubhotelanjeliq.com",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 596819767,
+  "center": {
+    "lat": 36.4930365,
+    "lon": 32.0903788
+  },
+  "tags": {
+    "building": "hotel",
+    "building:levels": "7",
+    "smoking": "outside",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 596819769,
+  "center": {
+    "lat": 36.4931278,
+    "lon": 32.0902483
+  },
+  "tags": {
+    "area": "yes",
+    "name": "Green Peace Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 602983105,
+  "center": {
+    "lat": 36.5804819,
+    "lon": 31.8867611
+  },
+  "tags": {
+    "area": "yes",
+    "contact:email": "dizalya@dizalya.com",
+    "contact:phone": "+90 242 5651475",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Dizalya Palm Garden Hotel",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://dizalyahotels.com/tr/Dizalya-Palm-Garden"
+  }
+},
+{
+  "type": "way",
+  "id": 626359842,
+  "center": {
+    "lat": 36.5406855,
+    "lon": 32.0280834
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "42",
+    "addr:neighbourhood": "Cumhuriyet Mah.",
+    "addr:street": "Sanayi Caddesi",
+    "building": "yes",
+    "name": "Grand Alisa",
+    "stars": "4",
+    "tourism": "hotel",
+    "wikidata": "Q111998047"
+  }
+},
+{
+  "type": "way",
+  "id": 630659978,
+  "center": {
+    "lat": 36.6256133,
+    "lon": 31.7621082
+  },
+  "tags": {
+    "building": "hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 657331712,
+  "center": {
+    "lat": 36.6171418,
+    "lon": 31.7713130
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 683651249,
+  "center": {
+    "lat": 36.5329027,
+    "lon": 32.0388822
+  },
+  "tags": {
+    "addr:housenumber": "27",
+    "addr:neighbourhood": "Obaköy",
+    "addr:street": "Ahmet Tovuş Bulvarı",
+    "building": "yes",
+    "name": "Bella Bravo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690753170,
+  "center": {
+    "lat": 36.4830257,
+    "lon": 32.1022731
+  },
+  "tags": {
+    "name": "Guvenir apartment",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690753173,
+  "center": {
+    "lat": 36.4831998,
+    "lon": 32.1020856
+  },
+  "tags": {
+    "name": "Guvenir apartment",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690764559,
+  "center": {
+    "lat": 36.4856271,
+    "lon": 32.0972564
+  },
+  "tags": {
+    "brand": "Senza",
+    "check_date": "2023-11-01",
+    "name": "Senza Grand Santana",
+    "source": "bing",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690764561,
+  "center": {
+    "lat": 36.4818919,
+    "lon": 32.1013769
+  },
+  "tags": {
+    "source": "bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690764568,
+  "center": {
+    "lat": 36.4820515,
+    "lon": 32.1012096
+  },
+  "tags": {
+    "source": "bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690764572,
+  "center": {
+    "lat": 36.4822088,
+    "lon": 32.1010469
+  },
+  "tags": {
+    "source": "bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690764573,
+  "center": {
+    "lat": 36.4823874,
+    "lon": 32.1009209
+  },
+  "tags": {
+    "name": "SunStar Beach",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690771948,
+  "center": {
+    "lat": 36.4957297,
+    "lon": 32.0877198
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "bar": "yes",
+    "email": "info@euphoriahotels.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Euphoria Comfort Beach Alanya",
+    "payment:apple_pay": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:mastercard_contactless": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "payment:visa_electron": "yes",
+    "phone": "+90 242 745 09 95",
+    "tourism": "hotel",
+    "website": "https://euphoriacomfortbeachalanya.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 690771951,
+  "center": {
+    "lat": 36.4703831,
+    "lon": 32.1152431
+  },
+  "tags": {
+    "name": "Scylax Family Club",
+    "old_name": "Club Bella Mare Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690771953,
+  "center": {
+    "lat": 36.4689918,
+    "lon": 32.1165178
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "name": "Doris Aytur",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690771956,
+  "center": {
+    "lat": 36.4739206,
+    "lon": 32.1107974
+  },
+  "tags": {
+    "name": "Bone Club Hotel SVS",
+    "source": "OpenStreetbugs",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 690771959,
+  "center": {
+    "lat": 36.4713324,
+    "lon": 32.1142064
+  },
+  "tags": {
+    "name": "May Garden Club Hotel",
+    "source": "bing",
+    "tourism": "hotel",
+    "website": "http://www.maygardenclubhotel.com"
+  }
+},
+{
+  "type": "way",
+  "id": 690780528,
+  "center": {
+    "lat": 36.4941583,
+    "lon": 32.0890019
+  },
+  "tags": {
+    "source": "bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 691262947,
+  "center": {
+    "lat": 36.4764075,
+    "lon": 32.1077835
+  },
+  "tags": {
+    "name": "Sun Fire Beach Hotel",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://www.sunfirebeach.com"
+  }
+},
+{
+  "type": "way",
+  "id": 691262952,
+  "center": {
+    "lat": 36.4776458,
+    "lon": 32.1067762
+  },
+  "tags": {
+    "name": "Klas Hotel Dom",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.klashotels.com/klas-hotel-dom/home.aspx",
+    "wikidata": "Q111856477"
+  }
+},
+{
+  "type": "way",
+  "id": 697027640,
+  "center": {
+    "lat": 36.6505108,
+    "lon": 31.6729888
+  },
+  "tags": {
+    "operator": "Kirman Hotels",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 700641255,
+  "center": {
+    "lat": 36.6302793,
+    "lon": 31.7567730
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 726054680,
+  "center": {
+    "lat": 36.6076979,
+    "lon": 31.7805806
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Türkler",
+    "addr:housenumber": "5",
+    "addr:neighbourhood": "Türkler Mh. Gölcük Cd. No:15",
+    "addr:postcode": "07450",
+    "addr:street": "Sipahioğlu",
+    "brand": "Lonicera",
+    "building": "Otel",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Lonicera Premium Hotel",
+    "rooms": "204",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 726058119,
+  "center": {
+    "lat": 36.5343694,
+    "lon": 32.0371904
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:district": "Göl",
+    "addr:housenumber": "2",
+    "addr:neighbourhood": "Gazipaşa",
+    "addr:street": "Sokak 14",
+    "alt_name": "A11 Alanya",
+    "building": "yes",
+    "name": "A11 Hotel Alanya",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 752986646,
+  "center": {
+    "lat": 36.6531347,
+    "lon": 31.6748681
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "8",
+    "addr:neighbourhood": "Okurcalar",
+    "addr:street": "1007. Sokak",
+    "name": "The Marilis Hill Resort Hotel & Spa",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 752992483,
+  "center": {
+    "lat": 36.5025469,
+    "lon": 32.0837037
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "10",
+    "addr:neighbourhood": "Kestel",
+    "addr:street": "Toklar",
+    "name": "Graf Victor",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.grafvictor.com/",
+    "wikidata": "Q111998044"
+  }
+},
+{
+  "type": "way",
+  "id": 763102473,
+  "center": {
+    "lat": 36.5771127,
+    "lon": 31.8876932
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Anitas Beach Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 766202125,
+  "center": {
+    "lat": 36.5408853,
+    "lon": 32.0287882
+  },
+  "tags": {
+    "addr:city": "Alanya",
+    "addr:housenumber": "24",
+    "addr:neighbourhood": "Cumhuriyet Mah.",
+    "addr:street": "Sanat Okulu Caddesi",
+    "brand": "Millennium",
+    "brand:wikidata": "Q6858774",
+    "building": "yes",
+    "name": "Millennium Park",
+    "official_name": "Millennium Hotels & Resorts",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 817509033,
+  "center": {
+    "lat": 36.5795933,
+    "lon": 31.8908344
+  },
+  "tags": {
+    "name": "Club Konakli Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 817518513,
+  "center": {
+    "lat": 36.5762202,
+    "lon": 31.8894146
+  },
+  "tags": {
+    "name": "Aria spa hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 824508279,
+  "center": {
+    "lat": 36.5553843,
+    "lon": 31.9813466
+  },
+  "tags": {
+    "name": "Blue Star Hotel",
+    "stars": "4",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 887604845,
+  "center": {
+    "lat": 36.5269225,
+    "lon": 32.0489300
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Orange Groove",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918267424,
+  "center": {
+    "lat": 36.4524983,
+    "lon": 32.1282736
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "12",
+    "addr:neighbourhood": "Kargıcak Mh",
+    "addr:postcode": "07450",
+    "addr:street": "Merkez Sk",
+    "building": "yes",
+    "height": "18",
+    "name": "Konak Seaside Resort",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918299255,
+  "center": {
+    "lat": 36.5124191,
+    "lon": 32.0684086
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "5-A2",
+    "addr:neighbourhood": "Kestel Mah",
+    "addr:postcode": "07425",
+    "addr:street": "Şehit Murat Güney Caddesi",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Moda Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918529984,
+  "center": {
+    "lat": 36.4611703,
+    "lon": 32.1300996
+  },
+  "tags": {
+    "addr:city": "antalya",
+    "addr:district": "alanya",
+    "addr:housenumber": "10",
+    "addr:neighbourhood": "Kargıcak",
+    "addr:postcode": "07440",
+    "addr:street": "Kumçukuru Mevkii 121 Sk.",
+    "building": "residential",
+    "name": "Eco Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918529985,
+  "center": {
+    "lat": 36.4615146,
+    "lon": 32.1299634
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:neighbourhood": "Kargıcak",
+    "addr:street": "Kumçukuru Mevki",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Eco Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918529986,
+  "center": {
+    "lat": 36.4610470,
+    "lon": 32.1305875
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918529987,
+  "center": {
+    "lat": 36.4610847,
+    "lon": 32.1296687
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:neighbourhood": "Kargıcak",
+    "addr:street": "Kumçukuru Mevki",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Eco Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918529988,
+  "center": {
+    "lat": 36.4609505,
+    "lon": 32.1301321
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:neighbourhood": "Kargıcak",
+    "addr:street": "Kumçukuru Mevki",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Eco Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 918529989,
+  "center": {
+    "lat": 36.4613919,
+    "lon": 32.1304249
+  },
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:neighbourhood": "Kargıcak",
+    "addr:street": "Kumçukuru Mevki",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Eco Marine Residence",
+    "tourism": "apartment"
+  }
+},
+{
+  "type": "way",
+  "id": 971234835,
+  "center": {
+    "lat": 36.6509850,
+    "lon": 31.6786679
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Oz Hotels Sui̇ Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 971237046,
+  "center": {
+    "lat": 36.6491173,
+    "lon": 31.6771930
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Litore Resort Hotel & Spa",
+    "source": "Maxar Premium-Luftbilder (Beta)",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 996605083,
+  "center": {
+    "lat": 36.5420689,
+    "lon": 32.0319649
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Club Big Blue Suite Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 996605084,
+  "center": {
+    "lat": 36.5411742,
+    "lon": 32.0316454
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Grand Horizon Apart Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 997975255,
+  "center": {
+    "lat": 36.5784995,
+    "lon": 31.8878963
+  },
+  "tags": {
+    "contact:email": "dizalya@dizalya.com",
+    "contact:phone": "+90 242 5120550",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Club Dizalya",
+    "source": "bing",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://dizalyahotels.com/tr/Club-Dizalya"
+  }
+},
+{
+  "type": "way",
+  "id": 998106828,
+  "center": {
+    "lat": 36.5793960,
+    "lon": 31.8860317
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "6",
+    "name": "Quattro Beach Spa & Resort Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 998126283,
+  "center": {
+    "lat": 36.5802349,
+    "lon": 31.8856941
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "12",
+    "addr:postcode": "07400",
+    "addr:street": "Kuyumcu Caddesi",
+    "building": "yes",
+    "internet_access:fee": "yes",
+    "name": "Bera Alanya Otel",
+    "phone": "+90 242 510 05 00",
+    "tourism": "hotel",
+    "website": "https://alanya.bera.com.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 999850274,
+  "center": {
+    "lat": 36.5794955,
+    "lon": 31.8904633
+  },
+  "tags": {
+    "building": "hotel",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Nox Inn Club Hotel",
+    "source": "Maxar Premium-Luftbilder (Beta)",
+    "stars": "5",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1001981474,
+  "center": {
+    "lat": 36.5967773,
+    "lon": 31.8173059
+  },
+  "tags": {
+    "brand": "Eftalia Hotels",
+    "building": "hotel",
+    "email": "contact@eftaliahotels.com",
+    "height": "2.5",
+    "internet_access": "wlan",
+    "name": "Eftalia Marin Hotel",
+    "phone": "+90 242 444 66 07",
+    "tourism": "hotel",
+    "website": "https://eftaliahotels.com/en/hotels/eftalia-marin-hotel/"
+  }
+},
+{
+  "type": "way",
+  "id": 1001981479,
+  "center": {
+    "lat": 36.5967487,
+    "lon": 31.8189418
+  },
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:neighbourhood": "Türkler",
+    "addr:street": "Akdeniz Bulvarı",
+    "brand": "Eftalia Hotels",
+    "building": "hotel",
+    "internet_access": "wlan",
+    "name": "Eftalia Ocean Hotel",
+    "phone": "+90 242 444 66 07",
+    "rooms": "800",
+    "source": "Maxar Premium-Luftbilder (Beta)",
+    "tourism": "hotel",
+    "website": "https://eftaliahotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1006091534,
+  "center": {
+    "lat": 36.5387621,
+    "lon": 32.0347314
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1006091578,
+  "center": {
+    "lat": 36.5355007,
+    "lon": 32.0352793
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hotel Monte Carlo",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1006091579,
+  "center": {
+    "lat": 36.5360411,
+    "lon": 32.0357885
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Sefa Apart Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1006091583,
+  "center": {
+    "lat": 36.5389462,
+    "lon": 32.0263334
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Banana Beach Club Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1010910521,
+  "center": {
+    "lat": 36.6067259,
+    "lon": 31.7787949
+  },
+  "tags": {
+    "addr:neighbourhood": "Türkler Mh. Gölcük Cd. No:11",
+    "brand": "DREAMS HOTELS",
+    "building": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "SELENE BEACH & SPA",
+    "rooms": "230",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1023661545,
+  "center": {
+    "lat": 36.6509929,
+    "lon": 31.6732301
+  },
+  "tags": {
+    "building": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Kirman Leodikya Resort",
+    "operator": "Kirman Hotels",
+    "phone": "+90 242 527 50 52",
+    "rooms": "290",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "kirmanhotels.com.tr",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1049489929,
+  "center": {
+    "lat": 36.6018428,
+    "lon": 31.8135331
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "17",
+    "addr:neighbourhood": "Türkler",
+    "addr:street": "Cumhuriyet Caddesi",
+    "building": "hotel",
+    "name": "Eftalia Splash Resort Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1050916460,
+  "center": {
+    "lat": 36.6132091,
+    "lon": 31.7774937
+  },
+  "tags": {
+    "building": "hotel",
+    "name": "Arabella World",
+    "tourism": "hotel",
+    "website": "https://www.arabellahotel.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1051046036,
+  "center": {
+    "lat": 36.6048772,
+    "lon": 31.7948319
+  },
+  "tags": {
+    "building": "hotel",
+    "disused": "yes",
+    "name:en": "ISO & ASI Turkler hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1057316746,
+  "center": {
+    "lat": 36.4656379,
+    "lon": 32.1190410
+  },
+  "tags": {
+    "name": "Klas Otel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1057691140,
+  "center": {
+    "lat": 36.4950288,
+    "lon": 32.0902928
+  },
+  "tags": {
+    "addr:city": "Mahmutlar",
+    "addr:housenumber": "2/2",
+    "addr:neighbourhood": "Yeni",
+    "addr:street": "Gürkan Sokak",
+    "name": "Barışcan Otel",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1058182815,
+  "center": {
+    "lat": 36.4741279,
+    "lon": 32.1115643
+  },
+  "tags": {
+    "name": "Bone Club Hotel SVS",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1068093414,
+  "center": {
+    "lat": 36.6065074,
+    "lon": 31.7829218
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Sirius Deluxe",
+    "tourism": "hotel",
+    "website": "https://www.siriusdeluxe.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1093623502,
+  "center": {
+    "lat": 36.5678776,
+    "lon": 31.9160806
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Beach Club Doğanay",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1093802905,
+  "center": {
+    "lat": 36.5701262,
+    "lon": 31.9081242
+  },
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1093935599,
+  "center": {
+    "lat": 36.5874969,
+    "lon": 31.8665918
+  },
+  "tags": {
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1093935608,
+  "center": {
+    "lat": 36.5872783,
+    "lon": 31.8664687
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1093942934,
+  "center": {
+    "lat": 36.5676392,
+    "lon": 31.9163715
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1093942937,
+  "center": {
+    "lat": 36.5674753,
+    "lon": 31.9167854
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1099057160,
+  "center": {
+    "lat": 36.6048099,
+    "lon": 31.7773424
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:neighbourhood": "İncekum Mevkii",
+    "addr:postcode": "07407",
+    "email": "info@adinhotel.com",
+    "name": "Adin Hotel",
+    "phone": "+90 242 517 1180",
+    "tourism": "hotel",
+    "website": "https://www.adinhotel.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1102886206,
+  "center": {
+    "lat": 36.5948152,
+    "lon": 31.8171043
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:neighbourhood": "Türkler",
+    "barrier": "fence",
+    "brand": "Eftalia Island",
+    "email": "contact@eftaliahotels.com",
+    "name": "Eftalia Island",
+    "phone": "+90 242 444 66 07",
+    "tourism": "hotel",
+    "website": "https://www.eftaliahotels.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1103916939,
+  "center": {
+    "lat": 36.6213459,
+    "lon": 31.7660858
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Grand SunLife",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1103916944,
+  "center": {
+    "lat": 36.6216091,
+    "lon": 31.7656402
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1103916965,
+  "center": {
+    "lat": 36.6203823,
+    "lon": 31.7677661
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2025-08-10",
+    "name": "Granada Luxury Beach",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1103916966,
+  "center": {
+    "lat": 36.6212297,
+    "lon": 31.7665369
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Sun Maritim",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1106591508,
+  "center": {
+    "lat": 36.6054122,
+    "lon": 31.7938965
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Vikingen Infinity Resort & Spa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1106599701,
+  "center": {
+    "lat": 36.5984813,
+    "lon": 31.8096793
+  },
+  "tags": {
+    "name": "Haydarpasha Palace",
+    "name:ru": "Хайдар Паша",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1106774880,
+  "center": {
+    "lat": 36.6010391,
+    "lon": 31.8029004
+  },
+  "tags": {
+    "name": "Asrin",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1164144932,
+  "center": {
+    "lat": 36.6491353,
+    "lon": 31.6814187
+  },
+  "tags": {
+    "name": "Mylome Luxury Hotel & Resort",
+    "tourism": "hotel",
+    "wikidata": "Q111888295"
+  }
+},
+{
+  "type": "way",
+  "id": 1175907146,
+  "center": {
+    "lat": 36.5973245,
+    "lon": 31.8255106
+  },
+  "tags": {
+    "brand": "Eftalia Hotels",
+    "building": "hotel",
+    "name": "Eftalia Blue Hotel",
+    "phone": "+90 242 444 66 07",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1203122622,
+  "center": {
+    "lat": 36.4771299,
+    "lon": 32.1438929
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1203126376,
+  "center": {
+    "lat": 36.4253472,
+    "lon": 32.1780116
+  },
+  "tags": {
+    "name": "Fortuna Resort & SPA",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1389748594,
+  "center": {
+    "lat": 36.5765317,
+    "lon": 31.8912336
+  },
+  "tags": {
+    "addr:city": "Antalya",
+    "addr:district": "Alanya",
+    "addr:housenumber": "No : 3",
+    "addr:neighbourhood": "Konaklı Mahallesi",
+    "addr:postcode": "07400",
+    "addr:street": "Plaj Sokak",
+    "building": "hotel",
+    "email": "info@noxinnhotels.com",
+    "name": "Noxinn Deluxe Hotel",
+    "phone": "+90 242 745 04 80",
+    "tourism": "hotel",
+    "website": "https://deluxe.noxinnhotels.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1389748595,
+  "center": {
+    "lat": 36.5764202,
+    "lon": 31.8911243
+  },
+  "tags": {
+    "barrier": "wall",
+    "landuse": "commercial",
+    "name": "Noxinn Deluxe Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1389748598,
+  "center": {
+    "lat": 36.5757682,
+    "lon": 31.8905498
+  },
+  "tags": {
+    "barrier": "wall",
+    "landuse": "commercial",
+    "name": "Noxinn Deluxe Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1389748599,
+  "center": {
+    "lat": 36.5758509,
+    "lon": 31.8909597
+  },
+  "tags": {
+    "building": "yes",
+    "layer": "1",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1389748600,
+  "center": {
+    "lat": 36.5757901,
+    "lon": 31.8902802
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1389748601,
+  "center": {
+    "lat": 36.5755946,
+    "lon": 31.8908129
+  },
+  "tags": {
+    "building": "yes",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "relation",
+  "id": 5372686,
+  "center": {
+    "lat": 36.6222850,
+    "lon": 31.7636288
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Rubi Platinum SPA Resort & Suites",
+    "rooms": "403",
+    "smoking": "yes",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://rubiplatinum.com/en/hotel/rubiplatinum",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 9141259,
+  "center": {
+    "lat": 36.6170057,
+    "lon": 31.7733415
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Hotel Rubi (Building B)",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668159,
+  "center": {
+    "lat": 36.6633607,
+    "lon": 31.6522128
+  },
+  "tags": {
+    "name": "Club Hotel Sidera",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668160,
+  "center": {
+    "lat": 36.6644221,
+    "lon": 31.6504610
+  },
+  "tags": {
+    "name": "Porto Azzuro Delta Hotel",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668161,
+  "center": {
+    "lat": 36.6641398,
+    "lon": 31.6512069
+  },
+  "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "Holiday Park Resort",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://holidaygrouphotels.com/sayfa/hpr/"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668162,
+  "center": {
+    "lat": 36.6638303,
+    "lon": 31.6516133
+  },
+  "tags": {
+    "name": "Stella Beach",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668163,
+  "center": {
+    "lat": 36.6628286,
+    "lon": 31.6528887
+  },
+  "tags": {
+    "name": "Holiday Garden Resort",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668164,
+  "center": {
+    "lat": 36.6623758,
+    "lon": 31.6534824
+  },
+  "tags": {
+    "name": "Meryan",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668165,
+  "center": {
+    "lat": 36.6619048,
+    "lon": 31.6541213
+  },
+  "tags": {
+    "name": "Q Premium Resort",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668166,
+  "center": {
+    "lat": 36.6585904,
+    "lon": 31.6580694
+  },
+  "tags": {
+    "name": "Delphin Deluxe Resort",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668167,
+  "center": {
+    "lat": 36.6576409,
+    "lon": 31.6592181
+  },
+  "tags": {
+    "name": "Mukarnas Spa Resort",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668168,
+  "center": {
+    "lat": 36.6567023,
+    "lon": 31.6606891
+  },
+  "tags": {
+    "addr:city": "Okurcalar",
+    "addr:district": "Alanya",
+    "addr:housenumber": "251",
+    "addr:postcode": "07415",
+    "addr:street": "Alparslan Türkeş Bulvarı",
+    "brand": "Delphin Hotels & Resorts",
+    "email": "info@delphinimperial.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "leisure": "park",
+    "name": "Delphin Botanik Platinum",
+    "phone": "+90 242 527 40 01",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://www.delphinhotel.com/de/botanik-platinum"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668169,
+  "center": {
+    "lat": 36.6557757,
+    "lon": 31.6617120
+  },
+  "tags": {
+    "name": "Club Aqua Plaza",
+    "stars": "4",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668171,
+  "center": {
+    "lat": 36.6599089,
+    "lon": 31.6565675
+  },
+  "tags": {
+    "name": "Gypsophila Holiday Village",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668172,
+  "center": {
+    "lat": 36.6608509,
+    "lon": 31.6554226
+  },
+  "tags": {
+    "name": "Galeri Resort Hotel",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://galerihotel.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 9668173,
+  "center": {
+    "lat": 36.6611575,
+    "lon": 31.6550723
+  },
+  "tags": {
+    "name": "Concordia Celes Hotel",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 14725209,
+  "center": {
+    "lat": 36.6029747,
+    "lon": 31.8109594
+  },
+  "tags": {
+    "email": "info@xafiradeluxeresort.com",
+    "fax": "+90 242 537 65 62",
+    "name": "Alan Xafira Deluxe Resort & Spa",
+    "name:en": "Alan Xafira Deluxe Resort & Spa",
+    "phone": "+90 242 5376561",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://xafiradeluxeresort.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 14726605,
+  "center": {
+    "lat": 36.5979990,
+    "lon": 31.8091441
+  },
+  "tags": {
+    "name": "Haydarpasha Palace",
+    "name:ru": "Хайдар Паша",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 21088572,
+  "center": {
+    "lat": 36.6519477,
+    "lon": 31.6692772
+  },
+  "tags": {
+    "layer": "-1",
+    "name": "Gardenia Beach Hotel",
+    "tourism": "hotel",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

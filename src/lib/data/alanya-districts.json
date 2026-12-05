@@ -1,0 +1,23 @@
+{
+  "_doc": "Pickup districts of the Alanya resort, west to east. Hotels are assigned by coordinates in scripts/osm/build-alanya.mjs: first by an OSM administrative boundary (osmBoundaries), otherwise by the nearest place node of a listed district (osmPlaces) within maxKm; places that are not listed never take a hotel. Names are L10n; hotel names are never translated.",
+  "resort": "alanya",
+  "maxKm": 6,
+  "districts": [
+    { "id": "okurcalar", "name": { "ru": "Окурджалар", "tr": "Okurcalar", "en": "Okurcalar" }, "osmPlaces": ["Okurcalar"], "osmBoundaries": [] },
+    { "id": "incekum", "name": { "ru": "Инджекум", "tr": "İncekum", "en": "İncekum" }, "osmPlaces": ["İncekum"], "osmBoundaries": [] },
+    { "id": "avsallar", "name": { "ru": "Авсаллар", "tr": "Avsallar", "en": "Avsallar" }, "osmPlaces": ["Avsallar"], "osmBoundaries": [] },
+    { "id": "turkler", "name": { "ru": "Тюрклер", "tr": "Türkler", "en": "Türkler" }, "osmPlaces": ["Türkler"], "osmBoundaries": [] },
+    { "id": "payallar", "name": { "ru": "Паяллар", "tr": "Payallar", "en": "Payallar" }, "osmPlaces": ["Payallar"], "osmBoundaries": [] },
+    { "id": "konakli", "name": { "ru": "Конаклы", "tr": "Konaklı", "en": "Konaklı" }, "osmPlaces": ["Konaklı"], "osmBoundaries": [] },
+    { "id": "center", "name": { "ru": "Центр Алании", "tr": "Alanya merkez", "en": "Alanya centre" }, "osmPlaces": ["Alanya", "Kızlar Pınarı", "Dinek", "Hacımehmetli", "Bektaş", "Tepe", "Çarşı", "Tophane", "Hisariçi", "Sugözü", "Küçükhasbahçe", "Büyükhasbahçe", "Güller Pınarı", "Fığla", "Hacet", "Şekerhane", "Kadıpaşa", "Cumhuriyet"], "osmBoundaries": ["Çarşı Mahallesi", "Tophane Mahallesi", "Hisariçi Mahallesi", "Kızlar Pınarı Mahallesi", "Sugözü Mahallesi", "Kadıpaşa Mahallesi", "Şekerhane Mahallesi", "Hacet Mahallesi", "Güller Pınarı Mahallesi", "Fığla Mahallesi", "Cumhuriyet Mahallesi", "Küçükhasbahçe Mahallesi", "Büyükhasbahçe Mahallesi"] },
+    { "id": "cleopatra", "name": { "ru": "Пляж Клеопатры (Сарай)", "tr": "Kleopatra Plajı (Saray)", "en": "Cleopatra Beach (Saray)" }, "osmPlaces": ["Saray"], "osmBoundaries": ["Saray Mahallesi"] },
+    { "id": "cikcilli", "name": { "ru": "Джикджилли", "tr": "Cikcilli", "en": "Cikcilli" }, "osmPlaces": ["Cikcilli"], "osmBoundaries": ["Cikcilli Mahallesi"] },
+    { "id": "oba", "name": { "ru": "Оба", "tr": "Oba", "en": "Oba" }, "osmPlaces": ["Oba"], "osmBoundaries": ["Oba Mahallesi"] },
+    { "id": "tosmur", "name": { "ru": "Тосмур", "tr": "Tosmur", "en": "Tosmur" }, "osmPlaces": ["Tosmur"], "osmBoundaries": ["Tosmur Mahallesi"] },
+    { "id": "kestel", "name": { "ru": "Кестель", "tr": "Kestel", "en": "Kestel" }, "osmPlaces": ["Kestel"], "osmBoundaries": [] },
+    { "id": "mahmutlar", "name": { "ru": "Махмутлар", "tr": "Mahmutlar", "en": "Mahmutlar" }, "osmPlaces": ["Mahmutlar"], "osmBoundaries": [] },
+    { "id": "kargicak", "name": { "ru": "Каргыджак", "tr": "Kargıcak", "en": "Kargıcak" }, "osmPlaces": ["Kargıcak"], "osmBoundaries": [] },
+    { "id": "demirtas", "name": { "ru": "Демирташ", "tr": "Demirtaş", "en": "Demirtaş" }, "osmPlaces": ["Demirtaş"], "osmBoundaries": [] },
+    { "id": "other", "name": { "ru": "Другие места Алании", "tr": "Alanya'nın diğer yerleri", "en": "Elsewhere in Alanya" }, "osmPlaces": [], "osmBoundaries": [] }
+  ]
+}

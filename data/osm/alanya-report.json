@@ -1,0 +1,382 @@
+{
+  "checkedAgainstOsm": [
+    {
+      "id": "okurcalar",
+      "osmPlace": {
+        "name": "Okurcalar",
+        "place": "village",
+        "id": 252132961
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "incekum",
+      "osmPlace": {
+        "name": "İncekum",
+        "place": "village",
+        "id": 4924833815
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "avsallar",
+      "osmPlace": {
+        "name": "Avsallar",
+        "place": "suburb",
+        "id": 252133426
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "turkler",
+      "osmPlace": {
+        "name": "Türkler",
+        "place": "suburb",
+        "id": 252133428
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "payallar",
+      "osmPlace": {
+        "name": "Payallar",
+        "place": "suburb",
+        "id": 252133429
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "konakli",
+      "osmPlace": {
+        "name": "Konaklı",
+        "place": "suburb",
+        "id": 252133427
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "center",
+      "osmPlace": {
+        "name": "Alanya",
+        "place": "town",
+        "id": 60075195
+      },
+      "osmBoundaries": [
+        {
+          "name": "Çarşı Mahallesi",
+          "relation": 5996345
+        },
+        {
+          "name": "Tophane Mahallesi",
+          "relation": 5996350
+        },
+        {
+          "name": "Hisariçi Mahallesi",
+          "relation": 5996421
+        },
+        {
+          "name": "Kızlar Pınarı Mahallesi",
+          "relation": 5996898
+        },
+        {
+          "name": "Sugözü Mahallesi",
+          "relation": 5996899
+        },
+        {
+          "name": "Kadıpaşa Mahallesi",
+          "relation": 5996909
+        },
+        {
+          "name": "Şekerhane Mahallesi",
+          "relation": 5996915
+        },
+        {
+          "name": "Hacet Mahallesi",
+          "relation": 5996952
+        },
+        {
+          "name": "Güller Pınarı Mahallesi",
+          "relation": 5997350
+        },
+        {
+          "name": "Fığla Mahallesi",
+          "relation": 5999271
+        },
+        {
+          "name": "Cumhuriyet Mahallesi",
+          "relation": 6002847
+        },
+        {
+          "name": "Küçükhasbahçe Mahallesi",
+          "relation": 12967001
+        },
+        {
+          "name": "Büyükhasbahçe Mahallesi",
+          "relation": 12967002
+        }
+      ],
+      "method": "boundary, then nearest place"
+    },
+    {
+      "id": "cleopatra",
+      "osmPlace": {
+        "name": "Saray",
+        "place": "suburb",
+        "id": 3553216171
+      },
+      "osmBoundaries": [
+        {
+          "name": "Saray Mahallesi",
+          "relation": 5996324
+        }
+      ],
+      "method": "boundary, then nearest place"
+    },
+    {
+      "id": "cikcilli",
+      "osmPlace": {
+        "name": "Cikcilli",
+        "place": "suburb",
+        "id": 2317425498
+      },
+      "osmBoundaries": [
+        {
+          "name": "Cikcilli Mahallesi",
+          "relation": 6002863
+        }
+      ],
+      "method": "boundary, then nearest place"
+    },
+    {
+      "id": "oba",
+      "osmPlace": {
+        "name": "Oba",
+        "place": "village",
+        "id": 4023217472
+      },
+      "osmBoundaries": [
+        {
+          "name": "Oba Mahallesi",
+          "relation": 6002883
+        }
+      ],
+      "method": "boundary, then nearest place"
+    },
+    {
+      "id": "tosmur",
+      "osmPlace": {
+        "name": "Tosmur",
+        "place": "village",
+        "id": 2317425503
+      },
+      "osmBoundaries": [
+        {
+          "name": "Tosmur Mahallesi",
+          "relation": 12967004
+        }
+      ],
+      "method": "boundary, then nearest place"
+    },
+    {
+      "id": "kestel",
+      "osmPlace": {
+        "name": "Kestel",
+        "place": "village",
+        "id": 2299678288
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "mahmutlar",
+      "osmPlace": {
+        "name": "Mahmutlar",
+        "place": "village",
+        "id": 252135488
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "kargicak",
+      "osmPlace": {
+        "name": "Kargıcak",
+        "place": "village",
+        "id": 1188835807
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    },
+    {
+      "id": "demirtas",
+      "osmPlace": {
+        "name": "Demirtaş",
+        "place": "village",
+        "id": 252136578
+      },
+      "osmBoundaries": [],
+      "method": "nearest place"
+    }
+  ],
+  "meta": {
+    "source": "OpenStreetMap via Overpass API",
+    "license": "© OpenStreetMap contributors, ODbL 1.0",
+    "osmBase": "2026-12-05T11:38:24Z",
+    "fetchedAt": "2026-12-05T11:41:54Z",
+    "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+  },
+  "received": 560,
+  "kept": 401,
+  "dropped": {
+    "noName": 136,
+    "closed": [],
+    "duplicate": [
+      {
+        "ref": "node/3874712554",
+        "name": "Club Hotel Anjeliq",
+        "keptAs": "way/587859687"
+      },
+      {
+        "ref": "way/569521166",
+        "name": "Moda Marine Residence",
+        "keptAs": "way/569521165"
+      },
+      {
+        "ref": "way/569521167",
+        "name": "Moda Marine Residence",
+        "keptAs": "way/569521165"
+      },
+      {
+        "ref": "way/918299255",
+        "name": "Moda Marine Residence",
+        "keptAs": "way/569521165"
+      },
+      {
+        "ref": "way/918529985",
+        "name": "Eco Marine Residence",
+        "keptAs": "way/918529984"
+      },
+      {
+        "ref": "way/918529987",
+        "name": "Eco Marine Residence",
+        "keptAs": "way/918529984"
+      },
+      {
+        "ref": "way/918529988",
+        "name": "Eco Marine Residence",
+        "keptAs": "way/918529984"
+      },
+      {
+        "ref": "way/918529989",
+        "name": "Eco Marine Residence",
+        "keptAs": "way/918529984"
+      },
+      {
+        "ref": "way/1389748595",
+        "name": "Noxinn Deluxe Hotel",
+        "keptAs": "way/1389748594"
+      },
+      {
+        "ref": "way/1389748598",
+        "name": "Noxinn Deluxe Hotel",
+        "keptAs": "way/1389748594"
+      },
+      {
+        "ref": "way/74981851",
+        "name": "Deniz Apart Otel",
+        "keptAs": "node/6038647785"
+      },
+      {
+        "ref": "way/1093623502",
+        "name": "Beach Club Doğanay",
+        "keptAs": "way/532915446"
+      },
+      {
+        "ref": "way/1106599701",
+        "name": "Haydarpasha Palace",
+        "keptAs": "relation/14726605"
+      },
+      {
+        "ref": "relation/9668166",
+        "name": "Delphin Deluxe Resort",
+        "keptAs": "way/135415146"
+      },
+      {
+        "ref": "way/486155181",
+        "name": "The Lumos Deluxe Resort Hotel & Spa",
+        "keptAs": "way/486155169"
+      },
+      {
+        "ref": "way/690753173",
+        "name": "Guvenir apartment",
+        "keptAs": "way/690753170"
+      },
+      {
+        "ref": "way/1058182815",
+        "name": "Bone Club Hotel SVS",
+        "keptAs": "way/690771956"
+      },
+      {
+        "ref": "node/6710251698",
+        "name": "Isabella Apart Otel",
+        "keptAs": "way/74875716"
+      },
+      {
+        "ref": "node/10691141275",
+        "name": "Cleopatra golden beach",
+        "keptAs": "node/7903579885"
+      },
+      {
+        "ref": "node/3874712555",
+        "name": "Club Hotel Mirabelle",
+        "keptAs": "way/532915448"
+      },
+      {
+        "ref": "node/4126890404",
+        "name": "palmiye park",
+        "keptAs": "node/4155006895"
+      },
+      {
+        "ref": "node/4210908421",
+        "name": "Kleopatra Ramira",
+        "keptAs": "node/4200377998"
+      },
+      {
+        "ref": "node/4432254060",
+        "name": "Gardenia Beach Hotel",
+        "keptAs": "relation/21088572"
+      }
+    ]
+  },
+  "byDistrict": {
+    "okurcalar": 45,
+    "incekum": 5,
+    "avsallar": 38,
+    "turkler": 20,
+    "payallar": 10,
+    "konakli": 40,
+    "center": 111,
+    "cleopatra": 52,
+    "cikcilli": 0,
+    "oba": 22,
+    "tosmur": 17,
+    "kestel": 6,
+    "mahmutlar": 15,
+    "kargicak": 15,
+    "demirtas": 4,
+    "other": 1
+  },
+  "otherByNearestPlace": {
+    "Bektaş (more than 6 km from any listed district)": 1
+  },
+  "assignedBy": {
+    "boundary": 190,
+    "place": 210
+  }
+}
