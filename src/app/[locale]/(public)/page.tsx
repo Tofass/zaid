@@ -4,6 +4,7 @@ import { isLocale, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
 import { categories, departures, getTour, pointsLedger, resorts } from "@/lib/mock/data";
 import { BASE } from "@/lib/base";
+import { hasHotelList } from "@/lib/geo";
 import s from "./landing.module.css";
 
 export default async function Landing({ params }: { params: Promise<{ locale: string }> }) {
@@ -101,11 +102,11 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
         <ol className={s.resorts}>
           {resorts.map((r, i) => (
             <li key={r.slug}>
-              <Link href={`${p}/tours?resort=${r.slug}`} className={s.resort}>
+              <Link href={hasHotelList(r.slug) ? `${p}/resorts/${r.slug}` : `${p}/tours?resort=${r.slug}`} className={s.resort}>
                 <span className={s.resortNo}>{String(i + 1).padStart(2, "0")}</span>
                 <span className={s.resortName}>{tx(r.name, locale)}</span>
                 <span className={s.resortKnown}>{tx(r.known, locale)}</span>
-                <span className={s.resortGo}>{d.resorts.open}</span>
+                <span className={s.resortGo}>{hasHotelList(r.slug) ? d.resorts.openDistricts : d.resorts.open}</span>
               </Link>
             </li>
           ))}

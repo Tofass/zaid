@@ -183,3 +183,32 @@
   .v-card { border: 0; padding: 0; }
 }
 .file-input:focus-visible + .btn { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+/* Hotel picker in the booking form: district, then an ARIA combobox over the resort's hotels */
+.hotel-pick { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-2xs) var(--gap-columns); align-items: start; }
+.hotel-pick--manual { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.hotel-back { justify-self: start; margin-top: calc(1lh + var(--space-2xs)); }
+@media (max-width: 40rem) { .hotel-pick, .hotel-pick--manual { grid-template-columns: minmax(0, 1fr); } .hotel-back { margin: 0 0 var(--space-md); } }
+.combo { position: relative; }
+.combo-list { position: absolute; z-index: var(--z-dropdown); inset: calc(100% + var(--space-2xs)) 0 auto; max-height: min(22rem, 50vh); margin: 0; padding: var(--space-2xs) 0; overflow-y: auto; overscroll-behavior: contain; list-style: none; border: 1px solid var(--color-edge); border-radius: var(--radius-input); background: var(--color-paper); box-shadow: var(--shadow-card); }
+.combo-list[hidden] { display: none; }
+.combo-opt { display: grid; align-content: center; gap: var(--space-3xs); min-height: 44px; padding: var(--space-xs) var(--space-sm); color: var(--color-ink); cursor: pointer; }
+.combo-opt small { color: var(--color-muted); font-size: var(--text-sm); }
+.combo-opt:hover { background: var(--color-paper-2); }
+.combo-opt[data-active] { background: var(--color-paper-3); box-shadow: inset 2px 0 0 var(--color-accent); }
+.combo-opt[aria-selected="true"] { font-weight: 700; }
+.combo-opt--manual { margin-top: var(--space-2xs); border-top: 1px solid var(--color-rule); color: var(--color-accent); }
+
+/* Catalogue: the district field joins the row only when Alanya is chosen */
+.filters:has(#f-district) { grid-template-columns: minmax(0, 2fr) repeat(4, minmax(0, 1fr)) auto; }
+@media (max-width: 60rem) { .filters:has(#f-district) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Resort page: districts west to east */
+.district-table { max-width: 48rem; }
+.district-table td:first-child, .district-table th:first-child { width: 3.5rem; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.district-table tbody th { padding: var(--space-md) var(--space-md) var(--space-md) 0; border-bottom: 1px solid var(--color-rule); color: var(--color-ink); font-size: var(--text-md); font-weight: 700; white-space: normal; }
+.district-table .zero { color: var(--color-muted); font-weight: 400; }
+.resort-source { max-width: 60ch; margin-top: var(--space-lg); }
+.resort-tours { margin-top: var(--space-3xl); }
+.resort-tours .btn { margin-top: var(--space-lg); }
+.osm-credit { margin: 0 0 var(--space-md); }

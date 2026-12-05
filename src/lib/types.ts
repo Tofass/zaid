@@ -4,7 +4,32 @@ import type { L10n } from "@/i18n/config";
 export type ResortSlug = "kemer" | "antalya" | "belek" | "side" | "alanya";
 export type CategorySlug = "sea" | "nature" | "history" | "active";
 
-export interface Resort { slug: ResortSlug; name: L10n; known: L10n; }
+export type RegionSlug = "antalya";
+export interface Region { slug: RegionSlug; name: L10n; }
+export interface Resort { slug: ResortSlug; region: RegionSlug; name: L10n; known: L10n; }
+
+/** A pickup district inside a resort (for Alanya: Konaklı, Mahmutlar, ...). Coordinates are the OSM place node. */
+export interface District {
+  id: string;
+  resort: ResortSlug;
+  name: L10n;
+  lat: number | null;
+  lon: number | null;
+  osm: string | null; // e.g. "node/252132961"
+  hotels: number;
+}
+
+/** hotels (resort_id, name, pickup_zone). Names stay exactly as in the source and are never translated. */
+export interface Hotel {
+  id: string; // OSM object, e.g. "way/123456"
+  resort_id: ResortSlug;
+  district_id: string;
+  name: string;
+  kind: "hotel" | "apartment";
+  lat: number;
+  lon: number;
+  pickup_zone: string | null; // null until organisers define pickup zones
+}
 export interface Category { slug: CategorySlug; name: L10n; }
 
 export interface Money { adult: number; child: number; infant: number; }
@@ -52,7 +77,8 @@ export interface Booking {
   infants: number;
   leadName: string;
   phone: string;
-  hotel: string;
+  hotel: string; // name snapshot, also for hotels outside the list
+  hotelId?: string; // hotels.id when picked from the list
   room?: string;
   touristLanguage: string;
   status: BookingStatus;

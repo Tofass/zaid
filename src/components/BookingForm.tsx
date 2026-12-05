@@ -2,11 +2,15 @@
 import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import type { Dict } from "@/i18n";
-import { locales, localeNames } from "@/i18n/config";
-import type { Money } from "@/lib/types";
+import { locales, localeNames, tx, type Locale } from "@/i18n/config";
+import { getDistricts, hasHotelList } from "@/lib/geo";
+import type { Money, ResortSlug } from "@/lib/types";
+import HotelCombobox, { type HotelValue } from "./HotelCombobox";
 
 type Props = {
   d: Dict;
+  locale: Locale;
+  resort: ResortSlug;
   base: string;
   tourTitle: string;
   brand: string;
@@ -18,13 +22,13 @@ type Props = {
 
 const MIN_DATE = "2026-12-03";
 
-export default function BookingForm({ d, base, tourTitle, brand, days, price, cancellation, pointsAvailable }: Props) {
+export default function BookingForm({ d, locale, resort, base, tourTitle, brand, days, price, cancellation, pointsAvailable }: Props) {
   const bk = d.booking;
   const formRef = useRef<HTMLFormElement>(null);
   const [step, setStep] = useState<1 | 2>(1);
   const [sent, setSent] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [v, setV] = useState({ date: "", adults: 2, children: 0, infants: 0, leadName: "", phone: "", whatsapp: "", hotel: "", room: "", language: "ru", requests: "", points: false, pay: "0" });
+  const [v, setV] = useState({ date: "", adults: 2, children: 0, infants: 0, leadName: "", phone: "", whatsapp: "", hotel: "", hotelId: "", district: "", hotelManual: false, room: "", language: "ru", requests: "", points: false, pay: "0" });
 
   const subtotal = v.adults * price.adult + v.children * price.child + v.infants * price.infant;
   // Points may cover at most half the booking in this demo; the real cap is a platform setting.
@@ -35,11 +39,18 @@ export default function BookingForm({ d, base, tourTitle, brand, days, price, ca
     setV((s) => ({ ...s, [k]: t.type === "checkbox" ? t.checked : t.type === "number" ? Math.max(0, Number(t.value) || 0) : t.value }));
   };
 
+  const listed = hasHotelList(resort);
+  const hotelValue: HotelValue = { hotel: v.hotel, hotelId: v.hotelId, district: v.district, manual: v.hotelManual };
+  const setHotel = (h: HotelValue) => setV((s) => ({ ...s, hotel: h.hotel, hotelId: h.hotelId, district: h.district, hotelManual: h.manual }));
+  const districtName = (id: string) => { const x = getDistricts(resort).find((y) => y.id === id); return x ? tx(x.name, locale) : ""; };
+
   const validate = () => {
     const err: Record<string, string> = {};
     if (!v.date || (v.date && !days.includes(new Date(v.date + "T12:00:00").getDay()))) err.date = bk.errDate;
     if (v.adults < 1) err.adults = bk.errGuests;
     for (const k of ["leadName", "phone", "hotel"] as const) if (!v[k].trim()) err[k] = d.auth.errRequired;
+    // From the list, a typed name must be confirmed as a list entry or as "my hotel is not in the list".
+    if (listed && !v.hotelManual && v.hotel.trim() && !v.hotelId) err.hotel = d.hotelPick.errPick;
     setErrors(err);
     const first = Object.keys(err)[0];
     if (first) formRef.current?.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
@@ -86,6 +97,9 @@ export default function BookingForm({ d, base, tourTitle, brand, days, price, ca
             <div><dt>{bk.leadName}</dt><dd>{v.leadName}</dd></div>
             <div><dt>{bk.phone}</dt><dd>{v.phone}</dd></div>
             <div><dt>{bk.hotel}</dt><dd>{v.hotel}{v.room ? `, ${v.room}` : ""}</dd></div>
+            {listed && (
+              <div><dt>{d.hotelPick.pickupZone}</dt><dd>{v.hotelId && v.district ? `${districtName(v.district)}, ` : ""}<span className="fill">{d.hotelPick.pickupFill}</span></dd></div>
+            )}
             <div><dt>{bk.touristLanguage}</dt><dd>{localeNames[v.language as keyof typeof localeNames] ?? v.language}</dd></div>
             <div><dt>{bk.payment}</dt><dd>{bk.payMethods[Number(v.pay)]}</dd></div>
             {v.requests && <div><dt>{bk.requests}</dt><dd>{v.requests}</dd></div>}
@@ -137,9 +151,12 @@ export default function BookingForm({ d, base, tourTitle, brand, days, price, ca
               </select>
               <p className="help" />
             </div>
-            {input("hotel", bk.hotel, { autoComplete: "off" })}
+            {listed
+              ? <HotelCombobox d={d} locale={locale} resort={resort} value={hotelValue} onChange={setHotel} error={errors.hotel} />
+              : input("hotel", bk.hotel, { autoComplete: "off" })}
             {input("room", bk.room, { autoComplete: "off" })}
           </div>
+          {listed && <p className="small muted osm-credit"><a className="link" href="https://www.openstreetmap.org/copyright" rel="license">{d.footer.osm}</a></p>}
           <div className="field">
             <label htmlFor="b-requests">{bk.requests}</label>
             <textarea id="b-requests" name="requests" className="textarea" value={v.requests} onChange={set("requests")} />

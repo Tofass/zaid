@@ -1,9 +1,14 @@
 import { tx, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
 import { categories, resorts } from "@/lib/mock/data";
+import { getDistricts, hasHotelList } from "@/lib/geo";
 import type { Tour } from "@/lib/types";
 
-export type Filters = { resort?: string; cat?: string; q?: string; date?: string };
+export type Filters = { resort?: string; cat?: string; q?: string; date?: string; district?: string };
+
+/** A district only means something inside its resort; elsewhere the parameter is ignored. */
+export const districtOf = (f: Filters) =>
+  f.resort && f.district && getDistricts(f.resort).some((x) => x.id === f.district) ? f.district : undefined;
 
 export const applyFilters = (list: Tour[], f: Filters, locale: Locale) =>
   list.filter((t) =>
@@ -28,6 +33,15 @@ export default function CatalogFilters({ f, d, locale, action }: { f: Filters; d
           {resorts.map((r) => <option key={r.slug} value={r.slug}>{tx(r.name, locale)}</option>)}
         </select>
       </div>
+      {f.resort && hasHotelList(f.resort) && (
+        <div className="field">
+          <label htmlFor="f-district">{d.catalog.district}</label>
+          <select id="f-district" className="select" name="district" defaultValue={districtOf(f) ?? ""}>
+            <option value="">{d.catalog.anyDistrict}</option>
+            {getDistricts(f.resort).filter((x) => x.hotels > 0).map((x) => <option key={x.id} value={x.id}>{tx(x.name, locale)}</option>)}
+          </select>
+        </div>
+      )}
       <div className="field">
         <label htmlFor="f-cat">{d.catalog.category}</label>
         <select id="f-cat" className="select" name="cat" defaultValue={f.cat ?? ""}>

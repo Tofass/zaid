@@ -23,6 +23,8 @@ export default async function Book({ params }: { params: Promise<{ locale: strin
       <div className="app-head"><h1 className="app-title">{d.booking.title}</h1></div>
       <BookingForm
         d={d}
+        locale={locale}
+        resort={tour.resort}
         base={b}
         tourTitle={tx(tour.title, locale)}
         brand={offer.brand}

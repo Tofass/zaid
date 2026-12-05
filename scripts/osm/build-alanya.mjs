@@ -136,7 +136,15 @@ const meta = {
   fetchedAt: fetchedAt[0],
   endpoint: fetchedAt[1],
 };
-writeFileSync(join(root, "src/lib/data/alanya-hotels.json"), JSON.stringify({ meta, hotels: out.map(({ _a, ...h }) => h) }) + "\n");
+writeFileSync(join(root, "src/lib/data/alanya-hotels.json"), JSON.stringify({ meta, hotels: out.map((h) => Object.fromEntries(Object.entries(h).filter(([k]) => k !== "_a"))) }) + "\n");
+// Small companion file: district centres and hotel counts, so pages can show them without loading the hotel list.
+const geo = {};
+for (const d of cfg.districts) {
+  const p = placeByName.get(d.osmPlaces[0]);
+  geo[d.id] = { lat: p ? +p.lat.toFixed(5) : null, lon: p ? +p.lon.toFixed(5) : null, osm: p ? `node/${p.id}` : null, hotels: 0 };
+}
+for (const h of out) geo[h.district_id].hotels++;
+writeFileSync(join(root, "src/lib/data/alanya-district-geo.json"), JSON.stringify({ meta, districts: geo }, null, 1) + "\n");
 
 Object.assign(report, {
   meta,

@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "source": "OpenStreetMap via Overpass API",
+  "license": "© OpenStreetMap contributors, ODbL 1.0",
+  "osmBase": "2026-12-05T11:38:24Z",
+  "fetchedAt": "2026-12-05T11:41:54Z",
+  "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+ },
+ "districts": {
+  "okurcalar": {
+   "lat": 36.64918,
+   "lon": 31.7059,
+   "osm": "node/252132961",
+   "hotels": 45
+  },
+  "incekum": {
+   "lat": 36.64475,
+   "lon": 31.73491,
+   "osm": "node/4924833815",
+   "hotels": 5
+  },
+  "avsallar": {
+   "lat": 36.62338,
+   "lon": 31.7679,
+   "osm": "node/252133426",
+   "hotels": 38
+  },
+  "turkler": {
+   "lat": 36.6024,
+   "lon": 31.81538,
+   "osm": "node/252133428",
+   "hotels": 20
+  },
+  "payallar": {
+   "lat": 36.61221,
+   "lon": 31.85987,
+   "osm": "node/252133429",
+   "hotels": 10
+  },
+  "konakli": {
+   "lat": 36.5859,
+   "lon": 31.89039,
+   "osm": "node/252133427",
+   "hotels": 40
+  },
+  "center": {
+   "lat": 36.54367,
+   "lon": 32.00194,
+   "osm": "node/60075195",
+   "hotels": 111
+  },
+  "cleopatra": {
+   "lat": 36.54584,
+   "lon": 31.99059,
+   "osm": "node/3553216171",
+   "hotels": 52
+  },
+  "cikcilli": {
+   "lat": 36.54759,
+   "lon": 32.02873,
+   "osm": "node/2317425498",
+   "hotels": 0
+  },
+  "oba": {
+   "lat": 36.53629,
+   "lon": 32.04364,
+   "osm": "node/4023217472",
+   "hotels": 22
+  },
+  "tosmur": {
+   "lat": 36.5279,
+   "lon": 32.05095,
+   "osm": "node/2317425503",
+   "hotels": 17
+  },
+  "kestel": {
+   "lat": 36.50733,
+   "lon": 32.07844,
+   "osm": "node/2299678288",
+   "hotels": 6
+  },
+  "mahmutlar": {
+   "lat": 36.49024,
+   "lon": 32.09901,
+   "osm": "node/252135488",
+   "hotels": 15
+  },
+  "kargicak": {
+   "lat": 36.46101,
+   "lon": 32.12534,
+   "osm": "node/1188835807",
+   "hotels": 15
+  },
+  "demirtas": {
+   "lat": 36.42702,
+   "lon": 32.19182,
+   "osm": "node/252136578",
+   "hotels": 4
+  },
+  "other": {
+   "lat": null,
+   "lon": null,
+   "osm": null,
+   "hotels": 1
+  }
+ }
+}
