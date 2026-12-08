@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как устроен EL-ZA Tours</title>
+<meta name="claude:search" content="Объяснение на русском, как устроен сайт партнёрских экскурсий: схема из сайта, API, базы данных и хостинга, таблицы приложений бэкенда, путь брони от партнёра до туриста, статусы, цены и баллы. Похоже на техническую памятку для владельца проекта с диаграммами, глоссарием и списком того, что ещё нужно сделать.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: технический документ для владельца, спокойный и точный
+   IDEA туристический маршрут: остановки, по которым идёт запрос и бронь
+   PICTURE большая схема системы: партнёр, сайт, API, база, вы, организатор, турист
+   COLOUR море #0d5c75 полями, белый, песок #f4e6c8, коралл #ff6a3d для главного
+   TYPE Onest 800 заголовки + Onest текст (есть кириллица)
+   LAYOUT полоса моря с выводом и цифрами, под ней схема во всю ширину; ниже разделы колонками, на телефоне всё в столбик */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d24);--ink:light-dark(#10232b,#e9f1f3);--mute:light-dark(#4d6570,#9db4bc);--sea:light-dark(#0d5c75,#0e4457);--sand:light-dark(#f4e6c8,#1b3038);--line:light-dark(#d5e0e4,#24414b);--coral:light-dark(#e8502a,#ff7a52);--ok:light-dark(#1f7a4d,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,52px)}
+h2{font-size:clamp(26px,3.2vw,36px)}
+h3{font-size:19px;letter-spacing:-.01em;margin-top:1.4em}
+p{margin:0 0 1em;max-width:70ch}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--sea);color:#fff;padding-bottom:clamp(24px,3vw,40px)}
+.hero p{color:#dcedf2;font-size:18px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.figs div{border-top:2px solid #ffffff55;padding-top:10px}
+.figs b{display:block;font-size:clamp(26px,3vw,38px);font-weight:800;line-height:1.1;white-space:nowrap}
+.figs span{font-size:14px;color:#cfe4ea}
+.map{background:var(--sand);padding-top:28px}
+.map figure{margin:0}
+.map svg{display:block;width:100%;min-width:720px;height:auto;color:var(--ink)}
+.map .scroll{margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px)}
+svg text{font-family:Onest,system-ui,sans-serif;paint-order:stroke;stroke:var(--sand);stroke-width:4px;stroke-linejoin:round}
+.plain svg text{stroke:var(--bg)}
+figcaption{font-size:14px;color:var(--mute);margin-top:12px;max-width:80ch}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);white-space:nowrap}
+nav.scroll a{flex:none;text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;color:var(--mute)}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--sand);color:var(--ink);outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.scroll,pre{overflow-x:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.truth{border-left:4px solid var(--coral);padding:14px 18px;background:color-mix(in srgb,var(--coral) 8%,var(--bg));margin:0 0 1.2em;max-width:80ch}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:700;font-size:14px;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td:first-child{font-weight:700}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--sand);white-space:nowrap}
+.tag.c{background:var(--coral);color:#fff}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;background:var(--sand);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+pre{background:#0b1d24;color:#e3eef1;padding:16px;border-radius:8px;font-size:14px;line-height:1.5;margin:0}
+pre code{background:none;padding:0;color:inherit}
+.code{position:relative;margin:0 0 1em}
+.copy{position:absolute;top:8px;right:8px;font:600 14px Onest,sans-serif;min-height:36px;padding:0 12px;border-radius:6px;border:1px solid #ffffff44;background:#ffffff14;color:#fff;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--coral)}
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps .who{font-weight:800;color:var(--sea)}
+:root[data-theme=dark] .steps .who{color:#7cc7dc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .steps .who{color:#7cc7dc}}
+.steps p{margin:0}
+.bar{display:flex;height:54px;border-radius:6px;overflow:hidden;font-weight:700;font-size:15px;margin:8px 0 6px}
+.bar div{display:flex;align-items:center;padding:0 12px;white-space:nowrap}
+.bar .net{background:var(--sea);color:#fff}
+.bar .mg{background:var(--coral);color:#fff}
+.legend{font-size:14px;color:var(--mute)}
+ol.go{padding-left:1.3em;margin:0}
+ol.go li{padding:6px 0;max-width:72ch}
+.chk{list-style:none;padding:0;margin:0}
+.chk li{padding:10px 0 10px 30px;border-bottom:1px solid var(--line);position:relative}
+.chk li::before{content:"";position:absolute;left:0;top:14px;width:16px;height:16px;border:2px solid var(--coral);border-radius:4px}
+.chk li.done::before{background:var(--ok);border-color:var(--ok)}
+.alt{background:var(--sand)}
+.alt svg text{stroke:var(--sand)}
+footer{background:var(--sea);color:#dcedf2;font-size:14px}
+@media(max-width:860px){.hero .top,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:500;white-space:normal}.stack td:empty{display:none}.steps li{grid-template-columns:minmax(0,1fr);gap:2px}.figs b{font-size:24px}}
+@media(prefers-reduced-motion:no-preference){.tok{animation:go 7s linear infinite}}
+@keyframes go{from{offset-distance:0%}to{offset-distance:100%}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in top">
+<div>
+<h1>Как устроен сайт EL-ZA Tours</h1>
+<p>Сайт уже работает целиком: регистрация партнёра, каталог, бронь, подтверждение организатором, ваучер с QR и баллы. Но пока только на тестовом компьютере. Чтобы им пользовались люди, нужно оплатить хостинг, примерно 13 $ в месяц, и купить домен.</p>
+</div>
+<div class="figs">
+<div><b>5</b><span>частей бэкенда</span></div>
+<div><b>17</b><span>автотестов проходят</span></div>
+<div><b>≈13 $</b><span>в месяц за сервер и базу</span></div>
+</div>
+</div>
+</header>
+
+<section class="band map" aria-label="Схема системы">
+<div class="in">
+<figure>
+<div class="scroll">
+<svg viewBox="0 0 1000 470" role="img" aria-label="Партнёр получает страницы с GitHub Pages, а данные берёт у API на Render. API хранит всё в PostgreSQL. Вы управляете через админку. Организатор получает ссылку в WhatsApp, турист показывает QR-код.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<marker id="arc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--coral)"/></marker>
+</defs>
+<rect x="372" y="14" width="276" height="140" rx="14" fill="none" stroke="currentColor" stroke-dasharray="4 5" opacity=".45"/>
+<text x="384" y="34" font-size="13" fill="currentColor" opacity=".8">GitHub Pages · бесплатно</text>
+<rect x="372" y="222" width="616" height="176" rx="14" fill="var(--coral)" opacity=".09"/>
+<text x="384" y="390" font-size="13" fill="var(--coral)" font-weight="700">Render, Франкфурт · ≈13 $/мес</text>
+
+<g font-size="14" fill="currentColor">
+<rect x="30" y="44" width="200" height="88" rx="12" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="130" y="82" text-anchor="middle" font-weight="800" font-size="16">Партнёр</text>
+<text x="130" y="104" text-anchor="middle">телефон или браузер</text>
+
+<rect x="30" y="206" width="200" height="80" rx="12" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="130" y="240" text-anchor="middle" font-weight="800" font-size="16">Организатор</text>
+<text x="130" y="262" text-anchor="middle">без аккаунта</text>
+
+<rect x="30" y="354" width="200" height="80" rx="12" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="130" y="388" text-anchor="middle" font-weight="800" font-size="16">Турист</text>
+<text x="130" y="410" text-anchor="middle">ваучер с QR</text>
+
+<rect x="400" y="48" width="220" height="88" rx="12" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="510" y="84" text-anchor="middle" font-weight="800" font-size="16">Сайт (фронтенд)</text>
+<text x="510" y="106" text-anchor="middle">страницы, тексты, картинки</text>
+
+<rect x="400" y="250" width="220" height="104" rx="12" fill="var(--bg)" stroke="var(--coral)" stroke-width="2.5"/>
+<text x="510" y="288" text-anchor="middle" font-weight="800" font-size="16">API (бэкенд)</text>
+<text x="510" y="310" text-anchor="middle">Django: правила, цены,</text>
+<text x="510" y="330" text-anchor="middle">статусы, проверки</text>
+
+<path d="M790 262v76c0 12 40 20 85 20s85-8 85-20v-76" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<ellipse cx="875" cy="262" rx="85" ry="18" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="875" y="310" text-anchor="middle" font-weight="800" font-size="16">PostgreSQL</text>
+<text x="875" y="332" text-anchor="middle">база данных</text>
+
+<rect x="780" y="48" width="190" height="88" rx="12" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/>
+<text x="875" y="84" text-anchor="middle" font-weight="800" font-size="16">Вы</text>
+<text x="875" y="106" text-anchor="middle">админка /admin</text>
+</g>
+
+<g fill="none" stroke="currentColor" stroke-width="1.6" font-size="13">
+<path d="M232 76H398" marker-end="url(#ar)"/>
+<path id="r1" d="M232 120L398 272" stroke="var(--coral)" stroke-width="2.2" marker-end="url(#arc)"/>
+<path d="M398 320L232 256" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+<path d="M232 392L398 340" marker-end="url(#ar)"/>
+<path d="M622 302H788" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<path d="M800 138L612 248" marker-end="url(#ar)"/>
+</g>
+<g font-size="13" fill="currentColor">
+<text x="315" y="66" text-anchor="middle">1. страницы</text>
+<text x="272" y="182" text-anchor="end" fill="var(--coral)" font-weight="700">2. данные с токеном</text>
+<text x="300" y="308" text-anchor="middle">ссылка /o/… в WhatsApp</text>
+<text x="315" y="396" text-anchor="middle">QR → /v/…</text>
+<text x="705" y="292" text-anchor="middle">читает и пишет</text>
+<text x="718" y="180">управляете</text>
+</g>
+<circle class="tok" r="6" fill="var(--coral)" style="offset-path:path('M232 120L398 272')"/>
+</svg>
+</div>
+<figcaption>Сайт и бэкенд живут отдельно. Сайт только показывает страницы. Всё, что надо проверить, посчитать или запомнить, делает API. Пунктир значит, что ссылку организатору отправляете вы: API её создаёт, а WhatsApp открывается из админки.</figcaption>
+</figure>
+</div>
+</section>
+
+<nav class="scroll" aria-label="Разделы">
+<a href="#analogy">Простыми словами</a><a href="#hosting">Хостинг</a><a href="#backend">Бэкенд</a><a href="#request">Запрос</a><a href="#booking">Путь брони</a><a href="#status">Статусы</a><a href="#price">Цена и баллы</a><a href="#security">Защита</a><a href="#modes">Два режима</a><a href="#launch">Запуск</a><a href="#left">Что осталось</a><a href="#words">Словарь</a>
+</nav>
+
+<section class="band" id="analogy">
+<div class="in two">
+<div>
+<h2>Сайт похож на ресторан: зал, кухня, склад и адрес</h2>
+<p>Когда партнёр открывает сайт, работают сразу несколько частей. Каждую можно заменить, не трогая остальные. Например, можно переписать дизайн и не потерять ни одной брони, потому что брони лежат в базе, а не на сайте.</p>
+<p>Раньше на сайте были только витрина и муляжи блюд, то есть демо-данные. Теперь есть кухня (API) и склад (база), и всё, что партнёр делает, сохраняется по-настоящему.</p>
+</div>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Часть</th><th>В ресторане</th><th>У нас</th></tr></thead>
+<tbody>
+<tr><td>Фронтенд</td><td>Зал и меню</td><td>Страницы на Next.js. Показывают туры и формы, но сами ничего не решают</td></tr>
+<tr><td>API</td><td>Официант и кухня</td><td>Django принимает заказ, проверяет его, считает цену и записывает</td></tr>
+<tr><td>База данных</td><td>Склад и журнал заказов</td><td>PostgreSQL хранит партнёров, туры, брони и баллы</td></tr>
+<tr><td>Админка</td><td>Кабинет управляющего</td><td>/admin: одобрить партнёра, подтвердить бронь, ответить в поддержку</td></tr>
+<tr><td>Хостинг</td><td>Арендованное помещение</td><td>Компьютер в дата-центре, который работает круглосуточно</td></tr>
+<tr><td>Домен и DNS</td><td>Адрес на вывеске и справочная</td><td>elzatours.com и записи о том, на какой сервер он ведёт</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="hosting">
+<div class="in">
+<h2>Хостинг: сейчас сайт работает только на моём тестовом компьютере</h2>
+<p class="truth"><b>Неудобная правда.</b> Всё, что сделано, проверено в изолированной песочнице, которая удалится после этой сессии. Код сохранён в GitHub, но работающего сервера в интернете нет. Пока вы не создадите аккаунт на хостинге, регистрация и бронирование на опубликованном сайте не заработают. Там останется демо-режим.</p>
+<div class="two">
+<div>
+<p>Хостинг — это аренда компьютера, который никогда не выключается и доступен из интернета. Нашему проекту нужны три таких места:</p>
+<p><b>Для сайта.</b> Это просто файлы: HTML, картинки, скрипты. Их бесплатно раздаёт GitHub Pages, он уже настроен.</p>
+<p><b>Для API.</b> Программа на Python должна работать постоянно и отвечать на запросы. Это платная услуга, я выбрал Render.</p>
+<p><b>Для базы данных.</b> Отдельный сервер PostgreSQL с резервными копиями. Тоже Render, в том же дата-центре во Франкфурте, близко к Турции.</p>
+<p>Всё описано в файле <code>render.yaml</code>. Render читает его и сам создаёт сервер и базу. Вам не нужно ничего настраивать руками.</p>
+</div>
+<div class="scroll">
+<table>
+<thead><tr><th>Что</th><th>Где</th><th class="n">Цена</th></tr></thead>
+<tbody>
+<tr><td>Сайт</td><td>GitHub Pages</td><td class="n">0 $</td></tr>
+<tr><td>API</td><td>Render, тариф Starter</td><td class="n">≈7 $/мес</td></tr>
+<tr><td>База</td><td>Render Postgres basic-256mb</td><td class="n">≈6 $/мес</td></tr>
+<tr><td>Домен</td><td>любой регистратор, elzatours.com</td><td class="n">≈10–15 $/год</td></tr>
+<tr><td>Почта</td><td>Brevo или Resend, бесплатный тариф</td><td class="n">0 $ на старте</td></tr>
+<tr><td>Итого</td><td></td><td class="n"><b>≈13 $/мес + домен</b></td></tr>
+</tbody>
+</table>
+<p class="legend" style="margin-top:10px">Цены я помню на 2025 год, перед оплатой проверьте их на render.com. Бесплатный тариф Render не подходит: сервер засыпает через 15 минут без запросов, и первый партнёр ждёт около минуты, а бесплатная база удаляется через 30 дней.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="backend">
+<div class="in">
+<h2>Бэкенд состоит из пяти частей, каждая отвечает за своё</h2>
+<p>В Django такие части называются приложениями. Код лежит в папке <code>backend/</code>. Каждое приложение описывает свои таблицы в базе (модели) и адреса, по которым к нему обращается сайт.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Приложение</th><th>Что хранит</th><th>Зачем</th><th>Адреса API</th></tr></thead>
+<tbody>
+<tr><td>accounts</td><td>Пользователь, профиль партнёра (отель, должность, реф-код), токены входа, коды из писем, журнал входов и действий</td><td>Кто вы, можно ли вам бронировать. Новый партнёр ждёт одобрения в админке</td><td><code>/api/auth/…</code>, <code>/api/me</code></td></tr>
+<tr><td>catalog</td><td>Регионы, курорты, 16 районов Аланьи, 401 отель, категории, организаторы, туры, варианты, цены, правила наценки, настройки</td><td>Что продаём и почём. Партнёр никогда не видит организатора и закупочную цену</td><td><code>/api/tours</code>, <code>/api/hotels</code>, <code>/api/meta</code></td></tr>
+<tr><td>bookings</td><td>Бронь (номер EZ-26-…), история статусов, ссылки организаторам, ваучеры</td><td>Сердце системы: бронь, подтверждение, ваучер с QR</td><td><code>/api/bookings…</code>, <code>/o/…</code>, <code>/v/…</code></td></tr>
+<tr><td>points</td><td>Журнал баллов: каждая запись — начисление или списание</td><td>Награда за приглашённых партнёров и скидка в будущих бронях</td><td><code>/api/points</code>, <code>/api/referrals</code></td></tr>
+<tr><td>support</td><td>Обращения в поддержку и ответы на них</td><td>Партнёр пишет с сайта, вы отвечаете из админки, ответ приходит на почту</td><td><code>/api/support/tickets</code></td></tr>
+</tbody>
+</table>
+</div>
+<h3>Решения, которые стоит знать</h3>
+<div class="two">
+<ul class="chk">
+<li class="done"><b>Цена фиксируется в брони.</b> Если завтра поднять наценку, старые брони не изменятся: цена, наценка и закупка копируются в бронь в момент заказа.</li>
+<li class="done"><b>Закупочные цены не перезаписываются.</b> Каждое изменение — новая строка с датой. Видно, какая цена действовала в любой день.</li>
+<li class="done"><b>Баллы — это журнал, а не одно число.</b> Баланс равен сумме записей. Ошибку не стирают, а исправляют новой записью, как в бухгалтерии.</li>
+</ul>
+<ul class="chk">
+<li class="done"><b>Статус меняется только по правилам.</b> Из «отменена» нельзя вернуться в «подтверждена». Каждый переход пишется в историю: кто, когда и почему.</li>
+<li class="done"><b>Организатору не нужен аккаунт.</b> Он получает одноразовую ссылку на 48 часов, жмёт «подтверждаю» и пишет время забора.</li>
+<li class="done"><b>Примеры туров помечены.</b> Командой <code>load_sample_tours --remove</code> они удаляются одной строкой, когда появятся настоящие.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="request">
+<div class="in two">
+<div>
+<h2>Как сайт разговаривает с API</h2>
+<p>Сайт отправляет запрос по адресу, а API отвечает данными в формате JSON. Людям это показывать не нужно, сайт сам превращает JSON в красивую страницу.</p>
+<p>После входа API выдаёт <b>токен</b>, длинную случайную строку. Сайт хранит его в браузере и прикладывает к каждому запросу. По токену API понимает, что это вы. В базе хранится не сам токен, а его отпечаток (хеш). Даже если базу украдут, войти по нему не получится. Токен живёт 30 дней.</p>
+<p>Адрес API сайт узнаёт из переменной <code>NEXT_PUBLIC_API_URL</code>. Её задают в настройках GitHub как <code>API_URL</code>, это одна строка.</p>
+</div>
+<div>
+<div class="code"><button class="copy" type="button" data-for="c1">Копировать</button><pre id="c1"><code>GET /api/tours?resort=alanya
+Authorization: Bearer 8f3k…q2
+
+200 OK
+[
+  {
+    "slug": "alanya-boat-trip",
+    "title": "Морская прогулка",
+    "duration": "6 ч",
+    "offers": [
+      { "id": 12, "name": "Взрослый",
+        "price": "30.00", "currency": "EUR" }
+    ]
+  }
+]</code></pre></div>
+<p class="legend">Пример упрощён. Закупочная цена и организатор в ответ не попадают никогда, это проверено тестом.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="booking">
+<div class="in">
+<h2>Путь брони: от партнёра до туриста за шесть остановок</h2>
+<ol class="steps">
+<li><span class="who">Партнёр</span><p>Выбирает тур, дату, отель туриста из списка, количество людей, указывает WhatsApp туриста. Может списать баллы.</p></li>
+<li><span class="who">API</span><p>Проверяет, что партнёр одобрен, дата в будущем, вариант активен, баллов хватает. Считает цену, фиксирует её и создаёт бронь <span class="tag">ждёт подтверждения</span>.</p></li>
+<li><span class="who">Вы</span><p>Видите бронь в админке и жмёте «Отправить организатору». Открывается WhatsApp с готовым текстом и ссылкой <code>/o/…</code>.</p></li>
+<li><span class="who">Организатор</span><p>Открывает ссылку на турецком или русском, подтверждает и пишет время забора, например 08:15. Бронь становится <span class="tag">подтверждена</span>, создаётся ваучер.</p></li>
+<li><span class="who">Турист</span><p>Получает ваучер с QR-кодом. Гид сканирует его, и страница <code>/v/…</code> показывает «Geçerli», то есть ваучер действителен, или причину отказа.</p></li>
+<li><span class="who">Вы</span><p>После тура отмечаете <span class="tag">тур проведён</span> и оплату. Если партнёра кто-то пригласил, пригласившему начисляются баллы.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="band alt plain" id="status">
+<div class="in">
+<h2>У брони два независимых статуса: сама бронь и оплата</h2>
+<p>Тур может пройти, а деньги ещё не прийти. Или деньги пришли, но тур отменили. Поэтому статусы два, и у каждого свой разрешённый маршрут.</p>
+<figure>
+<div class="scroll"><svg viewBox="0 0 940 300" style="min-width:640px;display:block;width:100%;height:auto;color:var(--ink)" role="img" aria-label="Бронь идёт от ожидания к подтверждению и к проведённому туру. Из ожидания и подтверждения можно отменить. После подтверждения возможны изменение, неявка и спор.">
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g font-size="14" fill="currentColor" text-anchor="middle">
+<rect x="10" y="110" width="170" height="56" rx="28" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/><text x="95" y="143">ждёт подтверждения</text>
+<rect x="270" y="110" width="170" height="56" rx="28" fill="var(--sea)" stroke="none"/><text x="355" y="143" fill="#fff" style="stroke:none" font-weight="700">подтверждена</text>
+<rect x="270" y="10" width="170" height="50" rx="25" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/><text x="355" y="40">изменена</text>
+<rect x="560" y="110" width="170" height="56" rx="28" fill="var(--coral)" stroke="none"/><text x="645" y="143" fill="#fff" style="stroke:none" font-weight="700">тур проведён</text>
+<rect x="140" y="232" width="200" height="50" rx="25" fill="var(--bg)" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/><text x="240" y="262">отменена (кем-то)</text>
+<rect x="420" y="232" width="150" height="50" rx="25" fill="var(--bg)" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/><text x="495" y="262">неявка</text>
+<rect x="760" y="232" width="150" height="50" rx="25" fill="var(--bg)" stroke="currentColor" stroke-width="1.5"/><text x="835" y="262">спор</text>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<path d="M182 138H266" marker-end="url(#a2)"/>
+<path d="M442 138H556" marker-end="url(#a2)"/>
+<path d="M340 108V64" marker-end="url(#a2)"/><path d="M370 62V106" marker-end="url(#a2)"/>
+<path d="M110 168L200 228" marker-end="url(#a2)"/><path d="M330 168L270 228" marker-end="url(#a2)"/>
+<path d="M410 168L470 228" marker-end="url(#a2)"/>
+<path d="M710 168L790 228" marker-end="url(#a2)"/>
+</g>
+<g font-size="12.5" fill="currentColor"><text x="224" y="128" text-anchor="middle">организатор</text><text x="500" y="128" text-anchor="middle">после тура</text><text x="770" y="198">жалоба</text></g>
+</svg></div>
+<figcaption>Пунктир — конечные состояния: из «отменена» уже никуда не перейти. Спор решается в «тур проведён» или в «отменена организатором». Неправильный переход API отклонит, даже если нажать его в админке.</figcaption>
+</figure>
+<h3>Статус оплаты</h3>
+<p><span class="tag">не оплачена</span> → <span class="tag">оплата на туре</span> или <span class="tag">проверяется</span> → <span class="tag c">оплачена</span> → <span class="tag">частичный возврат</span> → <span class="tag">возврат</span>. Онлайн-оплаты картой нет: только оплата организатору на туре или банковский перевод, который вы отмечаете вручную.</p>
+</div>
+</section>
+
+<section class="band" id="price">
+<div class="in two">
+<div>
+<h2>Цена — это закупка плюс наша наценка, баллы платятся из наценки</h2>
+<p>Организатор называет закупочную цену (нетто). Сверху добавляется наценка. Правило ищется в таком порядке: <b>особое для этого партнёра</b> → <b>особое для этого варианта тура</b> → <b>общая наценка</b>. У примеров туров стоит 25%.</p>
+<div class="bar" role="img" aria-label="Цена 50 евро: 40 закупка и 10 наценка"><div class="net" style="width:80%">закупка 40 €</div><div class="mg" style="width:20%">наценка 10 €</div></div>
+<p class="legend">Пример: нетто 40 €, наценка 25%, партнёр видит цену 50 €.</p>
+<p>Баллами можно оплатить не больше половины цены и не больше наценки. В примере это максимум 10 баллов. Так бронь никогда не уходит в минус: организатор свои 40 € получает всегда.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Баллы (Points): 1 балл = 1 €</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Событие</th><th class="n">Баллы</th><th>Состояние</th></tr></thead>
+<tbody>
+<tr><td>Приглашённый партнёр провёл тур, наценка 10 €</td><td class="n">+1,00</td><td>ждёт 7 дней</td></tr>
+<tr><td>Прошло 7 дней, спора нет</td><td class="n">+1,00</td><td>доступны</td></tr>
+<tr><td>Списали в новой брони</td><td class="n">−1,00</td><td>использованы</td></tr>
+<tr><td>Ту бронь отменили</td><td class="n">+1,00</td><td>возврат списания</td></tr>
+<tr><td>По исходной брони вернули деньги</td><td class="n">−1,00</td><td>сторно</td></tr>
+</tbody>
+</table>
+</div>
+<p class="legend" style="margin-top:10px">Пример журнала. Пригласивший получает 10% нашей наценки с каждого тура приглашённого. 7 дней ожидания нужны, чтобы успеть заметить спор или возврат. Все цифры меняются в админке, в разделе «Настройки», без программиста.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="security">
+<div class="in">
+<h2>Защита: что может пойти не так и что этому мешает</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Угроза</th><th>Защита</th></tr></thead>
+<tbody>
+<tr><td>Украли базу с паролями</td><td>Пароли хранятся как хеш argon2, это современный стандарт. Расшифровать нельзя, можно только перебирать, и это очень медленно</td></tr>
+<tr><td>Подбор пароля</td><td>Не больше 10 попыток входа в минуту и 5 регистраций в час с одного адреса</td></tr>
+<tr><td>Чужой зарегистрировался партнёром</td><td>Без одобрения в админке нельзя бронировать и видеть цены. Статусы: ожидает, нужна информация, ограничен, заблокирован</td></tr>
+<tr><td>Партнёр узнает организатора и пойдёт напрямую</td><td>API не отдаёт ни имя организатора, ни закупочную цену ни в одном ответе</td></tr>
+<tr><td>Ссылку организатора переслали</td><td>Она работает один раз и только 48 часов</td></tr>
+<tr><td>Поддельный ваучер</td><td>QR ведёт на наш сервер, а он проверяет ваучер по базе. Картинку подделать можно, запись в базе — нет</td></tr>
+<tr><td>Кто-то из команды что-то поменял</td><td>Журнал действий и история статусов: кто, когда и с какой причиной</td></tr>
+<tr><td>Секретные ключи в коде</td><td>Ключи и пароли задаются переменными окружения на хостинге. В GitHub их нет</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band" id="modes">
+<div class="in two">
+<div>
+<h2>Один сайт, два режима</h2>
+<p><b>Демо-режим.</b> Адрес API не задан, как сейчас на GitHub Pages. Сайт показывает примеры туров и выдуманные брони, в подвале написано, что это демо. Это удобно для показа дизайна.</p>
+<p><b>Рабочий режим.</b> Адрес API задан. Все данные настоящие, демо-надписи исчезают. Пересобирать код не нужно: достаточно задать одну переменную и перезапустить публикацию.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Где что лежит в репозитории</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Папка или файл</th><th>Что там</th></tr></thead>
+<tbody>
+<tr><td><code>src/</code></td><td>Сайт: страницы, компоненты, переводы ru/tr/en</td></tr>
+<tr><td><code>backend/</code></td><td>API на Django, тесты, Dockerfile</td></tr>
+<tr><td><code>render.yaml</code></td><td>Описание сервера и базы для Render</td></tr>
+<tr><td><code>.github/workflows/</code></td><td>Автопубликация сайта и автотесты бэкенда</td></tr>
+<tr><td><code>backend/.env.example</code></td><td>Список всех настроек сервера</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="launch">
+<div class="in two">
+<div>
+<h2>Запуск: семь шагов, около часа</h2>
+<ol class="go">
+<li>Слить ветку с доработками в main. Я открыл для этого pull request.</li>
+<li>Зарегистрироваться на render.com через аккаунт GitHub и привязать карту.</li>
+<li>New → Blueprint → выбрать репозиторий. Render прочитает <code>render.yaml</code> и создаст API и базу.</li>
+<li>В Render открыть Shell сервиса и выполнить <code>python manage.py createsuperuser</code>. Это ваш вход в админку. Там же можно загрузить примеры туров командой <code>load_sample_tours</code>. Таблицы в базе и отели Аланьи сервер создаёт сам при каждом запуске.</li>
+<li>В GitHub: Settings → Secrets and variables → Actions → Variables, добавить <code>API_URL</code> = адрес сервиса на Render.</li>
+<li>Перезапустить публикацию сайта (Actions → Pages → Run). Сайт переходит в рабочий режим.</li>
+<li>Купить elzatours.com и добавить в DNS записи: сайт на GitHub Pages, <code>api.</code> на Render. Обе платформы сами выпускают HTTPS-сертификат.</li>
+</ol>
+</div>
+<div>
+<h3 style="margin-top:0">Что такое DNS-записи</h3>
+<div class="scroll">
+<table>
+<thead><tr><th>Имя</th><th>Тип</th><th>Куда ведёт</th></tr></thead>
+<tbody>
+<tr><td>elzatours.com</td><td>A</td><td>IP-адреса GitHub Pages</td></tr>
+<tr><td>www</td><td>CNAME</td><td>tofass.github.io</td></tr>
+<tr><td>api</td><td>CNAME</td><td>elzatours-api.onrender.com</td></tr>
+</tbody>
+</table>
+</div>
+<p class="legend" style="margin-top:10px">DNS — это телефонная книга интернета: по имени выдаёт адрес сервера. Записи вносят в кабинете регистратора домена, а применяются они от нескольких минут до суток. После перехода на домен адрес сайта в <code>render.yaml</code> и путь <code>/zaid</code> нужно будет поменять, я сделаю это, когда домен будет куплен.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="left">
+<div class="in">
+<h2>Что осталось: решения за вами и доработки за мной</h2>
+<div class="two">
+<div>
+<h3 style="margin-top:0">Нужно от вас</h3>
+<ul class="chk">
+<li><b>Аккаунт Render и карта.</b> Без этого ничего не запустится.</li>
+<li><b>Домен elzatours.com.</b> Пока свободен, но никто не держит его за вами.</li>
+<li><b>Почтовый сервис.</b> Сейчас письма с подтверждением почты и сбросом пароля пишутся в лог сервера, а не отправляются. Нужен Brevo или Resend и подтверждённый домен.</li>
+<li><b>Подтвердить цифры:</b> наценка 25%, 10% наценки пригласившему, 7 дней ожидания, 365 дней жизни баллов, до 50% цены баллами.</li>
+<li><b>Настоящие организаторы и туры</b> вместо примеров.</li>
+<li><b>Юрист.</b> Продажа экскурсий в Турции обычно требует лицензии турагентства TÜRSAB, а данные туристов подпадают под закон KVKK. Ещё нужны условия для партнёров и политика конфиденциальности.</li>
+</ul>
+</div>
+<div>
+<h3 style="margin-top:0">Доработать в коде</h3>
+<ul class="chk">
+<li><b>Сгорание баллов.</b> Срок жизни у записи есть, но задания, которое списывает просроченные баллы, ещё нет. Сейчас баллы не сгорают.</li>
+<li><b>Фотографии туров.</b> Загрузка картинок требует хранилища файлов, например Cloudflare R2, это пара долларов.</li>
+<li><b>Уведомления.</b> Письмо или сообщение партнёру, когда бронь подтверждена. Сейчас он видит это только на сайте.</li>
+<li><b>Резервная копия перед запуском</b> и проверка восстановления из неё.</li>
+<li class="done">Регистрация, вход, сброс пароля, каталог, бронь, ваучер, баллы, рефералы, профиль, поддержка — сделано и проверено.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="words">
+<div class="in">
+<h2>Словарь</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Слово</th><th>Что значит</th></tr></thead>
+<tbody>
+<tr><td>Фронтенд</td><td>То, что видно в браузере: страницы, кнопки, формы</td></tr>
+<tr><td>Бэкенд</td><td>Программа на сервере, которая принимает решения и хранит данные</td></tr>
+<tr><td>API</td><td>Набор адресов, через которые фронтенд просит бэкенд что-то сделать</td></tr>
+<tr><td>База данных</td><td>Таблицы с данными, как Excel, только надёжнее и для тысяч одновременных запросов</td></tr>
+<tr><td>Миграция</td><td>Инструкция, как изменить таблицы в базе, не потеряв данные. Render выполняет их сам при каждом обновлении</td></tr>
+<tr><td>Деплой</td><td>Выкладка новой версии на сервер. У нас это происходит само после слияния в main</td></tr>
+<tr><td>CI</td><td>Автопроверка: при каждом изменении GitHub запускает 17 тестов бэкенда</td></tr>
+<tr><td>Переменная окружения</td><td>Настройка, которую задают на сервере, а не в коде: пароль базы, секретный ключ, адрес сайта</td></tr>
+<tr><td>HTTPS</td><td>Шифрование между браузером и сервером, замок в адресной строке. Бесплатно на обеих платформах</td></tr>
+<tr><td>Токен</td><td>Пропуск после входа, чтобы не вводить пароль при каждом клике</td></tr>
+<tr><td>Docker</td><td>Коробка, в которую упакован бэкенд со всеми зависимостями, чтобы он одинаково работал на любом сервере</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<footer class="band"><div class="in">EL-ZA Tours · техническая памятка по ветке claude/clever-meitner-f7lapo, декабрь 2026. Цены хостинга примерные, проверьте их перед оплатой.</div></footer>
+
+<script>
+{
+for(const b of document.querySelectorAll('.copy')){
+b.addEventListener('click',async()=>{
+const t=document.getElementById(b.dataset.for).textContent;
+try{await navigator.clipboard.writeText(t);b.textContent='Скопировано'}catch(e){b.textContent='Не вышло'}
+setTimeout(()=>{b.textContent='Копировать'},1600);
+});
+}
+}
+</script>
+</body>
+</html>
