@@ -1,3 +1,4 @@
+import { brand } from "@/config/brand";
 import Link from "next/link";
 import QRCode from "qrcode";
 import { isLocale, tx } from "@/i18n/config";
@@ -12,7 +13,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
   const locale = isLocale(raw) ? raw : "ru";
   const d = getDict(locale);
   const p = `/${locale}`;
-  const qr = await QRCode.toString(`https://example.com/v/ANT-26-004821`, { type: "svg", margin: 0 });
+  const qr = await QRCode.toString(`https://${brand.domain}/v/ANT-26-004821`, { type: "svg", margin: 0 });
   const seatLabel = { ok: d.hero.seatsOk, few: d.hero.seatsFew, none: d.hero.seatsNone };
 
   return (

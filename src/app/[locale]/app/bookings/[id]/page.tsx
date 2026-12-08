@@ -5,7 +5,7 @@ import { isLocale, locales, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
 import { brand } from "@/config/brand";
 import { bookings, findOffer, getBooking, getTour } from "@/lib/mock/data";
-import { fmtDate, guests, paymentTone, statusTone } from "@/lib/format";
+import { fmtDate, fmtPhone, guests, paymentTone, statusTone } from "@/lib/format";
 import VoucherActions from "@/components/VoucherActions";
 
 export function generateStaticParams() {
@@ -22,7 +22,7 @@ export default async function Voucher({ params }: { params: Promise<{ locale: st
   const offer = findOffer(x.offerId)?.offer;
   const v = d.voucher;
   // The QR carries only a random public link; the check page shows the booking, never raw personal data.
-  const qr = await QRCode.toString(`https://example.com/v/${x.number}`, { type: "svg", margin: 0 });
+  const qr = await QRCode.toString(`https://${brand.domain}/v/${x.number}`, { type: "svg", margin: 0 });
   const title = tx(t.title, locale);
   const share = `${v.title} ${x.number}\n${title}\n${v.date}: ${fmtDate(x.date)}, ${v.pickup}: ${x.pickupTime}\n${v.hotel}: ${x.hotel}`;
   const support = brand.supportWhatsApp;
@@ -56,7 +56,7 @@ export default async function Voucher({ params }: { params: Promise<{ locale: st
           <div style={{ display: "grid", gap: "var(--space-sm)" }}>
             <p><strong>{v.bring}:</strong> {t.bring.map((b) => tx(b, locale)).join(", ")}</p>
             <p>{v.note}</p>
-            <p>{v.support}: {support ? `+${support}` : <span className="fill">{d.support.contactFill}</span>}</p>
+            <p>{v.support}: {support ? fmtPhone(support) : <span className="fill">{d.support.contactFill}</span>}</p>
             <p className="muted">{d.voucher.guests}: {guests(x.adults, x.children, x.infants)}, {d.booking.total}: {x.amountDue} {d.common.eur}</p>
           </div>
           <span className="v-qr" role="img" aria-label={`QR ${x.number}`} dangerouslySetInnerHTML={{ __html: qr }} />

@@ -16,7 +16,7 @@ export default async function Support({ params }: { params: Promise<{ locale: st
       </div>
       <div className="contact-row">
         {brand.supportWhatsApp ? <a className="btn" href={`https://wa.me/${brand.supportWhatsApp}`} target="_blank" rel="noopener noreferrer">{s.whatsapp}</a> : <span>WhatsApp: <span className="fill">{s.contactFill}</span></span>}
-        {brand.supportTelegram ? <a className="btn btn--quiet" href={`https://t.me/${brand.supportTelegram}`} target="_blank" rel="noopener noreferrer">{s.telegram}</a> : <span>Telegram: <span className="fill">{s.contactFill}</span></span>}
+        {brand.supportTelegram && <a className="btn btn--quiet" href={`https://t.me/${brand.supportTelegram}`} target="_blank" rel="noopener noreferrer">{s.telegram}</a>}
       </div>
       <div className="dash">
         <section className="app-section" aria-labelledby="nt">

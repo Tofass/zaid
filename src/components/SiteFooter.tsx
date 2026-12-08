@@ -1,3 +1,4 @@
+import { fmtPhone } from "@/lib/format";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
@@ -22,7 +23,7 @@ export default function SiteFooter({ locale, d }: { locale: Locale; d: Dict }) {
         </ul>
         <div className={s.col}>
           <p className={s.label}>{d.footer.support}</p>
-          {wa ? <a href={`https://wa.me/${wa}`}>WhatsApp</a> : <span className="fill">{d.footer.supportFill}</span>}
+          {wa ? <a href={`https://wa.me/${wa}`}>WhatsApp {fmtPhone(wa)}</a> : <span className="fill">{d.footer.supportFill}</span>}
         </div>
       </div>
       <div className={`container ${s.base}`}>

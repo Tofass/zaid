@@ -18,3 +18,9 @@ export const bookingTab = (s: BookingStatus, p: PaymentStatus) => {
   if (s === "completed") return "completed";
   return "cancelled";
 };
+
+/** "905388881965" → "+90 538 888 19 65" (Turkish mobile grouping); other numbers just get a leading "+". */
+export function fmtPhone(digits: string): string {
+  const m = /^90(\d{3})(\d{3})(\d{2})(\d{2})$/.exec(digits);
+  return m ? `+90 ${m[1]} ${m[2]} ${m[3]} ${m[4]}` : `+${digits}`;
+}

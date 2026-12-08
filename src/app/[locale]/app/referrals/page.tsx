@@ -1,3 +1,4 @@
+import { brand } from "@/config/brand";
 import QRCode from "qrcode";
 import { isLocale } from "@/i18n/config";
 import { getDict } from "@/i18n";
@@ -10,7 +11,7 @@ export default async function Referrals({ params }: { params: Promise<{ locale: 
   const locale = isLocale(raw) ? raw : "ru";
   const d = getDict(locale);
   const r = d.referrals;
-  const link = `https://example.com/${locale}/register?ref=${partner.referralCode}`;
+  const link = `https://${brand.domain}/${locale}/register?ref=${partner.referralCode}`;
   const qr = await QRCode.toString(link, { type: "svg", margin: 0 });
   const tone = (s: string) => (s === "active" ? "status--ok" : s === "pending" ? "status--wait" : "status--bad");
   return (
