@@ -80,6 +80,8 @@ class Flow(TestCase):
         tok = c.post("/api/auth/login", {"email": "GUIDE@test.dev", "password": "long-enough-pass-42"}, format="json").json()["token"]
         c.credentials(HTTP_AUTHORIZATION=f"Bearer {tok}")
         self.assertEqual(c.get("/api/me").status_code, 200)
+        by_phone = APIClient().post("/api/auth/login", {"email": "0532 111 22 33".replace("0", "", 1), "password": "long-enough-pass-42"}, format="json")
+        self.assertEqual(by_phone.status_code, 200, by_phone.content)
         self.assertEqual(c.post("/api/auth/logout").status_code, 204)
         self.assertEqual(c.get("/api/me").status_code, 401)
 

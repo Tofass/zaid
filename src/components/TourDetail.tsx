@@ -1,19 +1,19 @@
 import Link from "next/link";
 import { tx, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
-import { categories, resorts } from "@/lib/mock/data";
+import { categories, resorts } from "@/config/catalog";
 import type { Tour } from "@/lib/types";
 import { daysLabel } from "./TourTable";
 
 export default function TourDetail({ t, locale, d, base, partner }: { t: Tour; locale: Locale; d: Dict; base: string; partner: boolean }) {
-  const r = resorts.find((x) => x.slug === t.resort)!;
-  const c = categories.find((x) => x.slug === t.category)!;
-  const list = (items: { ru: string; tr: string; en: string }[]) => <ul className="plain">{items.map((i) => <li key={i.ru}>{tx(i, locale)}</li>)}</ul>;
+  const r = resorts.find((x) => x.slug === t.resort) ?? { name: { ru: t.resort, tr: t.resort, en: t.resort } };
+  const c = categories.find((x) => x.slug === t.category) ?? { name: { ru: t.category, tr: t.category, en: t.category } };
+  const list = (items: { ru: string; tr: string; en: string }[]) => <ul className="plain">{items.map((i, n) => <li key={n}>{tx(i, locale)}</li>)}</ul>;
   return (
     <article className="tour">
       <nav className="crumbs" aria-label="breadcrumbs"><Link href={`${base}/tours`} className="link">{d.catalog.title}</Link> / {tx(r.name, locale)}</nav>
       <header className="tour-head">
-        <h1 className="page-title">{tx(t.title, locale)}</h1>
+        <h1 className="page-title">{tx(t.title, locale)}{t.isSample && <span className="badge-sample">{d.x.sample}</span>}</h1>
         <p className="lead">{tx(t.short, locale)}</p>
       </header>
 
@@ -29,7 +29,7 @@ export default function TourDetail({ t, locale, d, base, partner }: { t: Tour; l
       <div className="tour-body">
         <section className="tour-text">
           <h2 className="h-sub">{d.tour.program}</h2>
-          <ol className="program">{t.program.map((p) => <li key={p.ru}>{tx(p, locale)}</li>)}</ol>
+          <ol className="program">{t.program.map((p, i) => <li key={i}>{tx(p, locale)}</li>)}</ol>
           <div className="two">
             <section><h3>{d.tour.includes}</h3>{list(t.includes)}</section>
             <section><h3>{d.tour.excludes}</h3>{list(t.excludes)}</section>
@@ -53,7 +53,8 @@ export default function TourDetail({ t, locale, d, base, partner }: { t: Tour; l
                 </table>
                 <p className="small muted">{d.tour.cancellation}: {tx(o.cancellation, locale)}</p>
                 <p className="small muted">{d.tour.priceUpdated}: {o.priceUpdatedAt.split("-").reverse().join(".")}</p>
-                <Link className="btn" href={`${base}/book/${o.id}`}>{d.catalog.book}</Link>
+                {o.pickup && o.pickup !== t.pickup && <p className="small muted">{d.tour.pickup}: {o.pickup}</p>}
+                <Link className="btn" href={`${base}/book/?offer=${o.id}`}>{d.catalog.book}</Link>
               </section>
             ))
           ) : (

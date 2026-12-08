@@ -1,3 +1,4 @@
+import { live } from "@/lib/api";
 import { fmtPhone } from "@/lib/format";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
@@ -27,7 +28,7 @@ export default function SiteFooter({ locale, d }: { locale: Locale; d: Dict }) {
         </div>
       </div>
       <div className={`container ${s.base}`}>
-        <p>{d.footer.demo}</p>
+        {!live && <p>{d.footer.demo}</p>}
         <p><a href="https://www.openstreetmap.org/copyright" rel="license">{d.footer.osm}</a></p>
         <p>© 2026 {brand.name}. {d.footer.rights}.</p>
       </div>

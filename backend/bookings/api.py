@@ -19,6 +19,7 @@ class BookingIn(serializers.Serializer):
     infants = serializers.IntegerField(min_value=0, max_value=20, default=0)
     lead_name = serializers.CharField(max_length=160)
     tourist_phone = serializers.CharField(max_length=32)
+    tourist_whatsapp = serializers.CharField(max_length=32, required=False, allow_blank=True, default="")
     hotel_id = serializers.CharField(max_length=40, required=False, allow_blank=True)
     hotel_name = serializers.CharField(max_length=200, required=False, allow_blank=True)
     room = serializers.CharField(max_length=20, required=False, allow_blank=True, default="")
@@ -42,6 +43,7 @@ def booking_payload(b: Booking, full=False) -> dict:
         "infants": b.infants,
         "leadName": b.lead_name,
         "phone": b.tourist_phone,
+        "whatsapp": b.tourist_whatsapp,
         "hotel": b.hotel_name,
         "hotelId": b.hotel_id,
         "room": b.room,

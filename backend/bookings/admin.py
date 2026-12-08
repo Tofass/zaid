@@ -112,13 +112,13 @@ class BookingAdmin(admin.ModelAdmin):
     actions = [send_to_organizer, mark_completed, mark_no_show, mark_paid]
     inlines = [HistoryInline, LinkInline]
     readonly_fields = (
-        "number", "partner", "offer", "organizer", "tour_date", "adults", "children", "infants", "lead_name", "tourist_phone",
+        "number", "partner", "offer", "organizer", "tour_date", "adults", "children", "infants", "lead_name", "tourist_phone", "tourist_whatsapp",
         "hotel", "hotel_name", "tourist_language", "status", "payment_status", "payment_method",
         "currency", "net_total", "partner_total", "points_used", "amount_due", "margin_view", "price_lines", "markup_pct", "cancellation_snapshot", "voucher_link", "created_at",
     )
     fieldsets = (
         ("Бронь", {"fields": ("number", "status", "payment_status", "payment_method", "partner", "offer", "organizer", "tour_date", "pickup_time")}),
-        ("Туристы", {"fields": ("lead_name", "tourist_phone", "tourist_language", ("adults", "children", "infants"), "hotel", "hotel_name", "room", "special_requests")}),
+        ("Туристы", {"fields": ("lead_name", "tourist_phone", "tourist_whatsapp", "tourist_language", ("adults", "children", "infants"), "hotel", "hotel_name", "room", "special_requests")}),
         ("Сменить статус", {"fields": ("new_status", "new_payment", "reason")}),
         ("Цена на момент брони", {"classes": ("collapse",), "fields": ("currency", "net_total", "partner_total", "points_used", "amount_due", "margin_view", "markup_pct", "price_lines", "cancellation_snapshot")}),
         ("Ваучер", {"fields": ("voucher_link", "created_at")}),

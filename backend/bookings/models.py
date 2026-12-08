@@ -53,6 +53,7 @@ class Booking(models.Model):
     infants = models.PositiveSmallIntegerField(default=0)
     lead_name = models.CharField("турист", max_length=160)
     tourist_phone = models.CharField("телефон туриста", max_length=32)
+    tourist_whatsapp = models.CharField("WhatsApp туриста", max_length=32, blank=True)
     hotel = models.ForeignKey("catalog.Hotel", on_delete=models.PROTECT, null=True, blank=True, verbose_name="отель из списка")
     hotel_name = models.CharField("отель (как указан)", max_length=200)
     room = models.CharField("номер комнаты", max_length=20, blank=True)

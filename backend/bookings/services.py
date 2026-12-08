@@ -122,7 +122,7 @@ def create_booking(partner: User, data: dict) -> Booking:
 
     booking = Booking.objects.create(
         partner=partner, offer=offer, tour_date=day, adults=adults, children=children, infants=infants,
-        lead_name=data["lead_name"].strip(), tourist_phone=data["tourist_phone"].strip(),
+        lead_name=data["lead_name"].strip(), tourist_phone=data["tourist_phone"].strip(), tourist_whatsapp=data.get("tourist_whatsapp", "").strip(),
         hotel=hotel, hotel_name=hotel_name, room=data.get("room", "").strip(),
         tourist_language=data.get("tourist_language", ""), special_requests=data.get("special_requests", "").strip(),
         pickup_time=offer.pickup_window,

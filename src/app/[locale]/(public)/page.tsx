@@ -3,7 +3,10 @@ import Link from "next/link";
 import QRCode from "qrcode";
 import { isLocale, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
-import { categories, departures, getTour, pointsLedger, resorts } from "@/lib/mock/data";
+import { categories, resorts } from "@/config/catalog";
+// Illustrations only: the sample voucher and the sample Points ledger are captioned as examples.
+import { getTour, pointsLedger } from "@/lib/mock/data";
+import DeparturesBoard from "@/components/DeparturesBoard";
 import { BASE } from "@/lib/base";
 import { hasHotelList } from "@/lib/geo";
 import s from "./landing.module.css";
@@ -13,8 +16,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
   const locale = isLocale(raw) ? raw : "ru";
   const d = getDict(locale);
   const p = `/${locale}`;
-  const qr = await QRCode.toString(`https://${brand.domain}/v/ANT-26-004821`, { type: "svg", margin: 0 });
-  const seatLabel = { ok: d.hero.seatsOk, few: d.hero.seatsFew, none: d.hero.seatsNone };
+  const qr = await QRCode.toString(`https://${brand.domain}/`, { type: "svg", margin: 0 });
 
   return (
     <main id="main">
@@ -47,7 +49,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
             </div>
             <div className={s.cell}>
               <label htmlFor="q-date">{d.hero.date}</label>
-              <input id="q-date" name="date" type="date" min="2026-12-02" />
+              <input id="q-date" name="date" type="date" />
             </div>
             <div className={s.cell}>
               <label htmlFor="q-guests">{d.hero.guests}</label>
@@ -58,38 +60,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
         </form>
 
         <figure className={`container ${s.boardWrap}`}>
-          <div className={s.board}>
-            <p className={s.boardHead}>
-              <span>{d.hero.board}</span>
-              <time dateTime="2026-12-03">03.12.2026</time>
-            </p>
-            <table className={s.boardTable}>
-              <thead>
-                <tr>
-                  <th scope="col">{d.hero.colTime}</th>
-                  <th scope="col">{d.hero.colTour}</th>
-                  <th scope="col" className={s.hideSm}>{d.hero.colResort}</th>
-                  <th scope="col" className={s.hideSm}>{d.hero.colLang}</th>
-                  <th scope="col" className={s.right}>{d.hero.colSeats}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {departures.slice(0, 4).map((row) => {
-                  const t = getTour(row.tour)!;
-                  const r = resorts.find((x) => x.slug === t.resort)!;
-                  return (
-                    <tr key={row.tour}>
-                      <td className={s.time}>{row.time}</td>
-                      <td><Link href={`${p}/tours/${t.slug}`}>{tx(t.title, locale)}</Link></td>
-                      <td className={s.hideSm}>{tx(r.name, locale)}</td>
-                      <td className={s.hideSm}>{t.languages.join(" ")}</td>
-                      <td className={`${s.right} ${s[`seats_${row.seats}`]}`}>{seatLabel[row.seats]}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
+          <DeparturesBoard d={d} locale={locale} s={s} />
           <figcaption className={s.caption}>{d.hero.boardCaption}</figcaption>
         </figure>
       </section>
@@ -131,7 +102,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
           <div className={s.voucher}>
             <div className={s.vTop}>
               <span className={s.vBrand}>{d.voucher.title}</span>
-              <span className={s.vNo}>ANT-26-004821</span>
+              <span className={s.vNo}>EZ-26-482915</span>
             </div>
             <p className={s.vTour}>{tx(getTour("koprulu-rafting")!.title, locale)}</p>
             <dl className={s.vGrid}>
@@ -160,7 +131,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
             <ul className={s.rules}>
               {d.pointsSection.rules.map((r) => <li key={r}>{r}</li>)}
             </ul>
-            <p className={s.rate}>{d.pointsSection.rateLabel}: <span className={s.fieldFill}>{d.pointsSection.rateFill}</span></p>
+            <p className={s.rate}>{d.x.pointsRate}</p>
           </div>
           <figure className={s.ledgerFig}>
             <table className={s.ledger}>

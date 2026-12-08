@@ -14,6 +14,7 @@
     <dt>Otel / Отель</dt><dd>{{ b.hotel_name }}{% if b.room %}, {{ b.room }}{% endif %}</dd>
     <dt>Misafir / Турист</dt><dd>{{ b.lead_name }}</dd>
     <dt>Telefon</dt><dd><a href="tel:{{ b.tourist_phone }}">{{ b.tourist_phone }}</a></dd>
+    {% if b.tourist_whatsapp %}<dt>WhatsApp</dt><dd>{{ b.tourist_whatsapp }}</dd>{% endif %}
     {% if b.tourist_language %}<dt>Dil / Язык</dt><dd>{{ b.tourist_language }}</dd>{% endif %}
     {% if b.special_requests %}<dt>Not</dt><dd>{{ b.special_requests }}</dd>{% endif %}
     <dt>Alış / Сбор</dt><dd>{{ b.pickup_time }}</dd>

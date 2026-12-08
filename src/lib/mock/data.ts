@@ -1,24 +1,9 @@
-// SAMPLE DATA ONLY. Prices are round sample values, organiser brands are placeholders.
-import type { Booking, Category, PointsTx, Referral, Region, Resort, Tour } from "@/lib/types";
+// DEMO DATA, used only while NEXT_PUBLIC_API_URL is not set. Prices are round sample values, organiser brands are placeholders.
+import type { Booking, PointsTx, Referral, Tour } from "@/lib/types";
 
 const L = (ru: string, tr: string, en: string) => ({ ru, tr, en });
 
-export const regions: Region[] = [{ slug: "antalya", name: L("Анталья", "Antalya", "Antalya") }];
-
-export const resorts: Resort[] = [
-  { slug: "kemer", region: "antalya", name: L("Кемер", "Kemer", "Kemer"), known: L("Горы Тавра у самого моря, яхты, канатная дорога на Тахталы", "Denize inen Toroslar, tekneler, Tahtalı teleferiği", "Taurus peaks over the sea, boats, the Tahtalı cable car") },
-  { slug: "antalya", region: "antalya", name: L("Анталья", "Antalya", "Antalya"), known: L("Старый город Калеичи и водопады Дюден", "Kaleiçi ve Düden şelaleleri", "The Kaleiçi old town and the Düden waterfalls") },
-  { slug: "belek", region: "antalya", name: L("Белек", "Belek", "Belek"), known: L("Широкие пляжи, а рядом античные Перге и Аспендос", "Geniş plajlar, yakınında Perge ve Aspendos", "Wide beaches, with Perge and Aspendos close by") },
-  { slug: "side", region: "antalya", name: L("Сиде", "Side", "Side"), known: L("Храм Аполлона у воды и река Манавгат", "Su kenarında Apollon Tapınağı ve Manavgat Irmağı", "The Temple of Apollo by the water and the Manavgat river") },
-  { slug: "alanya", region: "antalya", name: L("Алания", "Alanya", "Alanya"), known: L("Крепость на мысе и пещера Дамлаташ", "Burundaki kale ve Damlataş Mağarası", "The castle on the headland and Damlataş cave") },
-];
-
-export const categories: Category[] = [
-  { slug: "sea", name: L("Море", "Deniz", "Sea") },
-  { slug: "nature", name: L("Природа", "Doğa", "Nature") },
-  { slug: "history", name: L("История", "Tarih", "History") },
-  { slug: "active", name: L("Активные", "Aktif", "Active") },
-];
+export { regions, resorts, categories } from "@/config/catalog";
 
 const cancel24 = L("Бесплатно за 24 часа до сбора, позже удерживается 100%.", "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.", "Free until 24 hours before pickup, 100% charged after that.");
 const cancel48 = L("Бесплатно за 48 часов до сбора, позже удерживается 50%.", "Alıştan 48 saat öncesine kadar ücretsiz, sonrası %50 kesinti.", "Free until 48 hours before pickup, 50% charged after that.");
@@ -180,7 +165,7 @@ export const departures = [
 export const partner = { firstName: "Elena", lastName: "Example", email: "partner@example.com", phone: "+90 500 000 00 00", region: "Kemer", company: "Example Travel", referralCode: "ELENA-24", points: 0 };
 
 export const bookings: Booking[] = [
-  { id: "b1", number: "ANT-26-004821", tourSlug: "koprulu-rafting", offerId: "off-raf-a", date: "2026-12-05", pickupTime: "08:20", adults: 2, children: 1, infants: 0, leadName: "Ivan Example", phone: "+7 900 000 00 00", hotel: "Example Resort Kemer", room: "214", touristLanguage: "RU", status: "confirmed", payment: "pay_on_tour", currency: "EUR", partnerTotal: 75, pointsUsed: 0, amountDue: 75, createdAt: "2026-11-28" },
+  { id: "b1", number: "ANT-26-004821", tourSlug: "koprulu-rafting", offerId: "off-raf-a", date: "2026-12-05", pickupTime: "08:20", adults: 2, children: 1, infants: 0, leadName: "Ivan Example", phone: "+7 900 000 00 00", hotel: "Example Resort Kemer", room: "214", touristLanguage: "RU", status: "confirmed", payment: "pay_on_tour", currency: "EUR", partnerTotal: 75, canCancel: true, pointsUsed: 0, amountDue: 75, createdAt: "2026-11-28" },
   { id: "b2", number: "ANT-26-004822", tourSlug: "tahtali-cable-car", offerId: "off-tah-a", date: "2026-12-06", pickupTime: "08:45", adults: 2, children: 0, infants: 1, leadName: "Anna Example", phone: "+7 900 000 00 01", hotel: "Example Hotel Beldibi", touristLanguage: "RU", status: "pending_confirmation", payment: "unpaid", currency: "EUR", partnerTotal: 120, pointsUsed: 10, amountDue: 110, createdAt: "2026-12-01" },
   { id: "b3", number: "ANT-26-004810", tourSlug: "kaleici-duden", offerId: "off-kal-a", date: "2026-11-24", pickupTime: "09:10", adults: 4, children: 0, infants: 0, leadName: "Mark Example", phone: "+44 7000 000000", hotel: "Example Palace Lara", touristLanguage: "EN", status: "completed", payment: "paid", currency: "EUR", partnerTotal: 120, pointsUsed: 0, amountDue: 120, createdAt: "2026-11-20" },
   { id: "b4", number: "ANT-26-004799", tourSlug: "kemer-yacht", offerId: "off-yac-a", date: "2026-11-18", pickupTime: "09:15", adults: 2, children: 2, infants: 0, leadName: "Olga Example", phone: "+7 900 000 00 02", hotel: "Example Club Kemer", touristLanguage: "RU", status: "cancelled_by_organizer", payment: "refunded", currency: "EUR", partnerTotal: 106, pointsUsed: 0, amountDue: 106, createdAt: "2026-11-15" },

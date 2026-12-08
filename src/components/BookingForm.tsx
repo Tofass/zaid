@@ -1,6 +1,9 @@
 "use client";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
+import { ApiError } from "@/lib/api";
+import { createBooking } from "@/lib/data";
+import { errText } from "./Load";
 import type { Dict } from "@/i18n";
 import { locales, localeNames, tx, type Locale } from "@/i18n/config";
 import { getDistricts, hasHotelList } from "@/lib/geo";
@@ -18,21 +21,27 @@ type Props = {
   price: Money;
   cancellation: string;
   pointsAvailable: number;
+  offerId: string;
+  maxSharePct: number;
 };
 
-const MIN_DATE = "2026-12-03";
+const tomorrow = () => { const t = new Date(Date.now() + 864e5); return t.toLocaleDateString("sv-SE", { timeZone: "Europe/Istanbul" }); };
+// Server field → form field, to put a server error next to the right input.
+const FIELD: Record<string, string> = { tour_date: "date", adults: "adults", hotel_name: "hotel", hotel_id: "hotel", lead_name: "leadName", tourist_phone: "phone", points: "points" };
 
-export default function BookingForm({ d, locale, resort, base, tourTitle, brand, days, price, cancellation, pointsAvailable }: Props) {
+export default function BookingForm({ d, locale, resort, base, tourTitle, brand, days, price, cancellation, pointsAvailable, offerId, maxSharePct }: Props) {
   const bk = d.booking;
   const formRef = useRef<HTMLFormElement>(null);
   const [step, setStep] = useState<1 | 2>(1);
-  const [sent, setSent] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [sendError, setSendError] = useState("");
+  const router = useRouter();
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [v, setV] = useState({ date: "", adults: 2, children: 0, infants: 0, leadName: "", phone: "", whatsapp: "", hotel: "", hotelId: "", district: "", hotelManual: false, room: "", language: "ru", requests: "", points: false, pay: "0" });
 
   const subtotal = v.adults * price.adult + v.children * price.child + v.infants * price.infant;
-  // Points may cover at most half the booking in this demo; the real cap is a platform setting.
-  const pointsUsed = v.points ? Math.min(pointsAvailable, Math.floor(subtotal / 2)) : 0;
+  // The server also caps Points by the platform margin and answers points_over_limit if this is too much.
+  const pointsUsed = v.points ? Math.max(0, Math.min(pointsAvailable, Math.floor((subtotal * maxSharePct) / 100))) : 0;
   const total = subtotal - pointsUsed;
   const set = (k: keyof typeof v) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     const t = e.target as HTMLInputElement;
@@ -86,6 +95,28 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
     </aside>
   );
 
+  const submit = async () => {
+    setBusy(true);
+    setSendError("");
+    try {
+      const b = await createBooking({
+        offer_id: offerId, tour_date: v.date, adults: v.adults, children: v.children, infants: v.infants,
+        lead_name: v.leadName, tourist_phone: v.phone, tourist_whatsapp: v.whatsapp,
+        hotel_id: v.hotelManual ? "" : v.hotelId, hotel_name: v.hotel, room: v.room, tourist_language: v.language,
+        special_requests: v.requests, points: pointsUsed, payment_method: v.pay === "1" ? "bank_transfer" : "pay_on_tour",
+      });
+      router.push(`${base}/booking/?id=${b.id}&created=1`);
+    } catch (e) {
+      const err = e instanceof ApiError ? e : new ApiError(0, "error");
+      const field = Object.keys(err.fields).map((k) => FIELD[k]).find(Boolean);
+      if (field && field !== "points") {
+        setErrors({ [field]: errText(d, err.fields[Object.keys(err.fields).find((k) => FIELD[k] === field)!] ?? err.code) });
+        setStep(1);
+      } else setSendError(errText(d, err.code));
+      setBusy(false);
+    }
+  };
+
   if (step === 2) {
     return (
       <div className="book">
@@ -105,15 +136,11 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
             {v.requests && <div><dt>{bk.requests}</dt><dd>{v.requests}</dd></div>}
           </dl>
           <div className="actions">
-            <button className="btn" type="button" onClick={() => setSent(true)}>{bk.confirm}</button>
-            <button className="btn btn--quiet" type="button" onClick={() => { setSent(false); setStep(1); }}>{bk.edit}</button>
+            <button className="btn" type="button" onClick={submit} disabled={busy} aria-busy={busy || undefined}>{bk.confirm}</button>
+            <button className="btn btn--quiet" type="button" onClick={() => { setSendError(""); setStep(1); }}>{bk.edit}</button>
           </div>
           <div aria-live="polite">
-            {sent && (
-              <p className="notice notice--warn" style={{ marginTop: "var(--space-lg)" }}>
-                {bk.notSent} <Link className="link" href={`${base}/bookings/b1`}>{bk.sampleVoucher}</Link>
-              </p>
-            )}
+            {sendError && <p className="notice notice--warn" style={{ marginTop: "var(--space-lg)" }}>{sendError}</p>}
           </div>
         </div>
         {summary}
@@ -128,7 +155,7 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
         <fieldset className="fieldset">
           <legend>{bk.date}</legend>
           <div className="profile-grid">
-            {input("date", `${bk.date} (${dayNames})`, { type: "date", min: MIN_DATE })}
+            {input("date", `${bk.date} (${dayNames})`, { type: "date", min: tomorrow() })}
           </div>
           <div className="counters">
             {input("adults", d.common.adults, { type: "number", min: 1, max: 40, inputMode: "numeric" })}

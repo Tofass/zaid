@@ -142,7 +142,13 @@ def register(request):
 def login(request):
     email = str(request.data.get("email", "")).strip().lower()
     password = str(request.data.get("password", ""))
-    u = User.objects.filter(email=email).first()
+    if "@" in email:
+        u = User.objects.filter(email=email).first()
+    else:  # the form says "phone or e-mail"
+        try:
+            u = User.objects.filter(phone=normalize_phone(email)).first()
+        except serializers.ValidationError:
+            u = None
     ok = bool(u and u.is_active and u.check_password(password) and u.status != User.Status.BLOCKED)
     LoginEvent.objects.create(user=u, email=email[:254], ip=request.META.get("REMOTE_ADDR"), user_agent=request.META.get("HTTP_USER_AGENT", "")[:255], success=ok)
     if not ok:

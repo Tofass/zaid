@@ -42,6 +42,8 @@ export interface Offer {
   partnerPrice: Money;
   cancellation: L10n;
   priceUpdatedAt: string;
+  pickup?: string;
+  days?: number[];
 }
 
 export interface Tour {
@@ -60,6 +62,7 @@ export interface Tour {
   durationHours: number;
   languages: string[];
   offers: Offer[];
+  isSample?: boolean;
 }
 
 export type BookingStatus = "draft" | "pending_confirmation" | "confirmed" | "modified" | "completed" | "cancelled_by_partner" | "cancelled_by_organizer" | "no_show" | "disputed";
@@ -89,10 +92,39 @@ export interface Booking {
   pointsUsed: number;
   amountDue: number;
   createdAt: string;
+  brand?: string;
+  whatsapp?: string;
+  paymentMethod?: "pay_on_tour" | "bank_transfer";
+  canCancel?: boolean;
+  // only in the detail view
+  lines?: { kind: "adult" | "child" | "infant"; qty: number; unit: string }[];
+  cancellation?: L10n;
+  specialRequests?: string;
+  voucher?: { verifyUrl: string; version: number } | null | false;
+  history?: { field: string; to: string; at: string }[];
 }
+
+export type AccountStatus = "pending" | "active" | "info_requested" | "restricted" | "blocked" | "rejected";
+export interface Me {
+  id: string;
+  email: string;
+  emailVerified: boolean;
+  phone: string;
+  firstName: string;
+  lastName: string;
+  language: string;
+  country: string;
+  status: AccountStatus;
+  statusNote: string;
+  isStaff: boolean;
+  partner: { region: string; company: string; profession: string; referralCode: string | null } | null;
+}
+
+export interface PointsSummary { available: number; pending: number; earned: number; used: number; }
+export interface Ticket { id: number; topic: string; message: string; reply: string; status: "open" | "answered" | "closed"; createdAt: string; booking: string | null; }
 
 export type PointsType = "referral_earn" | "manual_credit" | "redeem" | "reversal" | "refund_clawback" | "expiry" | "admin_adjust";
 export type PointsStatus = "pending" | "active" | "used" | "cancelled" | "expired";
-export interface PointsTx { id: string; date: string; type: PointsType; amount: number; status: PointsStatus; source: string; }
+export interface PointsTx { id: string | number; activatesAt?: string | null; date: string; type: PointsType; amount: number; status: PointsStatus; source: string; }
 
 export interface Referral { name: string; registeredAt: string; status: "active" | "pending" | "restricted"; completed: number; points: number; }

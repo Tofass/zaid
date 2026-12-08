@@ -3,10 +3,15 @@ import { useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import type { Dict } from "@/i18n";
 import { locales, localeNames, type Locale } from "@/i18n/config";
+import { ApiError } from "@/lib/api";
+import { register } from "@/lib/data";
+import { errText } from "./Load";
+
+const FIELD: Record<string, string> = { first_name: "firstName", last_name: "lastName", phone: "phone", email: "email", password: "password", country: "country", region: "region", profession: "profession", ref: "ref", rules: "rules", company: "company" };
 
 type Errors = Record<string, string>;
 
-/** Posts nowhere yet: validates, then leads to the "awaiting approval" screen in demo mode. */
+/** Partner application: creates the account (status pending) and signs the person in. */
 export default function RegisterForm({ d, locale, regions }: { d: Dict; locale: Locale; regions: { slug: string; name: string }[] }) {
   const refCode = (useSearchParams().get("ref") ?? "").slice(0, 32);
   const a = d.auth;
@@ -14,8 +19,9 @@ export default function RegisterForm({ d, locale, regions }: { d: Dict; locale: 
   const formRef = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<Errors>({});
   const [busy, setBusy] = useState(false);
+  const [formError, setFormError] = useState("");
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     const next: Errors = {};
@@ -29,7 +35,24 @@ export default function RegisterForm({ d, locale, regions }: { d: Dict; locale: 
     const first = Object.keys(next)[0];
     if (first) { formRef.current?.querySelector<HTMLElement>(`[name="${first}"]`)?.focus(); return; }
     setBusy(true);
-    router.push(`/${locale}/pending`);
+    setFormError("");
+    try {
+      await register({
+        first_name: f.get("firstName"), last_name: f.get("lastName"), phone: f.get("phone"), email, password: pw,
+        country: f.get("country"), region: f.get("region"), company: f.get("company") ?? "", profession: f.get("profession"),
+        language: f.get("language") ?? locale, ref: f.get("ref") ?? "", rules: !!f.get("rules"),
+      });
+      router.push(`/${locale}/pending/`);
+    } catch (ex) {
+      const err = ex instanceof ApiError ? ex : new ApiError(0, "error");
+      const fieldErrors: Errors = {};
+      for (const [k, code] of Object.entries(err.fields)) if (FIELD[k]) fieldErrors[FIELD[k]] = errText(d, code);
+      setErrors(fieldErrors);
+      const firstField = Object.keys(fieldErrors)[0];
+      if (firstField) formRef.current?.querySelector<HTMLElement>(`[name="${firstField}"]`)?.focus();
+      else setFormError(errText(d, err.code));
+      setBusy(false);
+    }
   };
 
   const field = (name: string, label: string, props: React.InputHTMLAttributes<HTMLInputElement> = {}) => (
@@ -41,7 +64,7 @@ export default function RegisterForm({ d, locale, regions }: { d: Dict; locale: 
   );
 
   return (
-    <form ref={formRef} className="form-grid" onSubmit={onSubmit} noValidate data-endpoint="">
+    <form ref={formRef} className="form-grid" onSubmit={onSubmit} noValidate>
       {field("firstName", a.firstName, { autoComplete: "given-name" })}
       {field("lastName", a.lastName, { autoComplete: "family-name" })}
       {field("phone", a.phone, { type: "tel", autoComplete: "tel", inputMode: "tel", placeholder: "+90 5__ ___ __ __" })}
@@ -85,7 +108,8 @@ export default function RegisterForm({ d, locale, regions }: { d: Dict; locale: 
         <p id="r-rules-h" className={`help ${errors.rules ? "help--error" : ""}`} aria-live="polite">{errors.rules ?? ""}</p>
       </div>
       <div className="span-2 form-actions">
-        <button className="btn" type="submit" aria-busy={busy || undefined}>{a.send}</button>
+        <button className="btn" type="submit" disabled={busy} aria-busy={busy || undefined}>{a.send}</button>
+        <p className="help help--error" aria-live="polite">{formError}</p>
       </div>
     </form>
   );

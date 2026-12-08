@@ -4,6 +4,8 @@
 import alanyaDistricts from "@/lib/data/alanya-districts.json";
 import alanyaGeo from "@/lib/data/alanya-district-geo.json";
 import type { District, Hotel, ResortSlug } from "@/lib/types";
+import { live } from "@/lib/api";
+import { getHotelsLive } from "@/lib/data";
 
 const geo = alanyaGeo.districts as Record<string, { lat: number | null; lon: number | null; osm: string | null; hotels: number }>;
 
@@ -22,6 +24,7 @@ export const DISTRICT_CONTEXT_KEY = "elzatours.district";
 const cache = new Map<ResortSlug, Promise<Hotel[]>>();
 export function getHotels(resort: ResortSlug): Promise<Hotel[]> {
   if (!hasHotelList(resort)) return Promise.resolve([]);
+  if (live) return getHotelsLive(resort);
   if (!cache.has(resort)) cache.set(resort, import("@/lib/data/alanya-hotels.json").then((m) => m.default.hotels as Hotel[]));
   return cache.get(resort)!;
 }
