@@ -42,3 +42,11 @@ next-env.d.ts
 
 # Hallmark render screenshots
 .hallmark/shots/
+
+# backend
+/backend/.venv/
+__pycache__/
+*.pyc
+/backend/staticfiles/
+/backend/media/
+!.env.example

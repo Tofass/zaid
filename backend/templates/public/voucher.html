@@ -1,0 +1,21 @@
+{% extends "public/base.html" %}
+{% block title %}{% if b %}{{ b.number }} · {% endif %}Voucher{% endblock %}
+{% block body %}
+{% if state == "invalid" %}
+  <div class="card"><p class="badge bad">Voucher bulunamadı / Ваучер не найден</p></div>
+{% else %}
+<div class="card">
+  {% if state == "valid" %}<p class="badge ok">Geçerli / Действителен</p>{% else %}<p class="badge bad">İptal / Аннулирован</p>{% endif %}
+  <h1>{{ b.number }}</h1>
+  <p class="sub">{{ tour }} · {{ tour_ru }}</p>
+  <dl>
+    <dt>Tarih / Дата</dt><dd>{{ b.tour_date|date:"d.m.Y" }}{% if past %} <small>(geçmiş / прошёл)</small>{% endif %}</dd>
+    <dt>Misafir / Турист</dt><dd>{{ b.lead_name }}</dd>
+    <dt>Kişi / Гости</dt><dd>{{ guests }}</dd>
+    <dt>Otel / Отель</dt><dd>{{ b.hotel_name }}</dd>
+    <dt>Alış / Сбор</dt><dd>{{ b.pickup_time }}</dd>
+    <dt>Ödeme / Оплата</dt><dd>{{ b.get_payment_status_display }}</dd>
+  </dl>
+</div>
+{% endif %}
+{% endblock %}
