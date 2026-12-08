@@ -17,7 +17,7 @@ export const getDistricts = (resort: string): District[] => districtsByResort[re
 export const hotelDataMeta = alanyaGeo.meta;
 
 /** sessionStorage key: the catalogue stores the picked district, the booking form starts its hotel search there. */
-export const DISTRICT_CONTEXT_KEY = "kiyi.district";
+export const DISTRICT_CONTEXT_KEY = "elzatours.district";
 
 const cache = new Map<ResortSlug, Promise<Hotel[]>>();
 export function getHotels(resort: ResortSlug): Promise<Hotel[]> {
