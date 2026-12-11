@@ -8,8 +8,8 @@ from catalog import api as catalog
 from points import api as points
 from support import api as support
 
-admin.site.site_header = "Kıyı: управление"
-admin.site.site_title = "Kıyı"
+admin.site.site_header = "EL-ZA Tours: управление"
+admin.site.site_title = "EL-ZA Tours"
 admin.site.index_title = "Панель управления"
 
 api = [

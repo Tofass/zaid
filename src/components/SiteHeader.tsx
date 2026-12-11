@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
 import { brand } from "@/config/brand";
+import Logo from "./Logo";
 import LangSwitch from "./LangSwitch";
 import HeaderAccount from "./HeaderAccount";
 import s from "./SiteHeader.module.css";
@@ -13,7 +14,7 @@ export default function SiteHeader({ locale, d }: { locale: Locale; d: Dict }) {
     <header className={s.bar}>
       <a className="skip" href="#main">{d.nav.skip}</a>
       <div className={`container ${s.inner}`}>
-        <Link href={p} className={s.wordmark} aria-label={`${brand.name}, ${d.meta.title}`}>{brand.name}</Link>
+        <Link href={p} className={s.wordmark} aria-label={`${brand.name}, ${d.meta.title}`}><Logo /></Link>
         <nav className={s.links} aria-label={d.nav.menu}>
           <Link href={`${p}/tours`}>{d.nav.tours}</Link>
           <Link href={`${p}#how`}>{d.nav.how}</Link>

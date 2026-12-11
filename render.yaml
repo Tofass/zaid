@@ -1,12 +1,12 @@
 # Render blueprint: one web service (site + API + admin) and a PostgreSQL database.
 # Values marked "sync: false" are typed into the Render dashboard and never stored in this repository.
 databases:
-  - name: kiyi-db
+  - name: elza-db
     plan: free
 
 services:
   - type: web
-    name: kiyi
+    name: el-za-tours
     runtime: docker
     plan: free
     branch: claude/peaceful-hawking-irca7p
@@ -16,7 +16,7 @@ services:
         generateValue: true
       - key: DATABASE_URL
         fromDatabase:
-          name: kiyi-db
+          name: elza-db
           property: connectionString
       - key: ADMIN_EMAIL
         sync: false

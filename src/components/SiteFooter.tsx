@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
+import Logo from "./Logo";
 import { brand } from "@/config/brand";
 import s from "./SiteFooter.module.css";
 
@@ -10,7 +11,7 @@ export default function SiteFooter({ locale, d }: { locale: Locale; d: Dict }) {
   return (
     <footer className={s.foot}>
       <div className={`container ${s.grid}`}>
-        <p className={s.mark}>{brand.name}</p>
+        <p className={s.mark}><Logo /></p>
         <ul className={s.col}>
           <li><Link href={`${p}/tours`}>{d.nav.tours}</Link></li>
           <li><Link href={`${p}#how`}>{d.nav.how}</Link></li>

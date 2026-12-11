@@ -4,6 +4,7 @@ import { Suspense, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import type { Dict } from "@/i18n";
 import type { Locale } from "@/i18n/config";
+import Logo from "./Logo";
 import { brand } from "@/config/brand";
 import { isApproved, useAuth } from "@/lib/auth";
 import AppNav from "./AppNav";
@@ -28,7 +29,7 @@ export default function AppShell({ d, locale, children }: { d: Dict; locale: Loc
       <a className="skip" href="#main">{d.nav.skip}</a>
       <header className="app-top">
         <div className="container app-top__row">
-          <Link href={b} className="app-mark" aria-label={brand.name}>{brand.name}</Link>
+          <Link href={b} className="app-mark" aria-label={brand.name}><Logo /></Link>
           <AppNav
             label={d.nav.menu}
             items={[

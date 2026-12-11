@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import type { Dict } from "@/i18n";
 import { tx, type Locale } from "@/i18n/config";
+import Logo from "./Logo";
 import { brand } from "@/config/brand";
 import { api, ApiError } from "@/lib/api";
 import { useApi } from "@/lib/useApi";
@@ -58,7 +59,7 @@ export default function VoucherView({ d, locale }: { d: Dict; locale: Locale }) 
 
       <article className="v-card" aria-label={`${v.title} ${x.number}`}>
         <div className="v-top">
-          <strong>{brand.name}</strong>
+          <strong><Logo /></strong>
           <span className="num">{v.number}: {x.number}</span>
         </div>
         <h2 className="v-title">{title}</h2>

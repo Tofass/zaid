@@ -103,3 +103,12 @@ small, .small { font-size: var(--text-sm); }
   .no-print { display: none !important; }
   body { background: var(--color-paper); }
 }
+
+/* Brand logo: monogram + two-weight wordmark; scales with the parent's font size. */
+.logo { display: inline-flex; align-items: center; gap: 0.45em; white-space: nowrap; }
+.logo__mark { width: 1.3em; height: 1.3em; flex: none; }
+.logo__text { font-weight: 400; letter-spacing: -0.01em; }
+.logo__text b { font-weight: 700; letter-spacing: 0.01em; }
+/* Where the header is tight the tail of the wordmark steps aside; the full name stays in the link's label. */
+@media (max-width: 34rem) { header .logo__tail { display: none; } }
+@media (min-width: 60.01rem) and (max-width: 84rem) { .app-top .logo__tail { display: none; } }
