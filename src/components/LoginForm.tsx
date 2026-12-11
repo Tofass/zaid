@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type { Dict } from "@/i18n";
 import type { Locale } from "@/i18n/config";
@@ -14,7 +15,6 @@ export default function LoginForm({ d, locale }: { d: Dict; locale: Locale }) {
   const [msg, setMsg] = useState("");
   const [err, setErr] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [hint, setHint] = useState(false);
 
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -45,8 +45,7 @@ export default function LoginForm({ d, locale }: { d: Dict; locale: Locale }) {
       </div>
       <p id="l-msg" className={`help ${err ? "help--error" : ""}`} aria-live="polite">{msg}</p>
       <button className="btn" type="submit" disabled={busy} aria-busy={busy || undefined}>{busy ? d.common.sending : a.submit}</button>
-      <button className="link small link-button" type="button" aria-expanded={hint} aria-controls="l-forgot" onClick={() => setHint((v) => !v)}>{a.forgot}</button>
-      <p id="l-forgot" className="small muted" hidden={!hint}>{a.forgotHint}</p>
+      <Link className="link small" href={`/${locale}/reset`}>{a.forgot}</Link>
     </form>
   );
 }

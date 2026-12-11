@@ -406,3 +406,76 @@ class AccountTests(Base):
         r = self.api.post("/api/support/tickets/", {"subject": "Вопрос", "message": "Когда сбор?"}, format="json")
         self.assertEqual(r.status_code, 201)
         self.assertEqual(self.api.get("/api/support/tickets/").json()[0]["status"], "open")
+
+
+class MailTests(Base):
+    """Letters about accounts: who gets one, and that a reset link works exactly once."""
+
+    def reset_link(self, body: str) -> dict:
+        import re
+        m = re.search(r"/(\w\w)/reset/\?uid=([\w-]+)&token=([\w-]+)", body)
+        self.assertIsNotNone(m, body)
+        return {"lang": m.group(1), "uid": m.group(2), "token": m.group(3)}
+
+    def test_new_application_reaches_the_managers(self):
+        from django.core import mail
+        form = {"firstName": "Anna", "lastName": "Guide", "phone": "+90 500 111 22 33", "email": "anna@example.com", "password": PASSWORD,
+                "country": "Türkiye", "region": "alanya", "profession": "Гид", "language": "ru", "rules": True}
+        with self.settings(STAFF_NOTIFY_EMAILS=["boss@example.com"]):
+            self.assertEqual(self.client_for().post("/api/auth/register/", form, format="json").status_code, 201)
+        self.assertEqual([m.to for m in mail.outbox], [["boss@example.com"]])
+        self.assertIn("anna@example.com", mail.outbox[0].body)
+        self.assertIn("/admin/accounts/user/", mail.outbox[0].body)
+
+    def test_registration_survives_a_broken_mail_server(self):
+        form = {"firstName": "Anna", "lastName": "Guide", "phone": "+90 500 111 22 33", "email": "anna@example.com", "password": PASSWORD,
+                "country": "Türkiye", "region": "alanya", "profession": "Гид", "language": "ru", "rules": True}
+        with self.settings(STAFF_NOTIFY_EMAILS=["boss@example.com"], EMAIL_BACKEND="django.core.mail.backends.smtp.EmailBackend", EMAIL_HOST="127.0.0.1", EMAIL_PORT=1, EMAIL_TIMEOUT=1):
+            with self.assertLogs("accounts.mail", level="ERROR"):
+                self.assertEqual(self.client_for().post("/api/auth/register/", form, format="json").status_code, 201)
+
+    def test_manager_decision_is_mailed_in_the_partner_language(self):
+        from django.contrib.admin.sites import site
+        from django.core import mail
+        from django.test import RequestFactory
+        newcomer = self.make_partner("yeni@example.com", "+905000000009", status=User.Status.PENDING)
+        newcomer.preferred_language = "tr"
+        newcomer.save()
+        boss = User.objects.create_superuser("boss@example.com", PASSWORD)
+        request = RequestFactory().post("/admin/accounts/user/")
+        request.user = boss
+        request._messages = type("M", (), {"add": lambda *a, **k: None})()
+        admin = site._registry[User]
+        admin.approve(request, User.objects.filter(pk=newcomer.pk))
+        admin.approve(request, User.objects.filter(pk=newcomer.pk))  # a second click changes nothing and mails nothing
+        self.assertEqual(len(mail.outbox), 1)
+        self.assertEqual(mail.outbox[0].to, ["yeni@example.com"])
+        self.assertIn("onaylandı", mail.outbox[0].subject)
+        self.assertIn("/tr/login/", mail.outbox[0].body)
+
+    def test_password_reset_link_works_once_and_signs_devices_out(self):
+        from django.core import mail
+        from rest_framework.authtoken.models import Token
+        anon = self.client_for()
+        Token.objects.create(user=self.partner)
+        known = anon.post("/api/auth/password-reset/", {"email": "GUIDE@example.com"}, format="json")
+        unknown = anon.post("/api/auth/password-reset/", {"email": "ghost@example.com"}, format="json")
+        self.assertEqual((known.status_code, known.content), (unknown.status_code, unknown.content))
+        self.assertEqual([m.to for m in mail.outbox], [["guide@example.com"]])
+        link = self.reset_link(mail.outbox[0].body)
+        weak = anon.post("/api/auth/password-reset/confirm/", {**link, "password": "short"}, format="json")
+        self.assertIn("password", weak.json()["fields"])
+        self.assertEqual(anon.post("/api/auth/password-reset/confirm/", {**link, "password": "brand-new-password-1"}, format="json").status_code, 204)
+        self.assertFalse(Token.objects.filter(user=self.partner).exists())
+        self.assertEqual(anon.post("/api/auth/login/", {"login": "guide@example.com", "password": "brand-new-password-1"}, format="json").status_code, 200)
+        again = anon.post("/api/auth/password-reset/confirm/", {**link, "password": "another-password-2"}, format="json")
+        self.assertEqual((again.status_code, again.json()["code"]), (400, "bad_link"))
+        for bad in ({"uid": "!!", "token": "x"}, {"uid": link["uid"], "token": "nope"}, {}):
+            self.assertEqual(anon.post("/api/auth/password-reset/confirm/", {**bad, "password": "another-password-2"}, format="json").status_code, 400)
+
+    def test_blocked_account_gets_no_reset_letter(self):
+        from django.core import mail
+        self.partner.status = User.Status.BLOCKED
+        self.partner.save()
+        self.assertEqual(self.client_for().post("/api/auth/password-reset/", {"email": "guide@example.com"}, format="json").status_code, 204)
+        self.assertEqual(mail.outbox, [])

@@ -24,3 +24,14 @@ services:
         sync: false
       - key: DEMO_PASSWORD
         sync: false
+      # Mail: without EMAIL_HOST letters go to the service log instead of being sent.
+      - key: EMAIL_HOST
+        sync: false
+      - key: EMAIL_HOST_USER
+        sync: false
+      - key: EMAIL_HOST_PASSWORD
+        sync: false
+      - key: DEFAULT_FROM_EMAIL
+        sync: false
+      - key: STAFF_NOTIFY_EMAILS
+        sync: false

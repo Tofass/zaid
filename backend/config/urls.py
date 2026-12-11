@@ -16,6 +16,8 @@ api = [
     path("auth/register/", accounts.register),
     path("auth/login/", accounts.login),
     path("auth/logout/", accounts.logout),
+    path("auth/password-reset/", accounts.password_reset),
+    path("auth/password-reset/confirm/", accounts.password_reset_confirm),
     path("me/", accounts.me),
     path("me/password/", accounts.change_password),
     path("me/sessions/reset/", accounts.reset_sessions),

@@ -131,7 +131,21 @@ REST_FRAMEWORK = {
     "EXCEPTION_HANDLER": "config.api.exception_handler",
 }
 
-EMAIL_BACKEND = os.environ.get("EMAIL_BACKEND", "django.core.mail.backends.console.EmailBackend")
+# Mail. Without EMAIL_HOST letters are printed to the server log instead of being sent, so nothing breaks before a mail
+# service is chosen. Set EMAIL_HOST, EMAIL_HOST_USER and EMAIL_HOST_PASSWORD (any SMTP service) to really send.
+EMAIL_HOST = os.environ.get("EMAIL_HOST", "")
+EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "587"))
+EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
+EMAIL_USE_SSL = EMAIL_PORT == 465
+EMAIL_USE_TLS = not EMAIL_USE_SSL
+EMAIL_TIMEOUT = 10
+EMAIL_BACKEND = os.environ.get("EMAIL_BACKEND", "django.core.mail.backends.smtp.EmailBackend" if EMAIL_HOST else "django.core.mail.backends.console.EmailBackend")
+DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL", EMAIL_HOST_USER or "no-reply@localhost")
+# Who hears about a new partner application. Comma-separated; empty means nobody is mailed.
+STAFF_NOTIFY_EMAILS = env_list("STAFF_NOTIFY_EMAILS")
+# A password reset link works for two hours.
+PASSWORD_RESET_TIMEOUT = 2 * 60 * 60
 
 MAX_UPLOAD_BYTES = 8 * 1024 * 1024
 DATA_UPLOAD_MAX_MEMORY_SIZE = MAX_UPLOAD_BYTES + 1024 * 1024

@@ -2,17 +2,22 @@ from datetime import timedelta
 
 from django.conf import settings
 from django.contrib.auth import password_validation
+from django.contrib.auth.tokens import default_token_generator
 from django.core.exceptions import ValidationError as DjangoValidationError
 from django.db import transaction
 from django.utils import timezone
+from django.utils.encoding import force_str
+from django.utils.http import urlsafe_base64_decode
 from rest_framework import permissions, serializers, status
 from rest_framework.authtoken.models import Token
 from rest_framework.decorators import api_view, permission_classes, throttle_classes
 from rest_framework.response import Response
 
 from catalog.models import LANGS, Resort
+from bookings.services import frontend_url
 from config.api import AuthThrottle
 
+from . import mail
 from .models import LoginEvent, PartnerProfile, Referral, User, UserDocument, normalize_phone
 from config.i18n import L
 
@@ -114,6 +119,7 @@ def register(request):
         )
         if d.get("ref"):
             Referral.objects.create(referrer=d["ref"], referred=user)
+    mail.new_application(user, request.build_absolute_uri(f"/admin/accounts/user/{user.pk}/change/"))
     return Response({"token": fresh_token(user), "user": user_out(user)}, status=status.HTTP_201_CREATED)
 
 
@@ -143,6 +149,40 @@ def login(request):
         return Response({"code": "blocked", "detail": L("Аккаунт заблокирован. Напишите в поддержку.", "Hesap engellendi. Destek ekibine yazın.", "The account is blocked. Contact support.")}, status=403)
     token, _ = Token.objects.get_or_create(user=user)
     return Response({"token": token.key, "user": user_out(user)})
+
+
+@api_view(["POST"])
+@permission_classes([permissions.AllowAny])
+@throttle_classes([AuthThrottle])
+def password_reset(request):
+    """Always answers the same, whether the e-mail is registered or not, so the form does not reveal who is."""
+    email = str(request.data.get("email", "")).strip().lower()
+    user = User.objects.filter(email=email, is_active=True).first() if email else None
+    if user is not None and user.status != User.Status.BLOCKED and user.has_usable_password():
+        mail.password_reset(user, frontend_url(request))
+    return Response(status=204)
+
+
+@api_view(["POST"])
+@permission_classes([permissions.AllowAny])
+@throttle_classes([AuthThrottle])
+def password_reset_confirm(request):
+    expired = L("Ссылка устарела или уже использована. Запросите новую.", "Bağlantının süresi dolmuş veya kullanılmış. Yenisini isteyin.", "The link has expired or was already used. Request a new one.")
+    try:
+        user = User.objects.filter(pk=force_str(urlsafe_base64_decode(str(request.data.get("uid", "")))), is_active=True).first()
+    except (ValueError, TypeError, UnicodeDecodeError, DjangoValidationError):
+        user = None
+    if user is None or not default_token_generator.check_token(user, str(request.data.get("token", ""))):
+        return Response({"code": "bad_link", "detail": expired}, status=400)
+    new = str(request.data.get("password", ""))
+    try:
+        password_validation.validate_password(new, user)
+    except DjangoValidationError as e:
+        return Response({"code": "validation", "detail": e.messages[0], "fields": {"password": e.messages[0]}}, status=400)
+    user.set_password(new)  # changing the password also makes this link, and any other, stop working
+    user.save(update_fields=["password"])
+    Token.objects.filter(user=user).delete()  # every device signs in again with the new password
+    return Response(status=204)
 
 
 @api_view(["POST"])

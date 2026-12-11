@@ -7,6 +7,9 @@ from django.urls import path, reverse
 from django.utils import timezone
 from django.utils.html import format_html
 
+from bookings.services import frontend_url
+
+from . import mail
 from .models import LoginEvent, PartnerProfile, Referral, User, UserDocument
 
 
@@ -86,11 +89,14 @@ class UserAdmin(DjangoUserAdmin):
     def _set(self, request, queryset, status, text):
         n = 0
         for user in queryset.exclude(is_staff=True):
+            changed = user.status != status
             user.status = status
             user.save(update_fields=["status"])
             if status == User.Status.ACTIVE and hasattr(user, "partner") and not user.partner.approved_at:
                 user.partner.approved_by, user.partner.approved_at = request.user, timezone.now()
                 user.partner.save(update_fields=["approved_by", "approved_at"])
+            if changed:
+                mail.status_changed(user, frontend_url(request))
             n += 1
         self.message_user(request, f"{text}: {n}", messages.SUCCESS)
 
