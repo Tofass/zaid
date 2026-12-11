@@ -29,7 +29,7 @@ def booking_out(b: Booking) -> dict:
         "touristLanguage": b.tourist_language, "requests": b.requests,
         "status": b.status, "payment": b.payment_status, "paymentMethod": b.payment_method,
         "currency": b.currency, "partnerTotal": num(b.partner_total), "pointsUsed": b.points_used, "amountDue": num(b.amount_due),
-        "cancellation": b.cancellation_snapshot, "createdAt": b.created_at.date().isoformat(),
+        "cancellation": b.cancellation_snapshot, "createdAt": timezone.localdate(b.created_at).isoformat(),
         # The voucher exists only once the seat is confirmed.
         "voucherToken": b.voucher_token if b.has_voucher else "",
         "canCancel": b.status in (S.PENDING, S.CONFIRMED, S.MODIFIED) and b.tour_date >= timezone.localdate(),
