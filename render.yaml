@@ -9,7 +9,7 @@ services:
     name: el-za-tours
     runtime: docker
     plan: free
-    branch: claude/peaceful-hawking-irca7p
+    branch: main
     healthCheckPath: /api/health/
     envVars:
       - key: DJANGO_SECRET_KEY
