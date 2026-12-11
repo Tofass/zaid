@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Onest } from "next/font/google";
+import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDict } from "@/i18n";
@@ -8,7 +8,8 @@ import { brand } from "@/config/brand";
 import "@/styles/site.css";
 import "@/styles/pages.css";
 
-const onest = Onest({ subsets: ["latin", "latin-ext", "cyrillic"], weight: ["400", "700"], display: "swap", variable: "--font-onest" });
+// The font ships with the site (src/fonts, SIL OFL) so a build never depends on reaching Google Fonts.
+const onest = localFont({ src: "../../fonts/Onest.woff2", weight: "400 700", display: "swap", variable: "--font-onest" });
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
