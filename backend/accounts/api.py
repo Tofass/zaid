@@ -1,3 +1,4 @@
+import ipaddress
 from datetime import timedelta
 
 from django.conf import settings
@@ -118,7 +119,14 @@ def register(request):
 
 
 def _client_ip(request):
-    return request.META.get("REMOTE_ADDR")
+    """The visitor's address for the login journal. Behind the host's proxy REMOTE_ADDR is always 127.0.0.1,
+    so the first address of X-Forwarded-For is taken. A visitor can forge that header: the journal is a hint, not proof."""
+    first = request.META.get("HTTP_X_FORWARDED_FOR", "").split(",")[0].strip()
+    try:
+        ipaddress.ip_address(first)
+        return first
+    except ValueError:
+        return request.META.get("REMOTE_ADDR")
 
 
 @api_view(["POST"])
