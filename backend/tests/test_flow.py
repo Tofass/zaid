@@ -366,6 +366,13 @@ class AccountTests(Base):
         unknown = anon.post("/api/auth/login/", {"login": "ghost@example.com", "password": "nope"}, format="json")
         self.assertEqual((wrong.status_code, wrong.json()), (unknown.status_code, unknown.json()))
 
+    def test_login_journal_records_the_visitor_address_behind_a_proxy(self):
+        from accounts.models import LoginEvent
+        anon = self.client_for()
+        for header, expected in (("203.0.113.7, 10.0.0.1", "203.0.113.7"), ("not-an-address", "127.0.0.1")):
+            anon.post("/api/auth/login/", {"login": "guide@example.com", "password": PASSWORD}, format="json", HTTP_X_FORWARDED_FOR=header)
+            self.assertEqual(LoginEvent.objects.first().ip, expected)
+
     def test_account_locks_after_repeated_failures(self):
         anon = self.client_for()
         for _ in range(10):
