@@ -13,4 +13,5 @@
   .inner { gap: var(--space-md); }
   .end { gap: var(--space-sm); }
 }
-@media (max-width: 30rem) { .login { display: none; } }
+/* On a phone the bar has room for one action: logging in. Applying stays one tap away on the login page and in the landing. */
+@media (max-width: 30rem) { .apply { display: none; } }

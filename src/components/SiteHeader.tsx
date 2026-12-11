@@ -22,7 +22,7 @@ export default function SiteHeader({ locale, d }: { locale: Locale; d: Dict }) {
         </nav>
         <div className={s.end}>
           <Suspense fallback={null}><LangSwitch locale={locale} label={d.nav.language} /></Suspense>
-          <HeaderAccount locale={locale} d={d} loginClass={s.login} />
+          <HeaderAccount locale={locale} d={d} loginClass={s.login} applyClass={s.apply} />
         </div>
       </div>
     </header>
