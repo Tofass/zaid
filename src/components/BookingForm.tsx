@@ -1,39 +1,74 @@
 "use client";
-import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import type { Dict } from "@/i18n";
 import { locales, localeNames, tx, type Locale } from "@/i18n/config";
 import { getDistricts, hasHotelList } from "@/lib/geo";
-import type { Money, ResortSlug } from "@/lib/types";
+import { api, ApiError } from "@/lib/api";
+import { isoDate } from "@/lib/format";
+import type { Booking, Offer, PaymentMethod, Quote, Tour } from "@/lib/types";
 import HotelCombobox, { type HotelValue } from "./HotelCombobox";
 
-type Props = {
-  d: Dict;
-  locale: Locale;
-  resort: ResortSlug;
-  base: string;
-  tourTitle: string;
-  brand: string;
-  days: number[];
-  price: Money;
-  cancellation: string;
-  pointsAvailable: number;
-};
+type Props = { d: Dict; locale: Locale; base: string; tour: Tour; offer: Offer };
 
-const MIN_DATE = "2026-12-03";
+const METHODS: PaymentMethod[] = ["pay_on_tour", "bank_transfer"];
 
-export default function BookingForm({ d, locale, resort, base, tourTitle, brand, days, price, cancellation, pointsAvailable }: Props) {
+/** Two steps: the data, then a review. The total shown on the review is the server's own quote, and the server computes it again when the booking is created. */
+export default function BookingForm({ d, locale, base, tour, offer }: Props) {
   const bk = d.booking;
+  const router = useRouter();
+  const resort = tour.resort;
+  const days = tour.days;
+  const price = offer.partnerPrice;
+  const tourTitle = tx(tour.title, locale);
+  const brand = offer.brand;
+  const cancellation = tx(offer.cancellation, locale);
   const formRef = useRef<HTMLFormElement>(null);
   const [step, setStep] = useState<1 | 2>(1);
-  const [sent, setSent] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [fail, setFail] = useState("");
+  const [quote, setQuote] = useState<Quote | null>(null);
+  const [minDate, setMinDate] = useState("");
+  useEffect(() => setMinDate(isoDate(new Date())), []);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [v, setV] = useState({ date: "", adults: 2, children: 0, infants: 0, leadName: "", phone: "", whatsapp: "", hotel: "", hotelId: "", district: "", hotelManual: false, room: "", language: "ru", requests: "", points: false, pay: "0" });
 
+  // The server prices the booking: how many Points it can take depends on numbers a partner never sees.
+  useEffect(() => {
+    if (v.adults < 1) return;
+    let live = true;
+    const timer = setTimeout(() => {
+      api<Quote>("/bookings/quote/", { method: "POST", body: { offer: offer.id, adults: v.adults, children: v.children, infants: v.infants, usePoints: v.points } })
+        .then((q) => { if (live) setQuote(q); }, () => { if (live) setQuote(null); });
+    }, 200);
+    return () => { live = false; clearTimeout(timer); };
+  }, [offer.id, v.adults, v.children, v.infants, v.points]);
+
   const subtotal = v.adults * price.adult + v.children * price.child + v.infants * price.infant;
-  // Points may cover at most half the booking in this demo; the real cap is a platform setting.
-  const pointsUsed = v.points ? Math.min(pointsAvailable, Math.floor(subtotal / 2)) : 0;
+  const pointsAvailable = quote?.pointsAvailable ?? 0;
+  const pointsUsed = v.points ? quote?.pointsUsed ?? 0 : 0;
   const total = subtotal - pointsUsed;
+
+  const submit = async () => {
+    setBusy(true); setFail("");
+    try {
+      const made = await api<Booking>("/bookings/", {
+        method: "POST",
+        body: {
+          offer: offer.id, date: v.date, adults: v.adults, children: v.children, infants: v.infants, usePoints: v.points,
+          leadName: v.leadName, phone: v.phone, whatsapp: v.whatsapp, hotel: v.hotel, hotelId: v.hotelManual ? "" : v.hotelId,
+          room: v.room, touristLanguage: v.language, requests: v.requests, paymentMethod: METHODS[Number(v.pay)] ?? METHODS[0],
+        },
+      });
+      router.push(`${base}/bookings/view?id=${made.id}`);
+    } catch (x) {
+      setBusy(false);
+      const fields = x instanceof ApiError ? x.fields : {};
+      const known = Object.fromEntries(Object.entries(fields).filter(([k]) => ["date", "adults", "leadName", "phone", "hotel"].includes(k)));
+      if (Object.keys(known).length) { setErrors(known); setStep(1); return; }
+      setFail(x instanceof ApiError && !x.offline && x.message ? x.message : d.common.serverDown);
+    }
+  };
   const set = (k: keyof typeof v) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     const t = e.target as HTMLInputElement;
     setV((s) => ({ ...s, [k]: t.type === "checkbox" ? t.checked : t.type === "number" ? Math.max(0, Number(t.value) || 0) : t.value }));
@@ -46,7 +81,7 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
 
   const validate = () => {
     const err: Record<string, string> = {};
-    if (!v.date || (v.date && !days.includes(new Date(v.date + "T12:00:00").getDay()))) err.date = bk.errDate;
+    if (!v.date || v.date < minDate || !days.includes(new Date(v.date + "T12:00:00").getDay())) err.date = bk.errDate;
     if (v.adults < 1) err.adults = bk.errGuests;
     for (const k of ["leadName", "phone", "hotel"] as const) if (!v[k].trim()) err[k] = d.auth.errRequired;
     // From the list, a typed name must be confirmed as a list entry or as "my hotel is not in the list".
@@ -105,16 +140,10 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
             {v.requests && <div><dt>{bk.requests}</dt><dd>{v.requests}</dd></div>}
           </dl>
           <div className="actions">
-            <button className="btn" type="button" onClick={() => setSent(true)}>{bk.confirm}</button>
-            <button className="btn btn--quiet" type="button" onClick={() => { setSent(false); setStep(1); }}>{bk.edit}</button>
+            <button className="btn" type="button" onClick={submit} disabled={busy} aria-busy={busy || undefined}>{busy ? bk.sending : bk.confirm}</button>
+            <button className="btn btn--quiet" type="button" onClick={() => { setFail(""); setStep(1); }} disabled={busy}>{bk.edit}</button>
           </div>
-          <div aria-live="polite">
-            {sent && (
-              <p className="notice notice--warn" style={{ marginTop: "var(--space-lg)" }}>
-                {bk.notSent} <Link className="link" href={`${base}/bookings/b1`}>{bk.sampleVoucher}</Link>
-              </p>
-            )}
-          </div>
+          <p className="help help--error" aria-live="polite">{fail}</p>
         </div>
         {summary}
       </div>
@@ -128,7 +157,7 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
         <fieldset className="fieldset">
           <legend>{bk.date}</legend>
           <div className="profile-grid">
-            {input("date", `${bk.date} (${dayNames})`, { type: "date", min: MIN_DATE })}
+            {input("date", `${bk.date} (${dayNames})`, { type: "date", min: minDate || undefined })}
           </div>
           <div className="counters">
             {input("adults", d.common.adults, { type: "number", min: 1, max: 40, inputMode: "numeric" })}
@@ -173,7 +202,7 @@ export default function BookingForm({ d, locale, resort, base, tourTitle, brand,
             ))}
             <label className="check">
               <input type="checkbox" name="points" checked={v.points} onChange={set("points")} disabled={pointsAvailable <= 0} />
-              <span>{bk.usePoints} ({bk.pointsAvailable}: {pointsAvailable})</span>
+              <span>{bk.usePoints} ({bk.pointsAvailable}: {pointsAvailable}{quote && pointsAvailable > 0 ? `, ${bk.pointsMax} ${quote.pointsMax}` : ""})</span>
             </label>
           </div>
         </fieldset>

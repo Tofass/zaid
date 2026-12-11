@@ -1,0 +1,1399 @@
+{
+ "_doc": "Sample catalogue for the first run: tour texts are real descriptions of well-known excursions, but organisers, wholesale prices, days and pickup times are placeholders until real ones are entered in the admin.",
+ "resorts": [
+  {
+   "slug": "kemer",
+   "region": "antalya",
+   "name": {
+    "ru": "Кемер",
+    "tr": "Kemer",
+    "en": "Kemer"
+   },
+   "known": {
+    "ru": "Горы Тавра у самого моря, яхты, канатная дорога на Тахталы",
+    "tr": "Denize inen Toroslar, tekneler, Tahtalı teleferiği",
+    "en": "Taurus peaks over the sea, boats, the Tahtalı cable car"
+   }
+  },
+  {
+   "slug": "antalya",
+   "region": "antalya",
+   "name": {
+    "ru": "Анталья",
+    "tr": "Antalya",
+    "en": "Antalya"
+   },
+   "known": {
+    "ru": "Старый город Калеичи и водопады Дюден",
+    "tr": "Kaleiçi ve Düden şelaleleri",
+    "en": "The Kaleiçi old town and the Düden waterfalls"
+   }
+  },
+  {
+   "slug": "belek",
+   "region": "antalya",
+   "name": {
+    "ru": "Белек",
+    "tr": "Belek",
+    "en": "Belek"
+   },
+   "known": {
+    "ru": "Широкие пляжи, а рядом античные Перге и Аспендос",
+    "tr": "Geniş plajlar, yakınında Perge ve Aspendos",
+    "en": "Wide beaches, with Perge and Aspendos close by"
+   }
+  },
+  {
+   "slug": "side",
+   "region": "antalya",
+   "name": {
+    "ru": "Сиде",
+    "tr": "Side",
+    "en": "Side"
+   },
+   "known": {
+    "ru": "Храм Аполлона у воды и река Манавгат",
+    "tr": "Su kenarında Apollon Tapınağı ve Manavgat Irmağı",
+    "en": "The Temple of Apollo by the water and the Manavgat river"
+   }
+  },
+  {
+   "slug": "alanya",
+   "region": "antalya",
+   "name": {
+    "ru": "Алания",
+    "tr": "Alanya",
+    "en": "Alanya"
+   },
+   "known": {
+    "ru": "Крепость на мысе и пещера Дамлаташ",
+    "tr": "Burundaki kale ve Damlataş Mağarası",
+    "en": "The castle on the headland and Damlataş cave"
+   }
+  }
+ ],
+ "categories": [
+  {
+   "slug": "sea",
+   "name": {
+    "ru": "Море",
+    "tr": "Deniz",
+    "en": "Sea"
+   }
+  },
+  {
+   "slug": "nature",
+   "name": {
+    "ru": "Природа",
+    "tr": "Doğa",
+    "en": "Nature"
+   }
+  },
+  {
+   "slug": "history",
+   "name": {
+    "ru": "История",
+    "tr": "Tarih",
+    "en": "History"
+   }
+  },
+  {
+   "slug": "active",
+   "name": {
+    "ru": "Активные",
+    "tr": "Aktif",
+    "en": "Active"
+   }
+  }
+ ],
+ "tours": [
+  {
+   "slug": "tahtali-cable-car",
+   "resort": "kemer",
+   "category": "nature",
+   "title": {
+    "ru": "Тахталы: канатная дорога на 2365 метров",
+    "tr": "Tahtalı: 2365 metreye teleferik",
+    "en": "Tahtalı: the cable car to 2,365 metres"
+   },
+   "short": {
+    "ru": "Подъём над облаками и вид на всё побережье Кемера.",
+    "tr": "Bulutların üstüne çıkış ve tüm Kemer kıyısı manzarası.",
+    "en": "A ride above the clouds with the whole Kemer coast below."
+   },
+   "program": [
+    {
+     "ru": "Сбор от отелей и дорога к нижней станции",
+     "tr": "Otellerden alış ve alt istasyona yolculuk",
+     "en": "Pickup and the drive to the lower station"
+    },
+    {
+     "ru": "Подъём на вершину, около 10 минут",
+     "tr": "Zirveye çıkış, yaklaşık 10 dakika",
+     "en": "The ride up, about 10 minutes"
+    },
+    {
+     "ru": "Свободное время на смотровой площадке",
+     "tr": "Seyir terasında serbest zaman",
+     "en": "Free time on the viewing terrace"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Билет на канатную дорогу",
+     "tr": "Teleferik bileti",
+     "en": "Cable car ticket"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Тёплая кофта: наверху холодно",
+     "tr": "Kalın bir üst: zirve soğuktur",
+     "en": "A warm layer: it is cold at the top"
+    },
+    {
+     "ru": "Паспорт или его фото",
+     "tr": "Pasaport veya fotoğrafı",
+     "en": "Passport or a photo of it"
+    }
+   ],
+   "limits": {
+    "ru": "Не рекомендуется при болезнях сердца.",
+    "tr": "Kalp rahatsızlığında önerilmez.",
+    "en": "Not advised with heart conditions."
+   },
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   "pickup": "08:30–09:10",
+   "durationHours": 5,
+   "languages": [
+    "RU",
+    "EN",
+    "DE"
+   ],
+   "offers": [
+    {
+     "id": "off-tah-a",
+     "brand": "Organizer A",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 60,
+      "child": 30,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    },
+    {
+     "id": "off-tah-b",
+     "brand": "Organizer B",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 55,
+      "child": 28,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 48 часов до сбора, позже удерживается 50%.",
+      "tr": "Alıştan 48 saat öncesine kadar ücretsiz, sonrası %50 kesinti.",
+      "en": "Free until 48 hours before pickup, 50% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "kemer-yacht",
+   "resort": "kemer",
+   "category": "sea",
+   "title": {
+    "ru": "Яхта вдоль бухт Кемера",
+    "tr": "Kemer koylarında tekne turu",
+    "en": "A boat along the Kemer bays"
+   },
+   "short": {
+    "ru": "Три остановки для купания, обед на борту.",
+    "tr": "Üç yüzme molası, teknede öğle yemeği.",
+    "en": "Three swim stops and lunch on board."
+   },
+   "program": [
+    {
+     "ru": "Отплытие из гавани Кемера",
+     "tr": "Kemer limanından kalkış",
+     "en": "Departure from Kemer harbour"
+    },
+    {
+     "ru": "Остановки в бухтах для купания",
+     "tr": "Koylarda yüzme molaları",
+     "en": "Swim stops in the bays"
+    },
+    {
+     "ru": "Обед на борту и возвращение",
+     "tr": "Teknede öğle yemeği ve dönüş",
+     "en": "Lunch on board and the way back"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Безалкогольные напитки",
+     "tr": "Alkolsüz içecekler",
+     "en": "Soft drinks"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Фото и видео от организатора",
+     "tr": "Organizatörün foto ve videoları",
+     "en": "The organiser's photos and video"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Купальник и полотенце",
+     "tr": "Mayo ve havlu",
+     "en": "Swimwear and a towel"
+    },
+    {
+     "ru": "Головной убор",
+     "tr": "Şapka",
+     "en": "A hat"
+    },
+    {
+     "ru": "Солнцезащитный крем",
+     "tr": "Güneş kremi",
+     "en": "Sunscreen"
+    }
+   ],
+   "limits": {
+    "ru": "Младенцы бесплатно, без отдельного места.",
+    "tr": "Bebekler ücretsiz, ayrı yer verilmez.",
+    "en": "Infants free, without their own seat."
+   },
+   "days": [
+    1,
+    3,
+    5,
+    0
+   ],
+   "pickup": "09:00–09:30",
+   "durationHours": 7,
+   "languages": [
+    "RU",
+    "EN"
+   ],
+   "offers": [
+    {
+     "id": "off-yac-a",
+     "brand": "Organizer C",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 35,
+      "child": 18,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "taurus-jeep",
+   "resort": "kemer",
+   "category": "active",
+   "title": {
+    "ru": "Джип-сафари в горах Тавра",
+    "tr": "Toros dağlarında jip safari",
+    "en": "Jeep safari in the Taurus mountains"
+   },
+   "short": {
+    "ru": "Горные деревни, река для купания, обед у форели.",
+    "tr": "Dağ köyleri, yüzme molası, alabalık öğle yemeği.",
+    "en": "Mountain villages, a river swim, trout for lunch."
+   },
+   "program": [
+    {
+     "ru": "Сбор и колонна джипов в горы",
+     "tr": "Alış ve dağlara jip konvoyu",
+     "en": "Pickup and the jeep convoy into the hills"
+    },
+    {
+     "ru": "Остановка у горной реки",
+     "tr": "Dağ nehrinde mola",
+     "en": "A stop at a mountain river"
+    },
+    {
+     "ru": "Обед в деревне",
+     "tr": "Köyde öğle yemeği",
+     "en": "Lunch in a village"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Гид",
+     "tr": "Rehber",
+     "en": "Guide"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Одежда, которую не жалко",
+     "tr": "Kirlenebilecek kıyafet",
+     "en": "Clothes you do not mind getting dusty"
+    },
+    {
+     "ru": "Купальник и полотенце",
+     "tr": "Mayo ve havlu",
+     "en": "Swimwear and a towel"
+    }
+   ],
+   "limits": {
+    "ru": "Детям с 4 лет. Беременным не рекомендуется.",
+    "tr": "4 yaş ve üzeri. Hamilelere önerilmez.",
+    "en": "Ages 4 and up. Not advised during pregnancy."
+   },
+   "days": [
+    2,
+    4,
+    6
+   ],
+   "pickup": "08:00–08:40",
+   "durationHours": 8,
+   "languages": [
+    "RU",
+    "EN",
+    "TR"
+   ],
+   "offers": [
+    {
+     "id": "off-jeep-a",
+     "brand": "Organizer A",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 40,
+      "child": 20,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "kaleici-duden",
+   "resort": "antalya",
+   "category": "history",
+   "title": {
+    "ru": "Калеичи и водопады Дюден",
+    "tr": "Kaleiçi ve Düden şelaleleri",
+    "en": "Kaleiçi and the Düden waterfalls"
+   },
+   "short": {
+    "ru": "Старый город, ворота Адриана и водопад, падающий в море.",
+    "tr": "Eski şehir, Hadrian Kapısı ve denize dökülen şelale.",
+    "en": "The old town, Hadrian's Gate and a waterfall falling into the sea."
+   },
+   "program": [
+    {
+     "ru": "Ворота Адриана и прогулка по Калеичи",
+     "tr": "Hadrian Kapısı ve Kaleiçi yürüyüşü",
+     "en": "Hadrian's Gate and a walk through Kaleiçi"
+    },
+    {
+     "ru": "Старая гавань, свободное время",
+     "tr": "Eski liman, serbest zaman",
+     "en": "The old harbour, free time"
+    },
+    {
+     "ru": "Нижний водопад Дюден",
+     "tr": "Aşağı Düden Şelalesi",
+     "en": "The Lower Düden waterfall"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Гид",
+     "tr": "Rehber",
+     "en": "Guide"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Входные билеты в музеи",
+     "tr": "Müze giriş biletleri",
+     "en": "Museum entry tickets"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Удобная обувь",
+     "tr": "Rahat ayakkabı",
+     "en": "Comfortable shoes"
+    },
+    {
+     "ru": "Головной убор",
+     "tr": "Şapka",
+     "en": "A hat"
+    }
+   ],
+   "limits": {
+    "ru": "Без ограничений.",
+    "tr": "Kısıtlama yok.",
+    "en": "No restrictions."
+   },
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pickup": "09:00–09:40",
+   "durationHours": 6,
+   "languages": [
+    "RU",
+    "EN",
+    "DE",
+    "TR"
+   ],
+   "offers": [
+    {
+     "id": "off-kal-a",
+     "brand": "Organizer B",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 30,
+      "child": 15,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "pamukkale",
+   "resort": "antalya",
+   "category": "history",
+   "title": {
+    "ru": "Памуккале и Иераполис за один день",
+    "tr": "Bir günde Pamukkale ve Hierapolis",
+    "en": "Pamukkale and Hierapolis in a day"
+   },
+   "short": {
+    "ru": "Белые травертины и античный город. Ранний выезд.",
+    "tr": "Beyaz travertenler ve antik kent. Erken çıkış.",
+    "en": "White travertines and the ancient city. An early start."
+   },
+   "program": [
+    {
+     "ru": "Выезд ночью, завтрак в пути",
+     "tr": "Gece çıkış, yolda kahvaltı",
+     "en": "Night departure, breakfast on the way"
+    },
+    {
+     "ru": "Иераполис и травертины",
+     "tr": "Hierapolis ve travertenler",
+     "en": "Hierapolis and the travertines"
+    },
+    {
+     "ru": "Обед и дорога обратно",
+     "tr": "Öğle yemeği ve dönüş",
+     "en": "Lunch and the drive back"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Завтрак и обед",
+     "tr": "Kahvaltı ve öğle yemeği",
+     "en": "Breakfast and lunch"
+    },
+    {
+     "ru": "Гид",
+     "tr": "Rehber",
+     "en": "Guide"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Античный бассейн",
+     "tr": "Antik havuz",
+     "en": "The antique pool"
+    },
+    {
+     "ru": "Входные билеты в музеи",
+     "tr": "Müze giriş biletleri",
+     "en": "Museum entry tickets"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Паспорт или его фото",
+     "tr": "Pasaport veya fotoğrafı",
+     "en": "Passport or a photo of it"
+    },
+    {
+     "ru": "Тапочки для травертинов",
+     "tr": "Travertenler için terlik",
+     "en": "Sandals for the travertines"
+    }
+   ],
+   "limits": {
+    "ru": "Долгая дорога, около 4 часов в одну сторону.",
+    "tr": "Uzun yol, tek yön yaklaşık 4 saat.",
+    "en": "A long drive, about 4 hours each way."
+   },
+   "days": [
+    2,
+    5
+   ],
+   "pickup": "04:30–05:15",
+   "durationHours": 16,
+   "languages": [
+    "RU",
+    "EN"
+   ],
+   "offers": [
+    {
+     "id": "off-pam-a",
+     "brand": "Organizer D",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 70,
+      "child": 35,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 48 часов до сбора, позже удерживается 50%.",
+      "tr": "Alıştan 48 saat öncesine kadar ücretsiz, sonrası %50 kesinti.",
+      "en": "Free until 48 hours before pickup, 50% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "perge-aspendos",
+   "resort": "belek",
+   "category": "history",
+   "title": {
+    "ru": "Перге и театр Аспендос",
+    "tr": "Perge ve Aspendos tiyatrosu",
+    "en": "Perge and the Aspendos theatre"
+   },
+   "short": {
+    "ru": "Римский город и театр, где до сих пор дают концерты.",
+    "tr": "Roma kenti ve hâlâ konser verilen tiyatro.",
+    "en": "A Roman city and a theatre that still hosts concerts."
+   },
+   "program": [
+    {
+     "ru": "Античный город Перге",
+     "tr": "Perge antik kenti",
+     "en": "The ancient city of Perge"
+    },
+    {
+     "ru": "Обед в ресторане",
+     "tr": "Restoranda öğle yemeği",
+     "en": "Lunch at a restaurant"
+    },
+    {
+     "ru": "Театр Аспендос и акведук",
+     "tr": "Aspendos tiyatrosu ve su kemeri",
+     "en": "The Aspendos theatre and aqueduct"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Гид",
+     "tr": "Rehber",
+     "en": "Guide"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Входные билеты в музеи",
+     "tr": "Müze giriş biletleri",
+     "en": "Museum entry tickets"
+    },
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Головной убор",
+     "tr": "Şapka",
+     "en": "A hat"
+    },
+    {
+     "ru": "Вода",
+     "tr": "Su",
+     "en": "Water"
+    }
+   ],
+   "limits": {
+    "ru": "Много ходьбы по камням.",
+    "tr": "Taşlık zeminde çok yürüyüş.",
+    "en": "Lots of walking on stone."
+   },
+   "days": [
+    1,
+    4,
+    6
+   ],
+   "pickup": "08:30–09:15",
+   "durationHours": 8,
+   "languages": [
+    "RU",
+    "EN",
+    "DE"
+   ],
+   "offers": [
+    {
+     "id": "off-per-a",
+     "brand": "Organizer B",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 45,
+      "child": 22,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "koprulu-rafting",
+   "resort": "belek",
+   "category": "active",
+   "title": {
+    "ru": "Рафтинг в каньоне Кёпрюлю",
+    "tr": "Köprülü Kanyonu'nda rafting",
+    "en": "Rafting in the Köprülü canyon"
+   },
+   "short": {
+    "ru": "14 км по реке с инструктором, обед у воды.",
+    "tr": "Eğitmenle 14 km nehir, su kenarında öğle yemeği.",
+    "en": "14 km of river with an instructor, lunch by the water."
+   },
+   "program": [
+    {
+     "ru": "Инструктаж и экипировка",
+     "tr": "Eğitim ve ekipman",
+     "en": "Briefing and kit"
+    },
+    {
+     "ru": "Сплав по реке",
+     "tr": "Nehirde rafting",
+     "en": "The run down the river"
+    },
+    {
+     "ru": "Обед и возвращение",
+     "tr": "Öğle yemeği ve dönüş",
+     "en": "Lunch and the way back"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Снаряжение и страховка",
+     "tr": "Ekipman ve sigorta",
+     "en": "Kit and insurance"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Фото и видео от организатора",
+     "tr": "Organizatörün foto ve videoları",
+     "en": "The organiser's photos and video"
+    },
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Купальник и полотенце",
+     "tr": "Mayo ve havlu",
+     "en": "Swimwear and a towel"
+    },
+    {
+     "ru": "Обувь, которую можно намочить",
+     "tr": "Islanabilecek ayakkabı",
+     "en": "Shoes that can get wet"
+    }
+   ],
+   "limits": {
+    "ru": "Детям с 6 лет. Нужно уметь держаться на воде.",
+    "tr": "6 yaş ve üzeri. Suda durabilmek gerekir.",
+    "en": "Ages 6 and up. Guests must be able to stay afloat."
+   },
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "pickup": "08:00–08:45",
+   "durationHours": 8,
+   "languages": [
+    "RU",
+    "EN",
+    "TR"
+   ],
+   "offers": [
+    {
+     "id": "off-raf-a",
+     "brand": "Organizer A",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 30,
+      "child": 15,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    },
+    {
+     "id": "off-raf-c",
+     "brand": "Organizer C",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 32,
+      "child": 16,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 48 часов до сбора, позже удерживается 50%.",
+      "tr": "Alıştan 48 saat öncesine kadar ücretsiz, sonrası %50 kesinti.",
+      "en": "Free until 48 hours before pickup, 50% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "manavgat-river",
+   "resort": "side",
+   "category": "sea",
+   "title": {
+    "ru": "Манавгат: водопад и речная прогулка",
+    "tr": "Manavgat: şelale ve nehir turu",
+    "en": "Manavgat: the waterfall and a river cruise"
+   },
+   "short": {
+    "ru": "Корабль по реке до устья, базар и водопад.",
+    "tr": "Nehirde gemiyle denize kadar, pazar ve şelale.",
+    "en": "A river boat to the sea, the market and the waterfall."
+   },
+   "program": [
+    {
+     "ru": "Водопад Манавгат",
+     "tr": "Manavgat Şelalesi",
+     "en": "The Manavgat waterfall"
+    },
+    {
+     "ru": "Базар по понедельникам",
+     "tr": "Pazartesi pazarı",
+     "en": "The Monday market"
+    },
+    {
+     "ru": "Прогулка на корабле до устья реки",
+     "tr": "Gemiyle nehir ağzına gezi",
+     "en": "A boat trip to the river mouth"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Купальник и полотенце",
+     "tr": "Mayo ve havlu",
+     "en": "Swimwear and a towel"
+    },
+    {
+     "ru": "Головной убор",
+     "tr": "Şapka",
+     "en": "A hat"
+    }
+   ],
+   "limits": {
+    "ru": "Без ограничений.",
+    "tr": "Kısıtlama yok.",
+    "en": "No restrictions."
+   },
+   "days": [
+    1,
+    3,
+    5
+   ],
+   "pickup": "09:00–09:45",
+   "durationHours": 7,
+   "languages": [
+    "RU",
+    "EN",
+    "DE"
+   ],
+   "offers": [
+    {
+     "id": "off-man-a",
+     "brand": "Organizer D",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 30,
+      "child": 15,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "side-evening",
+   "resort": "side",
+   "category": "history",
+   "title": {
+    "ru": "Вечерний античный Сиде",
+    "tr": "Akşam antik Side",
+    "en": "Ancient Side at dusk"
+   },
+   "short": {
+    "ru": "Храм Аполлона на закате и ужин в гавани.",
+    "tr": "Gün batımında Apollon Tapınağı ve limanda akşam yemeği.",
+    "en": "The Temple of Apollo at sunset and dinner by the harbour."
+   },
+   "program": [
+    {
+     "ru": "Античный театр",
+     "tr": "Antik tiyatro",
+     "en": "The ancient theatre"
+    },
+    {
+     "ru": "Храм Аполлона на закате",
+     "tr": "Gün batımında Apollon Tapınağı",
+     "en": "The Temple of Apollo at sunset"
+    },
+    {
+     "ru": "Свободное время в гавани",
+     "tr": "Limanda serbest zaman",
+     "en": "Free time by the harbour"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Гид",
+     "tr": "Rehber",
+     "en": "Guide"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Ужин",
+     "tr": "Akşam yemeği",
+     "en": "Dinner"
+    },
+    {
+     "ru": "Входные билеты в музеи",
+     "tr": "Müze giriş biletleri",
+     "en": "Museum entry tickets"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Лёгкая кофта",
+     "tr": "İnce bir üst",
+     "en": "A light layer"
+    }
+   ],
+   "limits": {
+    "ru": "Без ограничений.",
+    "tr": "Kısıtlama yok.",
+    "en": "No restrictions."
+   },
+   "days": [
+    2,
+    4,
+    6
+   ],
+   "pickup": "16:30–17:10",
+   "durationHours": 5,
+   "languages": [
+    "RU",
+    "EN"
+   ],
+   "offers": [
+    {
+     "id": "off-sid-a",
+     "brand": "Organizer B",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 25,
+      "child": 12,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "alanya-castle",
+   "resort": "alanya",
+   "category": "history",
+   "title": {
+    "ru": "Крепость Алании и пещера Дамлаташ",
+    "tr": "Alanya Kalesi ve Damlataş Mağarası",
+    "en": "Alanya castle and Damlataş cave"
+   },
+   "short": {
+    "ru": "Стены на мысе, Красная башня и сталактитовая пещера.",
+    "tr": "Burundaki surlar, Kızıl Kule ve damlataş mağarası.",
+    "en": "Walls on the headland, the Red Tower and a stalactite cave."
+   },
+   "program": [
+    {
+     "ru": "Подъём к крепости",
+     "tr": "Kaleye çıkış",
+     "en": "Up to the castle"
+    },
+    {
+     "ru": "Красная башня и верфь",
+     "tr": "Kızıl Kule ve tersane",
+     "en": "The Red Tower and the shipyard"
+    },
+    {
+     "ru": "Пещера Дамлаташ",
+     "tr": "Damlataş Mağarası",
+     "en": "Damlataş cave"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Гид",
+     "tr": "Rehber",
+     "en": "Guide"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Входные билеты в музеи",
+     "tr": "Müze giriş biletleri",
+     "en": "Museum entry tickets"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Удобная обувь",
+     "tr": "Rahat ayakkabı",
+     "en": "Comfortable shoes"
+    },
+    {
+     "ru": "Вода",
+     "tr": "Su",
+     "en": "Water"
+    }
+   ],
+   "limits": {
+    "ru": "Много ступеней.",
+    "tr": "Çok sayıda basamak.",
+    "en": "Many steps."
+   },
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pickup": "09:00–09:30",
+   "durationHours": 5,
+   "languages": [
+    "RU",
+    "EN",
+    "DE"
+   ],
+   "offers": [
+    {
+     "id": "off-ala-a",
+     "brand": "Organizer C",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 28,
+      "child": 14,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "alanya-boat",
+   "resort": "alanya",
+   "category": "sea",
+   "title": {
+    "ru": "Морская прогулка вокруг мыса Алании",
+    "tr": "Alanya burnu çevresinde tekne turu",
+    "en": "A boat around the Alanya headland"
+   },
+   "short": {
+    "ru": "Пещеры с моря, пляж Клеопатры и купание.",
+    "tr": "Denizden mağaralar, Kleopatra plajı ve yüzme.",
+    "en": "The caves from the sea, Cleopatra beach and a swim."
+   },
+   "program": [
+    {
+     "ru": "Отплытие из гавани",
+     "tr": "Limandan kalkış",
+     "en": "Departure from the harbour"
+    },
+    {
+     "ru": "Пещеры влюблённых и пиратов",
+     "tr": "Aşıklar ve Korsanlar mağaraları",
+     "en": "The Lovers' and Pirates' caves"
+    },
+    {
+     "ru": "Купание у пляжа Клеопатры",
+     "tr": "Kleopatra plajında yüzme",
+     "en": "A swim off Cleopatra beach"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    },
+    {
+     "ru": "Фото и видео от организатора",
+     "tr": "Organizatörün foto ve videoları",
+     "en": "The organiser's photos and video"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Купальник и полотенце",
+     "tr": "Mayo ve havlu",
+     "en": "Swimwear and a towel"
+    },
+    {
+     "ru": "Солнцезащитный крем",
+     "tr": "Güneş kremi",
+     "en": "Sunscreen"
+    }
+   ],
+   "limits": {
+    "ru": "Младенцы бесплатно.",
+    "tr": "Bebekler ücretsiz.",
+    "en": "Infants free."
+   },
+   "days": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "pickup": "09:30–10:00",
+   "durationHours": 6,
+   "languages": [
+    "RU",
+    "EN"
+   ],
+   "offers": [
+    {
+     "id": "off-alb-a",
+     "brand": "Organizer C",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 25,
+      "child": 12,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "slug": "sapadere-canyon",
+   "resort": "alanya",
+   "category": "nature",
+   "title": {
+    "ru": "Каньон Сападере",
+    "tr": "Sapadere Kanyonu",
+    "en": "The Sapadere canyon"
+   },
+   "short": {
+    "ru": "Тропа над ледяной рекой и горная деревня.",
+    "tr": "Buz gibi nehrin üstünde patika ve dağ köyü.",
+    "en": "A path above an ice-cold river and a mountain village."
+   },
+   "program": [
+    {
+     "ru": "Дорога в горы",
+     "tr": "Dağlara yolculuk",
+     "en": "The drive into the hills"
+    },
+    {
+     "ru": "Прогулка по каньону",
+     "tr": "Kanyon yürüyüşü",
+     "en": "A walk through the canyon"
+    },
+    {
+     "ru": "Обед в деревне",
+     "tr": "Köyde öğle yemeği",
+     "en": "Lunch in the village"
+    }
+   ],
+   "includes": [
+    {
+     "ru": "Трансфер от отеля и обратно",
+     "tr": "Otelden alış ve dönüş",
+     "en": "Hotel pickup and drop-off"
+    },
+    {
+     "ru": "Обед",
+     "tr": "Öğle yemeği",
+     "en": "Lunch"
+    },
+    {
+     "ru": "Входные билеты в музеи",
+     "tr": "Müze giriş biletleri",
+     "en": "Museum entry tickets"
+    }
+   ],
+   "excludes": [
+    {
+     "ru": "Напитки",
+     "tr": "İçecekler",
+     "en": "Drinks"
+    }
+   ],
+   "bring": [
+    {
+     "ru": "Обувь на нескользкой подошве",
+     "tr": "Kaymayan ayakkabı",
+     "en": "Non-slip shoes"
+    },
+    {
+     "ru": "Вода",
+     "tr": "Su",
+     "en": "Water"
+    }
+   ],
+   "limits": {
+    "ru": "Детям с 3 лет.",
+    "tr": "3 yaş ve üzeri.",
+    "en": "Ages 3 and up."
+   },
+   "days": [
+    1,
+    3,
+    5
+   ],
+   "pickup": "08:30–09:00",
+   "durationHours": 7,
+   "languages": [
+    "RU",
+    "TR"
+   ],
+   "offers": [
+    {
+     "id": "off-sap-a",
+     "brand": "Organizer D",
+     "currency": "EUR",
+     "partnerPrice": {
+      "adult": 35,
+      "child": 18,
+      "infant": 0
+     },
+     "cancellation": {
+      "ru": "Бесплатно за 24 часа до сбора, позже удерживается 100%.",
+      "tr": "Alıştan 24 saat öncesine kadar ücretsiz, sonrası %100 kesinti.",
+      "en": "Free until 24 hours before pickup, 100% charged after that."
+     },
+     "priceUpdatedAt": "2026-11-20"
+    }
+   ]
+  }
+ ]
+}

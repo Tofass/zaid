@@ -2,9 +2,11 @@ import Link from "next/link";
 import QRCode from "qrcode";
 import { isLocale, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
-import { categories, departures, getTour, pointsLedger, resorts } from "@/lib/mock/data";
+import { categories, resorts } from "@/config/taxonomy";
+import { sampleLedger, sampleVoucher } from "@/config/samples";
 import { BASE } from "@/lib/base";
 import { hasHotelList } from "@/lib/geo";
+import DeparturesBoard from "./DeparturesBoard";
 import s from "./landing.module.css";
 
 export default async function Landing({ params }: { params: Promise<{ locale: string }> }) {
@@ -12,8 +14,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
   const locale = isLocale(raw) ? raw : "ru";
   const d = getDict(locale);
   const p = `/${locale}`;
-  const qr = await QRCode.toString(`https://example.com/v/ANT-26-004821`, { type: "svg", margin: 0 });
-  const seatLabel = { ok: d.hero.seatsOk, few: d.hero.seatsFew, none: d.hero.seatsNone };
+  const qr = await QRCode.toString(`https://example.com/v/${sampleVoucher.number}`, { type: "svg", margin: 0 });
 
   return (
     <main id="main">
@@ -46,7 +47,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
             </div>
             <div className={s.cell}>
               <label htmlFor="q-date">{d.hero.date}</label>
-              <input id="q-date" name="date" type="date" min="2026-12-02" />
+              <input id="q-date" name="date" type="date" />
             </div>
             <div className={s.cell}>
               <label htmlFor="q-guests">{d.hero.guests}</label>
@@ -56,41 +57,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
           </div>
         </form>
 
-        <figure className={`container ${s.boardWrap}`}>
-          <div className={s.board}>
-            <p className={s.boardHead}>
-              <span>{d.hero.board}</span>
-              <time dateTime="2026-12-03">03.12.2026</time>
-            </p>
-            <table className={s.boardTable}>
-              <thead>
-                <tr>
-                  <th scope="col">{d.hero.colTime}</th>
-                  <th scope="col">{d.hero.colTour}</th>
-                  <th scope="col" className={s.hideSm}>{d.hero.colResort}</th>
-                  <th scope="col" className={s.hideSm}>{d.hero.colLang}</th>
-                  <th scope="col" className={s.right}>{d.hero.colSeats}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {departures.slice(0, 4).map((row) => {
-                  const t = getTour(row.tour)!;
-                  const r = resorts.find((x) => x.slug === t.resort)!;
-                  return (
-                    <tr key={row.tour}>
-                      <td className={s.time}>{row.time}</td>
-                      <td><Link href={`${p}/tours/${t.slug}`}>{tx(t.title, locale)}</Link></td>
-                      <td className={s.hideSm}>{tx(r.name, locale)}</td>
-                      <td className={s.hideSm}>{t.languages.join(" ")}</td>
-                      <td className={`${s.right} ${s[`seats_${row.seats}`]}`}>{seatLabel[row.seats]}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-          <figcaption className={s.caption}>{d.hero.boardCaption}</figcaption>
-        </figure>
+        <DeparturesBoard d={d} locale={locale} />
       </section>
 
       {/* Resorts: an index of the five places the catalogue covers */}
@@ -130,15 +97,15 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
           <div className={s.voucher}>
             <div className={s.vTop}>
               <span className={s.vBrand}>{d.voucher.title}</span>
-              <span className={s.vNo}>ANT-26-004821</span>
+              <span className={s.vNo}>{sampleVoucher.number}</span>
             </div>
-            <p className={s.vTour}>{tx(getTour("koprulu-rafting")!.title, locale)}</p>
+            <p className={s.vTour}>{tx(sampleVoucher.title, locale)}</p>
             <dl className={s.vGrid}>
-              <div><dt>{d.voucher.date}</dt><dd>05.12.2026</dd></div>
-              <div><dt>{d.voucher.pickup}</dt><dd>08:20</dd></div>
-              <div><dt>{d.voucher.hotel}</dt><dd>Example Resort Kemer</dd></div>
-              <div><dt>{d.voucher.guests}</dt><dd>2 + 1</dd></div>
-              <div><dt>{d.voucher.tourist}</dt><dd>Ivan Example</dd></div>
+              <div><dt>{d.voucher.date}</dt><dd>{sampleVoucher.date}</dd></div>
+              <div><dt>{d.voucher.pickup}</dt><dd>{sampleVoucher.pickup}</dd></div>
+              <div><dt>{d.voucher.hotel}</dt><dd>{sampleVoucher.hotel}</dd></div>
+              <div><dt>{d.voucher.guests}</dt><dd>{sampleVoucher.guests}</dd></div>
+              <div><dt>{d.voucher.tourist}</dt><dd>{sampleVoucher.tourist}</dd></div>
               <div><dt>{d.voucher.payment}</dt><dd>{d.payment.pay_on_tour}</dd></div>
             </dl>
             <div className={s.vFoot}>
@@ -167,7 +134,7 @@ export default async function Landing({ params }: { params: Promise<{ locale: st
                 <tr><th scope="col">{d.points.colDate}</th><th scope="col">{d.points.colType}</th><th scope="col" className={s.right}>{d.points.colAmount}</th></tr>
               </thead>
               <tbody>
-                {pointsLedger.slice(0, 5).map((t) => (
+                {sampleLedger.map((t) => (
                   <tr key={t.id}>
                     <td>{t.date.split("-").reverse().join(".")}</td>
                     <td>{d.points.types[t.type]}<span className={s.ledgerSub}>{d.points.statuses[t.status]}</span></td>

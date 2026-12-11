@@ -4,6 +4,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
 import { brand } from "@/config/brand";
 import LangSwitch from "./LangSwitch";
+import HeaderAccount from "./HeaderAccount";
 import s from "./SiteHeader.module.css";
 
 export default function SiteHeader({ locale, d }: { locale: Locale; d: Dict }) {
@@ -20,8 +21,7 @@ export default function SiteHeader({ locale, d }: { locale: Locale; d: Dict }) {
         </nav>
         <div className={s.end}>
           <Suspense fallback={null}><LangSwitch locale={locale} label={d.nav.language} /></Suspense>
-          <Link href={`${p}/login`} className={s.login}>{d.nav.login}</Link>
-          <Link href={`${p}/register`} className="btn btn--quiet btn--sm">{d.nav.apply}</Link>
+          <HeaderAccount locale={locale} d={d} loginClass={s.login} />
         </div>
       </div>
     </header>

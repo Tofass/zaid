@@ -2,10 +2,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale, locales, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
-import { resorts, tours } from "@/lib/mock/data";
+import { resorts } from "@/config/taxonomy";
 import { getDistricts, hasHotelList, hotelDataMeta } from "@/lib/geo";
 import { fmtDate } from "@/lib/format";
-import TourTable from "@/components/TourTable";
+import ResortTours from "@/components/ResortTours";
 
 // One page per resort that has its districts and hotels in the data. Today that is Alanya; other resorts appear here
 // as soon as their districts are added to src/lib/geo.ts.
@@ -23,7 +23,6 @@ export default async function ResortPage({ params }: { params: Promise<{ locale:
   const t = d.resortPage;
   const p = `/${locale}`;
   const districts = getDistricts(r.slug).filter((x) => x.id !== "other" || x.hotels > 0);
-  const list = tours.filter((x) => x.resort === r.slug);
 
   return (
     <main id="main" className="container page">
@@ -57,7 +56,7 @@ export default async function ResortPage({ params }: { params: Promise<{ locale:
 
       <section className="resort-tours" aria-labelledby="resort-tours">
         <h2 id="resort-tours">{t.tours}</h2>
-        <TourTable tours={list} locale={locale} d={d} base={p} showPrices={false} />
+        <ResortTours d={d} locale={locale} resort={r.slug} base={p} />
         <Link className="btn btn--quiet" href={`${p}/tours?resort=${r.slug}`}>{t.allTours}</Link>
       </section>
     </main>

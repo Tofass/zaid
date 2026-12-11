@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { isLocale, tx } from "@/i18n/config";
 import { getDict } from "@/i18n";
-import { resorts } from "@/lib/mock/data";
+import { resorts } from "@/config/taxonomy";
 import RegisterForm from "@/components/RegisterForm";
 
 export default async function Register({ params }: { params: Promise<{ locale: string }> }) {

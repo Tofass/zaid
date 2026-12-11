@@ -3,7 +3,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { Dict } from "@/i18n";
 import { tx, type Locale } from "@/i18n/config";
 import { DISTRICT_CONTEXT_KEY, filterHotels, getDistricts, getHotels } from "@/lib/geo";
-import { pickupZones } from "@/config/pickup";
 import type { Hotel, ResortSlug } from "@/lib/types";
 
 export type HotelValue = { hotel: string; hotelId: string; district: string; manual: boolean };
@@ -99,11 +98,11 @@ export default function HotelCombobox({ d, locale, resort, value, onChange, erro
     );
   }
 
-  const zone = picked?.pickup_zone ? pickupZones[picked.pickup_zone] : undefined;
+  const zoneTime = picked?.pickup_time;
   let status: React.ReactNode = t.hint;
   if (error) status = error;
   else if (!hotels) status = t.loading;
-  else if (picked) status = <>{districtName(picked.district_id)}. {t.pickupZone}: {zone ? zone.time : <span className="fill">{t.pickupFill}</span>}</>;
+  else if (picked) status = <>{districtName(picked.district_id)}. {t.pickupZone}: {zoneTime ? `${picked?.pickup_zone ? `${picked.pickup_zone}, ` : ""}${zoneTime}` : <span className="fill">{t.pickupFill}</span>}</>;
   else if (open && value.hotel && !matches.length) status = t.noMatch;
   else if (open && matches.length > LIMIT) status = `${t.shown} ${LIMIT} ${t.of} ${matches.length}`;
 

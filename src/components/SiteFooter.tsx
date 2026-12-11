@@ -26,7 +26,6 @@ export default function SiteFooter({ locale, d }: { locale: Locale; d: Dict }) {
         </div>
       </div>
       <div className={`container ${s.base}`}>
-        <p>{d.footer.demo}</p>
         <p><a href="https://www.openstreetmap.org/copyright" rel="license">{d.footer.osm}</a></p>
         <p>© 2026 {brand.name}. {d.footer.rights}.</p>
       </div>

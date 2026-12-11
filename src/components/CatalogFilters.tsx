@@ -1,6 +1,6 @@
 import { tx, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
-import { categories, resorts } from "@/lib/mock/data";
+import { categories, resorts } from "@/config/taxonomy";
 import { getDistricts, hasHotelList } from "@/lib/geo";
 import type { Tour } from "@/lib/types";
 

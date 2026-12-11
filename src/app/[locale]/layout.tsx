@@ -3,6 +3,7 @@ import { Onest } from "next/font/google";
 import { notFound } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDict } from "@/i18n";
+import { AuthProvider } from "@/lib/auth";
 import "@/styles/site.css";
 import "@/styles/pages.css";
 
@@ -24,7 +25,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   if (!isLocale(locale)) notFound();
   return (
     <html lang={locale} className={onest.variable}>
-      <body>{children}</body>
+      <body><AuthProvider>{children}</AuthProvider></body>
     </html>
   );
 }

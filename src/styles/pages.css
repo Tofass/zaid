@@ -66,7 +66,7 @@
 @media (max-width: 40rem) { .form-grid { grid-template-columns: minmax(0, 1fr); } }
 .stack-form { display: grid; gap: var(--space-md); justify-items: stretch; }
 .stack-form .link { justify-self: start; }
-.demo-enter { padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); display: grid; }
+.link-button { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
 .progress { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: s; }
 .progress li { counter-increment: s; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); padding: var(--space-md) 0; border-top: 1px solid var(--color-rule); color: var(--color-muted); }
 .progress li::before { content: counter(s); font-variant-numeric: tabular-nums; }
@@ -88,8 +88,6 @@
 .app-nav a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -4px; }
 .app-end { display: flex; align-items: center; gap: var(--space-md); }
 .app-user { font-size: var(--text-sm); color: var(--color-ink-2); white-space: nowrap; }
-.demo-strip { background: var(--color-warn-bg); color: var(--color-ink); font-size: var(--text-sm); }
-.demo-strip p { padding-block: var(--space-xs); }
 @media (max-width: 60rem) {
   .app-top__row { flex-wrap: wrap; row-gap: 0; gap: var(--space-md); }
   .app-nav { order: 3; flex-basis: 100%; }
@@ -178,7 +176,7 @@
 .contact-row { display: flex; flex-wrap: wrap; gap: var(--space-md); align-items: center; }
 
 @media print {
-  .app-top, .demo-strip, .site-chrome { display: none !important; }
+  .app-top, .site-chrome { display: none !important; }
   .app-main { padding: 0; }
   .v-card { border: 0; padding: 0; }
 }
@@ -213,3 +211,7 @@
 .resort-tours h2 { margin-bottom: var(--space-xl); }
 .resort-tours .btn { margin-top: var(--space-lg); }
 .osm-credit { margin: 0 0 var(--space-md); }
+
+/* Lists of documents and support requests */
+.doc-list .status, .ticket-list .status { margin-left: var(--space-xs); }
+.ticket-list p { margin-top: var(--space-2xs, 0.25rem); }

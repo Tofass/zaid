@@ -1,25 +1,24 @@
 import Link from "next/link";
 import { tx, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n";
-import { categories, resorts } from "@/lib/mock/data";
+import { categories, nameOf, resorts } from "@/config/taxonomy";
 import type { Tour } from "@/lib/types";
 import { daysLabel } from "./TourTable";
 
 export default function TourDetail({ t, locale, d, base, partner }: { t: Tour; locale: Locale; d: Dict; base: string; partner: boolean }) {
-  const r = resorts.find((x) => x.slug === t.resort)!;
-  const c = categories.find((x) => x.slug === t.category)!;
+  const resort = nameOf(resorts, t.resort, locale);
   const list = (items: { ru: string; tr: string; en: string }[]) => <ul className="plain">{items.map((i) => <li key={i.ru}>{tx(i, locale)}</li>)}</ul>;
   return (
     <article className="tour">
-      <nav className="crumbs" aria-label="breadcrumbs"><Link href={`${base}/tours`} className="link">{d.catalog.title}</Link> / {tx(r.name, locale)}</nav>
+      <nav className="crumbs" aria-label="breadcrumbs"><Link href={`${base}/tours`} className="link">{d.catalog.title}</Link> / {resort}</nav>
       <header className="tour-head">
         <h1 className="page-title">{tx(t.title, locale)}</h1>
         <p className="lead">{tx(t.short, locale)}</p>
       </header>
 
       <dl className="facts">
-        <div><dt>{d.catalog.resort}</dt><dd>{tx(r.name, locale)}</dd></div>
-        <div><dt>{d.catalog.category}</dt><dd>{tx(c.name, locale)}</dd></div>
+        <div><dt>{d.catalog.resort}</dt><dd>{resort}</dd></div>
+        <div><dt>{d.catalog.category}</dt><dd>{nameOf(categories, t.category, locale)}</dd></div>
         <div><dt>{d.common.days}</dt><dd>{daysLabel(t.days, d)}</dd></div>
         <div><dt>{d.tour.pickup}</dt><dd className="num">{t.pickup}</dd></div>
         <div><dt>{d.tour.duration}</dt><dd className="num">{t.durationHours} {d.common.hours}</dd></div>
@@ -53,7 +52,7 @@ export default function TourDetail({ t, locale, d, base, partner }: { t: Tour; l
                 </table>
                 <p className="small muted">{d.tour.cancellation}: {tx(o.cancellation, locale)}</p>
                 <p className="small muted">{d.tour.priceUpdated}: {o.priceUpdatedAt.split("-").reverse().join(".")}</p>
-                <Link className="btn" href={`${base}/book/${o.id}`}>{d.catalog.book}</Link>
+                <Link className="btn" href={`${base}/book?offer=${o.id}`}>{d.catalog.book}</Link>
               </section>
             ))
           ) : (
