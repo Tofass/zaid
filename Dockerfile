@@ -17,4 +17,4 @@ COPY src/lib/data /app/src/lib/data
 RUN DJANGO_SECRET_KEY=build python manage.py collectstatic --noinput
 EXPOSE 8000
 # Migrations and the first-run data are idempotent, so they run on every start.
-CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py seed_demo && gunicorn config.wsgi --bind 0.0.0.0:${PORT:-8000} --workers 3"]
+CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py seed_demo && python manage.py bootstrap && gunicorn config.wsgi --bind 0.0.0.0:${PORT:-8000} --workers 3"]

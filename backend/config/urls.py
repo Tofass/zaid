@@ -1,6 +1,5 @@
 from django.conf import settings
 from django.contrib import admin
-from django.http import JsonResponse
 from django.urls import include, path
 
 from accounts import api as accounts
@@ -14,7 +13,6 @@ admin.site.site_title = "Kıyı"
 admin.site.index_title = "Панель управления"
 
 api = [
-    path("health/", lambda r: JsonResponse({"ok": True})),
     path("auth/register/", accounts.register),
     path("auth/login/", accounts.login),
     path("auth/logout/", accounts.logout),

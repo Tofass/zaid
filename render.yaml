@@ -1,0 +1,26 @@
+# Render blueprint: one web service (site + API + admin) and a PostgreSQL database.
+# Values marked "sync: false" are typed into the Render dashboard and never stored in this repository.
+databases:
+  - name: kiyi-db
+    plan: free
+
+services:
+  - type: web
+    name: kiyi
+    runtime: docker
+    plan: free
+    branch: claude/peaceful-hawking-irca7p
+    healthCheckPath: /api/health/
+    envVars:
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: kiyi-db
+          property: connectionString
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DEMO_PASSWORD
+        sync: false
