@@ -1,3 +1,4 @@
+from django.utils import timezone
 from rest_framework import serializers
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.response import Response
@@ -15,7 +16,7 @@ class TicketIn(serializers.Serializer):
 
 
 def ticket_out(t: Ticket) -> dict:
-    return {"id": t.id, "subject": t.subject, "booking": t.booking_number, "message": t.message, "answer": t.answer, "status": t.status, "createdAt": t.created_at.date().isoformat()}
+    return {"id": t.id, "subject": t.subject, "booking": t.booking_number, "message": t.message, "answer": t.answer, "status": t.status, "createdAt": timezone.localdate(t.created_at).isoformat()}
 
 
 @api_view(["GET", "POST"])

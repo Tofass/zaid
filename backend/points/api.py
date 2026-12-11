@@ -1,4 +1,5 @@
 from django.db.models import Count, Q, Sum
+from django.utils import timezone
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.response import Response
 
@@ -18,7 +19,7 @@ def points(request):
     cfg = PlatformSettings.load()
     summary = services.summary(request.user)
     ledger = [
-        {"id": str(t.id), "date": t.created_at.date().isoformat(), "type": t.type, "amount": t.amount, "status": t.status, "source": t.description}
+        {"id": str(t.id), "date": timezone.localdate(t.created_at).isoformat(), "type": t.type, "amount": t.amount, "status": t.status, "source": t.description}
         for t in Tx.objects.filter(user=request.user)[:200]
     ]
     return Response({
@@ -39,5 +40,5 @@ def referrals(request):
         status = "active" if u.status == User.Status.ACTIVE else "pending" if u.status in (User.Status.PENDING, User.Status.INFO_REQUESTED) else "restricted"
         # First name and an initial: enough to recognise a colleague, not enough to leak a full name.
         name = f"{u.first_name} {u.last_name[:1]}.".strip() if u.last_name else u.first_name
-        rows.append({"name": name, "registeredAt": r.created_at.date().isoformat(), "status": status, "completed": completed, "points": earned})
+        rows.append({"name": name, "registeredAt": timezone.localdate(r.created_at).isoformat(), "status": status, "completed": completed, "points": earned})
     return Response({"code": request.user.partner.referral_code, "invited": rows})

@@ -268,7 +268,7 @@ def reset_sessions(request):
 
 
 def doc_out(d: UserDocument) -> dict:
-    return {"id": str(d.id), "name": d.original_name, "status": d.status, "uploadedAt": d.uploaded_at.date().isoformat()}
+    return {"id": str(d.id), "name": d.original_name, "status": d.status, "uploadedAt": timezone.localdate(d.uploaded_at).isoformat()}
 
 
 @api_view(["GET", "POST"])
